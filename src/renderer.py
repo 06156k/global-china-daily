@@ -771,7 +771,7 @@ def render_html_report(
         <label class="tab-btn" for="tab-all">全部精读</label>
         <label class="tab-btn" for="tab-china">海外看中国 ({china_count})</label>
         <label class="tab-btn" for="tab-global">全球要闻 ({global_count})</label>
-        <label class="tab-btn" for="tab-ai">AI 前沿 ({ai_count})</label>
+        <label class="tab-btn" for="tab-ai">AI / 通信前沿 ({ai_count})</label>
         <label class="tab-btn" for="tab-briefs">原文速览</label>
       </div>
     </nav>
@@ -803,7 +803,7 @@ def render_html_report(
 
     <section class="section-block" data-section="ai">
       <div class="section-header sec-ai">
-        <h2 class="section-title">AI 与前沿科技动态</h2>
+        <h2 class="section-title">AI 与通信行业前沿</h2>
         <span class="section-count">共 {ai_count} 篇深度精读</span>
       </div>
       {ai_html}
@@ -820,7 +820,7 @@ def render_html_report(
     </section>
 
     <footer>
-      信源覆盖：Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge<br/>
+      信源覆盖：Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge · Light Reading · RCR Wireless · Fierce Network<br/>
       内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
     </footer>
   </div>
