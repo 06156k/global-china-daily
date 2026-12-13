@@ -47,16 +47,6 @@ jobs:
           cp reports/*.html public/
           cp reports/archive.json public/archive.json
 
-      - name: 自动归档当日日报到仓库（保留往期记录）
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reports/
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update daily report $(date -u +%Y-%m-%d)"
-            git push
-          fi
-
       - name: 上传 GitHub Pages 产物
         uses: actions/upload-pages-artifact@v3
         with:
@@ -72,3 +62,14 @@ jobs:
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
         run: python -m src.notifier
+
+      - name: 自动归档当日日报到仓库（保留往期记录）
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update daily report $(date -u +%Y-%m-%d)"
+            git push
+          fi
