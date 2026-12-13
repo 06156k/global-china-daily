@@ -46,6 +46,7 @@ jobs:
           cp reports/latest.html public/index.html
           cp reports/*.html public/
           cp reports/archive.json public/archive.json
+          cp assets/* public/
 
       - name: 上传 GitHub Pages 产物
         uses: actions/upload-pages-artifact@v3

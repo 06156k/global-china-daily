@@ -1,0 +1,20 @@
+{
+  "name": "海外视野 · 每日全球与涉华精读",
+  "short_name": "海外视野日报",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F4EE",
+  "theme_color": "#A61C2E",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
