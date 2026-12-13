@@ -1,4 +1,8 @@
-"""主入口：抓取海外主流媒体与 AI 前沿 RSS -> DeepSeek 深度精读 -> 生成手机版 HTML/MD 与归档。"""
+"""主入口（三级情报漏斗架构）：
+第 1 级：官方带导语 RSS + 定向 RSS 并发抓取 -> 7天跨日硬去重 -> 摘要升级合并 -> 客观多媒共振标注；
+第 2 级：独立 DeepSeek 选题主编通读全量 ~140 条候选 + 近 3 天历史台账，语义聚类并精选今日定稿事件簇；
+第 3 级：定向补抓公开正文 + 首席主笔锚定多方原文导语撰写深度精读 -> 渲染手机版 HTML/MD 并更新历史记忆库。
+"""
 
 from __future__ import annotations
 
@@ -12,6 +16,7 @@ import yaml
 from src.ai_digest import generate_daily_digest, translate_quick_briefs
 from src.article_fetcher import enrich_items_with_fulltext
 from src.fetcher import fetch_all_news
+from src.history import load_prior_history, save_today_history
 from src.notifier import _build_notification_payload
 from src.renderer import (
     render_html_report,
@@ -33,26 +38,46 @@ def main() -> None:
     config = load_config(project_root / "config.yaml")
     reports_dir = project_root / "reports"
     reports_dir.mkdir(parents=True, exist_ok=True)
+    history_path = reports_dir / "seen_history.json"
 
     now_bjt = datetime.now(BJT)
     report_date = now_bjt.strftime("%Y-%m-%d")
     generated_at_bjt = now_bjt.strftime("%Y-%m-%d %H:%M")
+    memory_days = int(config.get("project", {}).get("history_memory_days", 7))
 
-    print(f"[1/4] 正在并发抓取海外主流媒体与 AI 前沿信源（{report_date}）...")
-    news_bundle = fetch_all_news(config)
-    meta = news_bundle["meta"]
-    print(
-        f"      抓取完成：成功 {meta['ok_feeds']}/{meta['total_feeds']} 个信源 | "
-        f"涉华 {len(news_bundle['china'])} 条 / 全球 {len(news_bundle['global'])} 条 / AI {len(news_bundle['ai'])} 条"
+    prior_history = load_prior_history(
+        history_path=history_path,
+        current_date=report_date,
+        memory_days=memory_days,
     )
 
-    print("[2/4] 正在调用 DeepSeek 生成免跳外链深度精读与原文速览翻译...")
-    digest = generate_daily_digest(news_bundle, report_date=report_date)
+    print(f"[1/4] 第1级清洗：并发抓取官方一手导语 RSS 与定向信源（{report_date}）...")
+    news_bundle = fetch_all_news(config, prior_history=prior_history)
+    meta = news_bundle["meta"]
+    total_candidates = len(news_bundle["china"]) + len(news_bundle["global"]) + len(news_bundle["ai"])
+    print(
+        f"      抓取完成：成功 {meta['ok_feeds']}/{meta['total_feeds']} 个信源 | "
+        f"全量净候选 {total_candidates} 条 (涉华 {len(news_bundle['china'])} / 全球 {len(news_bundle['global'])} / AI与通信 {len(news_bundle['ai'])}) | "
+        f"带官方导语 {meta['with_summary_count']} 条 | 跨日过滤旧文 {meta['skipped_by_history']} 条"
+    )
+
+    print("[2/4] 第2+3级精编：执行 AI 选题会聚类 -> 事实锚定深度撰稿 -> 原文速览编译...")
+    digest = generate_daily_digest(
+        news_bundle=news_bundle,
+        report_date=report_date,
+        recent_events=prior_history.get("recent_events", []),
+    )
     if digest:
         print(
-            f"      AI 编译成功：海外看中国 {len(digest.get('china_focus', []))} 篇 / "
+            f"      AI 主笔定稿：海外看中国 {len(digest.get('china_focus', []))} 篇 / "
             f"全球要闻 {len(digest.get('global_headlines', []))} 篇 / "
-            f"AI 前沿 {len(digest.get('ai_frontier', []))} 篇"
+            f"AI与通信前沿 {len(digest.get('ai_frontier', []))} 篇"
+        )
+        save_today_history(
+            history_path=history_path,
+            current_date=report_date,
+            digest=digest,
+            memory_days=memory_days,
         )
     else:
         print("      将使用原始筛选新闻降级生成日报。")
@@ -61,7 +86,7 @@ def main() -> None:
     raw_briefs = select_quick_briefs(news_bundle, limit=brief_limit)
     raw_briefs = enrich_items_with_fulltext(raw_briefs, max_articles=6)
     fulltext_fetched = sum(1 for x in raw_briefs if x.get("raw_full_text"))
-    print(f"      公开全文直连抓取：{fulltext_fetched} 篇（其余付费墙/权威信源保持高优摘要编译）")
+    print(f"      原文速览公开全文直连抓取：{fulltext_fetched} 篇（其余付费墙权威信源基于官方导语编译）")
     quick_briefs = translate_quick_briefs(raw_briefs)
     full_translated = sum(1 for x in quick_briefs if x.get("is_full_translation"))
     summary_translated = sum(1 for x in quick_briefs if x.get("zh_detail"))
@@ -72,7 +97,6 @@ def main() -> None:
     md_path = reports_dir / f"{report_date}.md"
     latest_html_path = reports_dir / "latest.html"
 
-    # 先创建占位文件以便归档列表包含今天
     html_path.touch(exist_ok=True)
     max_days = int(config.get("project", {}).get("max_archive_days", 30))
     archive_dates = update_archive_index(reports_dir, max_days=max_days)
@@ -97,7 +121,6 @@ def main() -> None:
     latest_html_path.write_text(html_content, encoding="utf-8")
     md_path.write_text(md_content, encoding="utf-8")
 
-    # 保存推送摘要元数据，供部署到 GitHub Pages 后触发 Bark / 飞书推送
     push_payload = _build_notification_payload(report_date, digest, news_bundle)
     (reports_dir / "latest_push.json").write_text(
         json.dumps(push_payload, ensure_ascii=False, indent=2),
@@ -108,6 +131,7 @@ def main() -> None:
     print(f"      HTML: {html_path}")
     print(f"      LATEST: {latest_html_path}")
     print(f"      MD: {md_path}")
+    print(f"      HISTORY: {history_path}")
 
 
 if __name__ == "__main__":

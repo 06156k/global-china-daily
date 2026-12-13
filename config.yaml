@@ -3,17 +3,42 @@ project:
   subtitle: "主流外媒看中国 × 全球要闻 × AI 与通信前沿"
   timezone: "Asia/Shanghai"
   max_archive_days: 30
+  history_memory_days: 7
 
-# 每板块抓取后进入 AI 精读的候选上限
+# 三级情报漏斗配额：第1级宽进保留全量高质量去噪候选（约 130-150 条），交由第2级 AI 选题会统一语义聚类与精选
 limits:
-  china_candidates: 24
-  global_candidates: 22
-  ai_candidates: 20
+  china_candidates: 52
+  global_candidates: 46
+  ai_candidates: 48
+  max_per_feed: 6
   quick_brief_count: 15
 
-# 信源配置：优先使用标准化 RSS（官方 RSS + Google News 精准定向），在 GitHub Actions 海外节点稳定无拦截
+# 信源配置：双轨制 —— 优先使用带编辑亲写导语的官方一手直连 RSS（提升事实准确度），辅以 Google News 定向检索补齐无公开 RSS 的媒体
 feeds:
   china:
+    # --- 官方一手直连 RSS（自带编辑完整英文导语 Summary） ---
+    - name: "FT China 金融时报"
+      tier: "T1 财经精英"
+      region: "欧洲财经"
+      weight: 10
+      url: "https://www.ft.com/china?format=rss"
+    - name: "The Economist 经济学人(中国)"
+      tier: "T1 深度周刊"
+      region: "全球宏观"
+      weight: 10
+      url: "https://www.economist.com/china/rss.xml"
+    - name: "SCMP 南华早报(中国)"
+      tier: "T2 亚太视角"
+      region: "香港/亚太"
+      weight: 8
+      url: "https://www.scmp.com/rss/4/feed"
+    - name: "BBC News (中国)"
+      tier: "T2 公共广播"
+      region: "英国/欧洲"
+      weight: 8
+      url: "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml"
+
+    # --- 核心通讯社与主流大报涉华定向 RSS ---
     - name: "Reuters 路透社"
       tier: "T1 通讯社"
       region: "欧美中立"
@@ -24,16 +49,16 @@ feeds:
       region: "欧美中立"
       weight: 9
       url: "https://news.google.com/rss/search?q=site:apnews.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "Financial Times 金融时报"
-      tier: "T1 财经精英"
-      region: "欧洲财经"
-      weight: 10
-      url: "https://news.google.com/rss/search?q=site:ft.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
     - name: "Bloomberg 彭博社"
       tier: "T1 财经精英"
       region: "美国财经"
       weight: 10
       url: "https://news.google.com/rss/search?q=site:bloomberg.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
+    - name: "Financial Times 涉华补盲"
+      tier: "T1 财经精英"
+      region: "欧洲财经"
+      weight: 10
+      url: "https://news.google.com/rss/search?q=site:ft.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
     - name: "New York Times 纽约时报"
       tier: "T2 主流大报"
       region: "美国舆论"
@@ -44,38 +69,51 @@ feeds:
       region: "美国商界"
       weight: 9
       url: "https://news.google.com/rss/search?q=site:wsj.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "BBC News"
-      tier: "T2 公共广播"
-      region: "英国/欧洲"
-      weight: 8
-      url: "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml"
-    - name: "The Economist 经济学人"
-      tier: "T2 深度周刊"
-      region: "全球宏观"
-      weight: 9
-      url: "https://news.google.com/rss/search?q=site:economist.com+China+when:5d&hl=en-US&gl=US&ceid=US:en"
     - name: "Nikkei Asia 日经亚洲"
-      tier: "T3 亚太视角"
+      tier: "T2 亚太视角"
       region: "日本/亚洲"
       weight: 9
       url: "https://news.google.com/rss/search?q=site:asia.nikkei.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "SCMP 南华早报"
-      tier: "T3 亚太视角"
-      region: "香港/亚太"
-      weight: 8
-      url: "https://news.google.com/rss/search?q=site:scmp.com+China+when:2d&hl=en-US&gl=US&ceid=US:en"
     - name: "联合早报"
-      tier: "T3 亚太华语"
+      tier: "T2 亚太华语"
       region: "新加坡"
       weight: 8
       url: "https://news.google.com/rss/search?q=site:zaobao.com.sg+%E4%B8%AD%E5%9B%BD+when:2d&hl=zh-CN&gl=SG&ceid=SG:zh-Hans"
-    - name: "Al Jazeera 半岛电视台"
+    - name: "Al Jazeera 半岛电视台(涉华)"
       tier: "T3 全球南方"
       region: "中东/南方"
-      weight: 7
+      weight: 8
       url: "https://news.google.com/rss/search?q=site:aljazeera.com+China+when:3d&hl=en-US&gl=US&ceid=US:en"
 
   global:
+    # --- 官方一手直连 RSS（带编辑导语 Summary） ---
+    - name: "New York Times World"
+      tier: "T2 主流大报"
+      region: "美国舆论"
+      weight: 9
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    - name: "New York Times Asia"
+      tier: "T2 主流大报"
+      region: "亚太政经"
+      weight: 9
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml"
+    - name: "The Economist International"
+      tier: "T1 深度周刊"
+      region: "全球宏观"
+      weight: 9
+      url: "https://www.economist.com/international/rss.xml"
+    - name: "BBC World"
+      tier: "T2 公共广播"
+      region: "全球"
+      weight: 8
+      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    - name: "Al Jazeera 半岛电视台"
+      tier: "T3 全球南方"
+      region: "中东/南方"
+      weight: 8
+      url: "https://www.aljazeera.com/xml/rss/all.xml"
+
+    # --- 核心通讯社与财经大报全球要闻 ---
     - name: "Reuters 路透社"
       tier: "T1 通讯社"
       region: "全球"
@@ -91,38 +129,19 @@ feeds:
       region: "全球"
       weight: 10
       url: "https://news.google.com/rss/search?q=(site:ft.com+OR+site:bloomberg.com)+(economy+OR+central+bank+OR+markets+OR+energy+OR+tariff+OR+geopolitics)+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "NYT / WSJ 欧美主线"
+    - name: "Wall Street Journal 全球"
       tier: "T2 主流大报"
-      region: "欧美"
+      region: "欧美商界"
       weight: 9
-      url: "https://news.google.com/rss/search?q=(site:nytimes.com+OR+site:wsj.com)+(world+OR+economy+OR+White+House+OR+Europe+OR+Middle+East)+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "BBC World"
-      tier: "T2 公共广播"
-      region: "全球"
-      weight: 8
-      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
-    - name: "The Economist 经济学人"
-      tier: "T2 深度周刊"
-      region: "全球"
-      weight: 9
-      url: "https://news.google.com/rss/search?q=site:economist.com+(world+OR+economy+OR+finance+OR+business)+when:5d&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=site:wsj.com+(world+OR+economy+OR+Fed+OR+Europe+OR+Middle+East+OR+tariff)+when:2d&hl=en-US&gl=US&ceid=US:en"
     - name: "Nikkei Asia 日经亚洲"
-      tier: "T3 亚太视角"
+      tier: "T2 亚太视角"
       region: "日本/亚洲"
       weight: 9
       url: "https://news.google.com/rss/search?q=site:asia.nikkei.com+(Asia+OR+economy+OR+trade+OR+tech+OR+diplomacy)+when:2d&hl=en-US&gl=US&ceid=US:en"
-    - name: "Al Jazeera 半岛电视台"
-      tier: "T3 全球南方"
-      region: "中东/南方"
-      weight: 8
-      url: "https://www.aljazeera.com/xml/rss/all.xml"
 
   ai:
-    - name: "Reuters/Bloomberg/FT AI"
-      tier: "主流科技财经"
-      region: "全球"
-      weight: 10
-      url: "https://news.google.com/rss/search?q=(site:reuters.com+OR+site:bloomberg.com+OR+site:ft.com)+(%22AI%22+OR+OpenAI+OR+Anthropic+OR+DeepSeek+OR+Nvidia+OR+Gemini+OR+semiconductor)+when:2d&hl=en-US&gl=US&ceid=US:en"
+    # --- 官方一手直连 RSS（AI + 通信顶刊，自带详细导语 Summary） ---
     - name: "MIT Technology Review"
       tier: "权威科技评论"
       region: "美国"
@@ -134,35 +153,63 @@ feeds:
       weight: 9
       url: "https://techcrunch.com/category/artificial-intelligence/feed/"
     - name: "The Verge AI"
-      tier: "前沿消费科技"
+      tier: "前沿科技"
       region: "美国"
       weight: 8
       url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    - name: "New York Times Tech"
+      tier: "主流科技"
+      region: "美国"
+      weight: 9
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    - name: "Light Reading 通信顶刊"
+      tier: "通信前沿专刊"
+      region: "全球通信"
+      weight: 10
+      url: "https://www.lightreading.com/rss.xml"
+    - name: "IEEE Spectrum 前沿工程"
+      tier: "IEEE 权威工程"
+      region: "全球硬科技"
+      weight: 9
+      must_match_any: ["ai", "6g", "5g", "wireless", "satellite", "chip", "semiconductor", "quantum", "optical", "telecom", "network", "robot", "llm", "compute", "radar", "antenna", "spectrum"]
+      url: "https://spectrum.ieee.org/feeds/feed.rss"
+
+    # --- 定向补盲 RSS（主流财经 AI & 6G/通信前沿） ---
+    - name: "Reuters/Bloomberg/FT AI"
+      tier: "主流科技财经"
+      region: "全球"
+      weight: 10
+      url: "https://news.google.com/rss/search?q=(site:reuters.com+OR+site:bloomberg.com+OR+site:ft.com)+(%22AI%22+OR+OpenAI+OR+Anthropic+OR+DeepSeek+OR+Nvidia+OR+Gemini+OR+semiconductor)+when:2d&hl=en-US&gl=US&ceid=US:en"
     - name: "中国 AI 海外关注"
       tier: "中美 AI 竞合"
       region: "全球"
       weight: 9
       url: "https://news.google.com/rss/search?q=(site:reuters.com+OR+site:ft.com+OR+site:asia.nikkei.com+OR+site:scmp.com)+(China+AND+(AI+OR+DeepSeek+OR+Huawei+OR+chip+OR+Qwen+OR+robot))+when:3d&hl=en-US&gl=US&ceid=US:en"
-    - name: "通信专业媒体 (Light Reading/RCR/Fierce)"
+    - name: "通信专业媒体 (RCR/Fierce/6G)"
       tier: "通信前沿专刊"
-      region: "全球"
+      region: "全球通信"
       weight: 10
       url: "https://news.google.com/rss/search?q=(site:lightreading.com+OR+site:rcrwireless.com+OR+site:fierce-network.com)+(6G+OR+5G+OR+RAN+OR+3GPP+OR+NTN+OR+satellite+OR+optical+OR+spectrum)+when:5d&hl=en-US&gl=US&ceid=US:en"
     - name: "主流外媒 6G/通信动态"
       tier: "主流科技财经"
-      region: "全球"
+      region: "全球通信"
       weight: 9
       url: "https://news.google.com/rss/search?q=(site:reuters.com+OR+site:bloomberg.com+OR+site:ft.com+OR+site:asia.nikkei.com)+(6G+OR+5G+OR+telecom+OR+Starlink+OR+Ericsson+OR+Nokia+OR+Qualcomm+OR+satellite)+when:4d&hl=en-US&gl=US&ceid=US:en"
 
-# 噪音过滤关键词（娱乐八卦、体育赛事、纯生活消费类）
+# 客观垃圾黑名单（仅剔除明显非政经/非科技的生活娱乐体育与促销噪音，不做主观议题截断）
 noise_keywords:
   - "horoscope"
   - "crossword"
   - "wordle"
+  - "spelling bee"
+  - "connections:"
+  - "strands:"
   - "premier league"
   - "champions league"
   - "nba "
   - "nfl "
+  - "mlb "
+  - "world cup qualifier"
   - "celebrity"
   - "box office"
   - "red carpet"
@@ -173,90 +220,50 @@ noise_keywords:
   - "discount code"
   - "promo code"
   - "coupon"
+  - "gift guide"
   - "娱乐"
   - "明星"
   - "综艺"
   - "八卦"
 
-# 高价值议题加权词
+# 软性排序参考词（仅用于同源内部的轻度优先排序与无 AI 时的降级兜底，不再用于一刀切淘汰黑天鹅新闻）
 boost_keywords:
   china:
-    - ["tariff", 4]
-    - ["trade", 3]
-    - ["economy", 3]
-    - ["stimulus", 4]
-    - ["pboc", 4]
-    - ["beijing", 3]
-    - ["xi ", 4]
-    - ["us-china", 5]
-    - ["taiwan", 4]
-    - ["south china sea", 4]
-    - ["chip", 4]
-    - ["semiconductor", 4]
-    - ["ev ", 3]
-    - ["byd", 3]
-    - ["huawei", 4]
-    - ["deepseek", 4]
-    - ["supply chain", 4]
-    - ["diplomacy", 3]
-    - ["eu ", 3]
-    - ["关税", 4]
-    - ["经济", 3]
-    - ["中美", 5]
-    - ["芯片", 4]
-    - ["供应链", 4]
+    - ["us-china", 3]
+    - ["tariff", 2]
+    - ["stimulus", 2]
+    - ["pboc", 2]
+    - ["chip", 2]
+    - ["semiconductor", 2]
+    - ["huawei", 2]
+    - ["deepseek", 2]
+    - ["supply chain", 2]
+    - ["中美", 3]
+    - ["关税", 2]
+    - ["芯片", 2]
   global:
-    - ["fed", 4]
-    - ["interest rate", 4]
-    - ["inflation", 4]
-    - ["recession", 4]
-    - ["tariff", 4]
-    - ["sanction", 4]
-    - ["ceasefire", 4]
-    - ["nato", 3]
-    - ["ukraine", 3]
-    - ["middle east", 3]
-    - ["oil", 3]
-    - ["gold", 3]
-    - ["election", 3]
-    - ["summit", 3]
-    - ["central bank", 4]
-    - ["boj", 3]
-    - ["ecb", 3]
+    - ["fed", 2]
+    - ["interest rate", 2]
+    - ["central bank", 2]
+    - ["tariff", 2]
+    - ["ceasefire", 2]
+    - ["summit", 2]
   ai:
-    - ["openai", 4]
-    - ["anthropic", 4]
-    - ["claude", 4]
-    - ["gemini", 4]
-    - ["google", 3]
-    - ["deepseek", 5]
-    - ["nvidia", 4]
-    - ["gpu", 3]
-    - ["chip", 4]
-    - ["agent", 4]
-    - ["reasoning", 4]
-    - ["open source", 4]
-    - ["model", 3]
-    - ["robot", 3]
-    - ["regulation", 3]
-    - ["funding", 3]
-    - ["qwen", 4]
-    - ["meta", 3]
-    - ["xai", 3]
-    - ["6g", 5]
-    - ["5g-a", 5]
-    - ["5.5g", 5]
-    - ["ai-ran", 5]
-    - ["3gpp", 5]
-    - ["open ran", 4]
-    - ["ntn", 4]
-    - ["starlink", 4]
-    - ["satellite", 3]
-    - ["ericsson", 4]
-    - ["nokia", 4]
-    - ["qualcomm", 4]
-    - ["huawei", 4]
-    - ["zte", 4]
-    - ["telecom", 3]
+    - ["6g", 4]
+    - ["5g-a", 4]
+    - ["5.5g", 4]
+    - ["ai-ran", 4]
+    - ["3gpp", 4]
+    - ["open ran", 3]
+    - ["ntn", 3]
     - ["optical", 3]
-    - ["spectrum", 3]
+    - ["ericsson", 3]
+    - ["nokia", 3]
+    - ["huawei", 3]
+    - ["zte", 3]
+    - ["qualcomm", 3]
+    - ["deepseek", 3]
+    - ["openai", 3]
+    - ["anthropic", 3]
+    - ["gemini", 3]
+    - ["nvidia", 3]
