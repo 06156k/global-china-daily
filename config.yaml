@@ -1,20 +1,43 @@
 project:
   name: "海外视野 · 每日全球与涉华精读"
-  subtitle: "主流外媒看中国 × 全球要闻 × AI 与通信前沿"
+  subtitle: "中国政局 × 涉华经贸外交 × 全球要闻 × AI 与通信前沿"
   timezone: "Asia/Shanghai"
   max_archive_days: 30
   history_memory_days: 7
 
 # 三级情报漏斗配额：第1级宽进保留全量高质量去噪候选（约 130-150 条），交由第2级 AI 选题会统一语义聚类与精选
 limits:
-  china_candidates: 60
-  global_candidates: 48
-  ai_candidates: 48
+  china_politics_candidates: 26
+  china_candidates: 55
+  global_candidates: 46
+  ai_candidates: 46
   max_per_feed: 9
   quick_brief_count: 15
 
 # 信源配置：双轨制 —— 优先使用带编辑亲写导语的官方一手直连 RSS（提升事实准确度），辅以 Google News 定向检索补齐无公开 RSS 的媒体
 feeds:
+  china_politics:
+    - name: "Reuters 中国政局"
+      tier: "T1 通讯社"
+      region: "欧美中立"
+      weight: 10
+      url: "https://news.google.com/rss/search?q=site:reuters.com+China+(%22Communist+Party%22+OR+Politburo+OR+governance+OR+anti-corruption+OR+purge+OR+loneliness+OR+leadership+OR+%22Xi%27s+China%22)+when:5d&hl=en-US&gl=US&ceid=US:en"
+    - name: "FT/彭博/经济学人 中国政局"
+      tier: "T1 财经深度"
+      region: "欧美精英"
+      weight: 10
+      url: "https://news.google.com/rss/search?q=(site:ft.com+OR+site:bloomberg.com+OR+site:economist.com)+China+(%22Communist+Party%22+OR+Politburo+OR+governance+OR+plenum+OR+anti-corruption+OR+leadership+OR+ideology)+when:5d&hl=en-US&gl=US&ceid=US:en"
+    - name: "NYT/WSJ 中国政局"
+      tier: "T2 主流大报"
+      region: "美国舆论"
+      weight: 9
+      url: "https://news.google.com/rss/search?q=(site:nytimes.com+OR+site:wsj.com)+China+(%22Communist+Party%22+OR+Politburo+OR+governance+OR+anti-corruption+OR+purge+OR+leadership)+when:5d&hl=en-US&gl=US&ceid=US:en"
+    - name: "南华早报/联合早报 中国政情"
+      tier: "T2 亚太华语"
+      region: "港新视角"
+      weight: 9
+      url: "https://news.google.com/rss/search?q=(site:scmp.com+OR+site:zaobao.com.sg)+(China+AND+(Politburo+OR+%22Communist+Party%22+OR+governance+OR+anti-corruption+OR+cadre))&hl=en-US&gl=US&ceid=US:en"
+
   china:
     # --- 官方一手直连 RSS（自带编辑完整英文导语 Summary） ---
     - name: "FT China 金融时报"
@@ -228,6 +251,21 @@ noise_keywords:
 
 # 软性排序参考词（仅用于同源内部的轻度优先排序与无 AI 时的降级兜底，不再用于一刀切淘汰黑天鹅新闻）
 boost_keywords:
+  china_politics:
+    - ["loneliness", 5]
+    - ["politburo", 5]
+    - ["communist party", 5]
+    - ["anti-corruption", 4]
+    - ["purge", 4]
+    - ["plenum", 4]
+    - ["governance", 4]
+    - ["leadership", 3]
+    - ["ideology", 4]
+    - ["cadre", 4]
+    - ["power", 3]
+    - ["政治局", 5]
+    - ["反腐", 4]
+    - ["党建", 4]
   china:
     - ["us-china", 3]
     - ["xi ", 3]

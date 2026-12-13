@@ -106,7 +106,7 @@ def save_today_history(
     title_keys: List[str] = []
     events: List[str] = []
 
-    for sec_key in ("china_focus", "global_headlines", "ai_frontier"):
+    for sec_key in ("china_politics", "china_focus", "global_headlines", "ai_frontier"):
         for art in digest.get(sec_key) or []:
             zh_title = str(art.get("title", "")).strip()
             tag = str(art.get("tag", "")).strip()

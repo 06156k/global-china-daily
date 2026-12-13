@@ -54,10 +54,16 @@ def main() -> None:
     print(f"[1/4] 第1级清洗：并发抓取官方一手导语 RSS 与定向信源（{report_date}）...")
     news_bundle = fetch_all_news(config, prior_history=prior_history)
     meta = news_bundle["meta"]
-    total_candidates = len(news_bundle["china"]) + len(news_bundle["global"]) + len(news_bundle["ai"])
+    total_candidates = (
+        len(news_bundle["china_politics"])
+        + len(news_bundle["china"])
+        + len(news_bundle["global"])
+        + len(news_bundle["ai"])
+    )
     print(
         f"      抓取完成：成功 {meta['ok_feeds']}/{meta['total_feeds']} 个信源 | "
-        f"全量净候选 {total_candidates} 条 (涉华 {len(news_bundle['china'])} / 全球 {len(news_bundle['global'])} / AI与通信 {len(news_bundle['ai'])}) | "
+        f"全量净候选 {total_candidates} 条 (中国政局 {len(news_bundle['china_politics'])} / "
+        f"涉华 {len(news_bundle['china'])} / 全球 {len(news_bundle['global'])} / AI与通信 {len(news_bundle['ai'])}) | "
         f"带官方导语 {meta['with_summary_count']} 条 | 跨日过滤旧文 {meta['skipped_by_history']} 条"
     )
 
@@ -69,7 +75,8 @@ def main() -> None:
     )
     if digest:
         print(
-            f"      AI 主笔定稿：海外看中国 {len(digest.get('china_focus', []))} 篇 / "
+            f"      AI 主笔定稿：中国政局 {len(digest.get('china_politics', []))} 篇 / "
+            f"海外看中国 {len(digest.get('china_focus', []))} 篇 / "
             f"全球要闻 {len(digest.get('global_headlines', []))} 篇 / "
             f"AI与通信前沿 {len(digest.get('ai_frontier', []))} 篇"
         )

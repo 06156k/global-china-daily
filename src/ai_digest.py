@@ -73,7 +73,7 @@ def _build_item_registry(
     item_map: Dict[str, Dict[str, Any]] = {}
     formatted_sections: Dict[str, str] = {}
 
-    for cat, prefix in (("china", "C"), ("global", "G"), ("ai", "A")):
+    for cat, prefix in (("china_politics", "P"), ("china", "C"), ("global", "G"), ("ai", "A")):
         items = news_bundle.get(cat, [])
         lines: List[str] = []
         for idx, it in enumerate(items, start=1):
@@ -112,7 +112,10 @@ def _run_editorial_triage(
 【近 3 天已报道过的历史事件台账（用于增量判断）】
 {history_block}
 
-【全量候选池 1：海外主流媒体涉华报道】
+【全量候选池 0：中国政局、高层治理与体制观察（专题池）】
+{formatted_sections['china_politics']}
+
+【全量候选池 1：海外主流媒体涉华经贸、科技与外交】
 {formatted_sections['china']}
 
 【全量候选池 2：全球重要政经新闻】
@@ -126,12 +129,20 @@ def _run_editorial_triage(
 2. **结构性影响力（拒绝标题党与软文）**：优先选择政策拐点、重大外交/经贸博弈、央行与宏观异动、产业链迁移、大模型底层突破、芯片算力管制、6G/5G-A/AI-RAN/3GPP/卫星直连/光通信实质进展；果断淘汰企业公关软文、琐碎社会奇闻、空洞猜测评论。
 3. **跨天增量新颖度**：对比上方【近 3 天已报道过的历史事件台账】，若某话题前几天已报过且今日**无实质新进展（无新数据、新决议、新表态或局势转折）**，直接淘汰，绝不炒冷饭。
 4. **板块配额铁律**：
-   - `china_clusters`：精选 **6 个** 涉华核心事件簇；
-   - `global_clusters`：精选 **5~6 个** 全球重大事件簇（不与涉华簇重复）；
+   - `politics_clusters`：精选 **3~4 个** 中国政局、高层治理、反腐/人事/体制动向深度事件簇（优先挑选路透 Special Report、FT、经济学人、NYT/WSJ 等对治理逻辑与政治生态的深度观察，勿与涉华经贸池重复）；
+   - `china_clusters`：精选 **5 个** 涉华经贸、科技博弈与大国外交核心事件簇；
+   - `global_clusters`：精选 **5 个** 全球重大事件簇（不与涉华簇重复）；
    - `ai_clusters`：精选 **5~6 个** 前沿科技事件簇（其中**必须包含 1~2 个通信行业前沿事件簇**，如 6G、5G-A、AI-RAN、卫星通信、光通信、频谱或华为/中兴/爱立信/诺基亚/高通动态，只要候选池中有相关实质报道）。
 
 请严格输出以下 JSON（不要输出任何多余文字）：
 {{
+  "politics_clusters": [
+    {{
+      "topic": "政局或治理核心简述（20字内）",
+      "ref_ids": ["P1", "P4"],
+      "editorial_note": "40字内选题理由与外媒政治观察视角提示"
+    }}
+  ],
   "china_clusters": [
     {{
       "topic": "事件核心简述（20字内）",
@@ -170,7 +181,7 @@ def _run_editorial_triage(
         # 校验并清洗有效 ref_ids
         cleaned: Dict[str, List[Dict[str, Any]]] = {}
         total_valid = 0
-        for key in ("china_clusters", "global_clusters", "ai_clusters"):
+        for key in ("politics_clusters", "china_clusters", "global_clusters", "ai_clusters"):
             valid_clusters: List[Dict[str, Any]] = []
             for cl in parsed.get(key) or []:
                 if not isinstance(cl, dict):
@@ -200,7 +211,7 @@ def _prefetch_cluster_excerpts(
 ) -> int:
     """在进入第 3 级主笔撰稿前，针对入选事件簇中可公开直连的报道抓取正文前段摘录，进一步夯实事实准确度。"""
     target_ids: List[str] = []
-    for key in ("china_clusters", "global_clusters", "ai_clusters"):
+    for key in ("politics_clusters", "china_clusters", "global_clusters", "ai_clusters"):
         for cl in triage.get(key) or []:
             for rid in cl.get("ref_ids") or []:
                 it = item_map.get(rid)
@@ -287,10 +298,11 @@ def generate_daily_digest(
         print("[ai_digest] 未检测到 DEEPSEEK_API_KEY，跳过 AI 编译，将使用原始快讯降级渲染。")
         return None
 
+    politics_items = news_bundle.get("china_politics", [])
     china_items = news_bundle.get("china", [])
     global_items = news_bundle.get("global", [])
     ai_items = news_bundle.get("ai", [])
-    if not (china_items or global_items or ai_items):
+    if not (politics_items or china_items or global_items or ai_items):
         return None
 
     item_map, formatted_sections = _build_item_registry(news_bundle)
@@ -304,31 +316,35 @@ def generate_daily_digest(
     )
 
     if triage:
+        p_cnt = len(triage["politics_clusters"])
         c_cnt = len(triage["china_clusters"])
         g_cnt = len(triage["global_clusters"])
         a_cnt = len(triage["ai_clusters"])
         excerpts_cnt = _prefetch_cluster_excerpts(item_map, triage, max_fetch=8)
         print(
-            f"      [选题会定稿] 涉华 {c_cnt} 簇 / 全球 {g_cnt} 簇 / AI与通信 {a_cnt} 簇 "
+            f"      [选题会定稿] 中国政局 {p_cnt} 簇 / 涉华经贸 {c_cnt} 簇 / 全球 {g_cnt} 簇 / AI与通信 {a_cnt} 簇 "
             f"(补抓 {excerpts_cnt} 篇公开正文锚定事实)"
         )
         dossier_text = "\n\n".join(
             [
-                _format_cluster_dossier(triage["china_clusters"], item_map, "板块一：海外主流媒体看中国"),
+                _format_cluster_dossier(triage["politics_clusters"], item_map, "板块零：海外看中国政局与治理"),
+                _format_cluster_dossier(triage["china_clusters"], item_map, "板块一：海外看中国经贸与外交"),
                 _format_cluster_dossier(triage["global_clusters"], item_map, "板块二：全球重要新闻"),
                 _format_cluster_dossier(triage["ai_clusters"], item_map, "板块三：AI 与通信行业前沿"),
             ]
         )
     else:
-        # 兜底：若选题会超时，回退使用每池前 22 条直接撰稿
+        # 兜底：若选题会超时，回退使用每池前 20 条直接撰稿
         fallback_bundle = {
-            "china": china_items[:22],
+            "china_politics": politics_items[:15],
+            "china": china_items[:20],
             "global": global_items[:20],
             "ai": ai_items[:20],
         }
         item_map, fb_sections = _build_item_registry(fallback_bundle)
         dossier_text = (
-            f"【涉华候选】\n{fb_sections['china']}\n\n"
+            f"【中国政局候选】\n{fb_sections['china_politics']}\n\n"
+            f"【涉华经贸外交候选】\n{fb_sections['china']}\n\n"
             f"【全球候选】\n{fb_sections['global']}\n\n"
             f"【AI与通信候选】\n{fb_sections['ai']}"
         )
@@ -345,6 +361,17 @@ def generate_daily_digest(
     "今日必看 1（25-40字，适合手机锁屏通知预览，直击最硬核事实）",
     "今日必看 2（25-40字）",
     "今日必看 3（25-40字）"
+  ],
+  "china_politics": [
+    {{
+      "title": "精炼中文标题（24字以内，准确克制）",
+      "tag": "分类标签（如：高层治理 / 政治生态 / 组织人事 / 反腐监督 / 意识形态）",
+      "sources": ["报道媒体简写1", "报道媒体简写2"],
+      "fact_detail": "190-290 字的完整事件与调查脉络：严格依据卷宗中的标题、官方导语与原文细节，交代清楚核心事实、关键背景与外媒调研依据。",
+      "media_angle": "80-130 字的外媒观察视角拆解：点明欧美或亚太媒体如何解读中国内部治理逻辑与权力结构。",
+      "impact": "50-90 字的制度与长期观察点：对政策执行、官僚体系或长期走向的观察意义。",
+      "ref_indices": ["P1"]
+    }}
   ],
   "china_focus": [
     {{
@@ -396,6 +423,7 @@ def generate_daily_digest(
         if not parsed:
             return None
 
+        parsed["china_politics"] = _attach_links_from_map(parsed.get("china_politics", []), item_map)
         parsed["china_focus"] = _attach_links_from_map(parsed.get("china_focus", []), item_map)
         parsed["global_headlines"] = _attach_links_from_map(parsed.get("global_headlines", []), item_map)
         parsed["ai_frontier"] = _attach_links_from_map(parsed.get("ai_frontier", []), item_map)

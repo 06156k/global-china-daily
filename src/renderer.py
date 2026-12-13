@@ -50,13 +50,13 @@ def _render_article_cards(
         fact = _esc(art.get("fact_detail", ""))
         refs_html = _render_ref_links(art.get("references") or [])
 
-        if section_type == "china":
+        if section_type in ("china", "politics"):
             angle = _esc(art.get("media_angle", ""))
             impact = _esc(art.get("impact", ""))
             insight_block = ""
             if angle:
                 insight_block += (
-                    '<div class="insight-box insight-china">'
+                    f'<div class="insight-box insight-{section_type}">'
                     '<div class="insight-label">外媒视角与口径</div>'
                     f'<p>{angle}</p></div>'
                 )
@@ -124,11 +124,16 @@ def _render_fallback_cards(items: List[Dict[str, Any]], section_type: str) -> st
 
 
 def select_quick_briefs(news_bundle: Dict[str, Any], limit: int = 15) -> List[Dict[str, Any]]:
-    """从三大板块挑选最具代表性的外媒原报道用于「原文速览」列表。"""
+    """从各大板块挑选最具代表性的外媒原报道用于「原文速览」列表。"""
     combined: List[Dict[str, Any]] = []
-    label_map = {"china": ("涉华", "china"), "global": ("全球", "global"), "ai": ("AI", "ai")}
-    for cat in ("china", "global", "ai"):
-        for it in news_bundle.get(cat, [])[:6]:
+    label_map = {
+        "china_politics": ("政局", "politics"),
+        "china": ("涉华", "china"),
+        "global": ("全球", "global"),
+        "ai": ("AI", "ai"),
+    }
+    for cat in ("china_politics", "china", "global", "ai"):
+        for it in news_bundle.get(cat, [])[:5]:
             copy_it = dict(it)
             copy_it["_cat_label"], copy_it["_cat_cls"] = label_map[cat]
             combined.append(copy_it)
@@ -236,18 +241,22 @@ def render_html_report(
     if is_ai_mode:
         overview = _esc(digest.get("daily_overview", ""))
         highlights = digest.get("top_highlights") or []
+        politics_html = _render_article_cards(digest.get("china_politics") or [], "politics")
         china_html = _render_article_cards(digest.get("china_focus") or [], "china")
         global_html = _render_article_cards(digest.get("global_headlines") or [], "global")
         ai_html = _render_article_cards(digest.get("ai_frontier") or [], "ai")
+        politics_count = len(digest.get("china_politics") or [])
         china_count = len(digest.get("china_focus") or [])
         global_count = len(digest.get("global_headlines") or [])
         ai_count = len(digest.get("ai_frontier") or [])
     else:
         overview = "当前未启用 AI 编译（未配置 DEEPSEEK_API_KEY 或接口暂时不可用），以下展示已按权威度与时效筛选的原始海外主流媒体报道。"
         highlights = [it["title"] for it in news_bundle.get("china", [])[:3]]
+        politics_html = _render_fallback_cards(news_bundle.get("china_politics", []), "politics")
         china_html = _render_fallback_cards(news_bundle.get("china", []), "china")
         global_html = _render_fallback_cards(news_bundle.get("global", []), "global")
         ai_html = _render_fallback_cards(news_bundle.get("ai", []), "ai")
+        politics_count = min(8, len(news_bundle.get("china_politics", [])))
         china_count = min(8, len(news_bundle.get("china", [])))
         global_count = min(8, len(news_bundle.get("global", [])))
         ai_count = min(8, len(news_bundle.get("ai", [])))
@@ -292,6 +301,8 @@ def render_html_report(
       --border: #E5E0D5;
       --china: #A61C2E;
       --china-bg: #FDF2F4;
+      --politics: #854D0E;
+      --politics-bg: #FEF9E7;
       --global: #1B4374;
       --global-bg: #F0F5FB;
       --ai: #5B21B6;
@@ -309,6 +320,8 @@ def render_html_report(
       --border: #2C303A;
       --china: #F06A7B;
       --china-bg: rgba(240, 106, 123, 0.12);
+      --politics: #FBBF24;
+      --politics-bg: rgba(251, 191, 36, 0.12);
       --global: #6BA6F2;
       --global-bg: rgba(107, 166, 242, 0.12);
       --ai: #B794F6;
@@ -435,6 +448,7 @@ def render_html_report(
       transition: all 0.15s ease;
     }}
     #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-politics:checked ~ .nav-bar label[for="tab-politics"],
     #tab-china:checked ~ .nav-bar label[for="tab-china"],
     #tab-global:checked ~ .nav-bar label[for="tab-global"],
     #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
@@ -443,12 +457,14 @@ def render_html_report(
       color: var(--bg);
       border-color: var(--text);
     }}
+    #tab-politics:checked ~ .section-block:not([data-section="politics"]),
     #tab-china:checked ~ .section-block:not([data-section="china"]),
     #tab-global:checked ~ .section-block:not([data-section="global"]),
     #tab-ai:checked ~ .section-block:not([data-section="ai"]),
     #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {{
       display: none;
     }}
+    #tab-politics:checked ~ #sec-overview,
     #tab-china:checked ~ #sec-overview,
     #tab-global:checked ~ #sec-overview,
     #tab-ai:checked ~ #sec-overview,
@@ -508,6 +524,7 @@ def render_html_report(
       padding-bottom: 8px;
       border-bottom: 2px solid var(--border);
     }}
+    .section-header.sec-politics {{ border-bottom-color: var(--politics); }}
     .section-header.sec-china {{ border-bottom-color: var(--china); }}
     .section-header.sec-global {{ border-bottom-color: var(--global); }}
     .section-header.sec-ai {{ border-bottom-color: var(--ai); }}
@@ -515,6 +532,7 @@ def render_html_report(
       font-size: 18px;
       font-weight: 800;
     }}
+    .sec-politics .section-title {{ color: var(--politics); }}
     .sec-china .section-title {{ color: var(--china); }}
     .sec-global .section-title {{ color: var(--global); }}
     .sec-ai .section-title {{ color: var(--ai); }}
@@ -551,6 +569,7 @@ def render_html_report(
       padding: 2px 8px;
       border-radius: 6px;
     }}
+    .tag-politics {{ background: var(--politics-bg); color: var(--politics); }}
     .tag-china {{ background: var(--china-bg); color: var(--china); }}
     .tag-global {{ background: var(--global-bg); color: var(--global); }}
     .tag-ai {{ background: var(--ai-bg); color: var(--ai); }}
@@ -588,6 +607,7 @@ def render_html_report(
       font-size: 14.2px;
       line-height: 1.65;
     }}
+    .insight-politics {{ background: var(--politics-bg); border-left: 3px solid var(--politics); }}
     .insight-china {{ background: var(--china-bg); border-left: 3px solid var(--china); }}
     .insight-global {{ background: var(--global-bg); border-left: 3px solid var(--global); }}
     .insight-ai {{ background: var(--ai-bg); border-left: 3px solid var(--ai); }}
@@ -596,6 +616,7 @@ def render_html_report(
       font-weight: 750;
       margin-bottom: 4px;
     }}
+    .insight-politics .insight-label {{ color: var(--politics); }}
     .insight-china .insight-label {{ color: var(--china); }}
     .insight-global .insight-label {{ color: var(--global); }}
     .insight-ai .insight-label {{ color: var(--ai); }}
@@ -662,6 +683,7 @@ def render_html_report(
       border-radius: 4px;
       font-size: 11px;
     }}
+    .badge-politics {{ background: var(--politics-bg); color: var(--politics); }}
     .badge-china {{ background: var(--china-bg); color: var(--china); }}
     .badge-global {{ background: var(--global-bg); color: var(--global); }}
     .badge-ai {{ background: var(--ai-bg); color: var(--ai); }}
@@ -765,6 +787,7 @@ def render_html_report(
     </header>
 
     <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-politics" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
@@ -773,7 +796,8 @@ def render_html_report(
     <nav class="nav-bar">
       <div class="tabs">
         <label class="tab-btn" for="tab-all">全部精读</label>
-        <label class="tab-btn" for="tab-china">海外看中国 ({china_count})</label>
+        <label class="tab-btn" for="tab-politics">中国政局 ({politics_count})</label>
+        <label class="tab-btn" for="tab-china">涉华经贸 ({china_count})</label>
         <label class="tab-btn" for="tab-global">全球要闻 ({global_count})</label>
         <label class="tab-btn" for="tab-ai">AI / 通信前沿 ({ai_count})</label>
         <label class="tab-btn" for="tab-briefs">原文速览</label>
@@ -789,9 +813,17 @@ def render_html_report(
       </div>
     </section>
 
+    <section class="section-block" data-section="politics">
+      <div class="section-header sec-politics">
+        <h2 class="section-title">外媒看中国政局与治理</h2>
+        <span class="section-count">共 {politics_count} 篇深度精读</span>
+      </div>
+      {politics_html}
+    </section>
+
     <section class="section-block" data-section="china">
       <div class="section-header sec-china">
-        <h2 class="section-title">海外主流媒体看中国</h2>
+        <h2 class="section-title">海外主流媒体看中国（经贸与外交）</h2>
         <span class="section-count">共 {china_count} 篇深度精读</span>
       </div>
       {china_html}
@@ -926,7 +958,8 @@ def render_markdown_report(
             if art.get("impact"):
                 lines.append(f"**后续观察**：{art['impact']}\n")
 
-    _append_section("一、海外主流媒体看中国", digest.get("china_focus", []), "media_angle", "外媒视角")
+    _append_section("零、外媒看中国政局与治理", digest.get("china_politics", []), "media_angle", "外媒视角")
+    _append_section("一、海外主流媒体看中国（经贸与外交）", digest.get("china_focus", []), "media_angle", "外媒视角")
     _append_section("二、全球重要新闻", digest.get("global_headlines", []), "why_it_matters", "为何重要")
     _append_section("三、AI 与前沿科技动态", digest.get("ai_frontier", []), "tech_takeaway", "技术与产业信号")
     return "\n".join(lines)

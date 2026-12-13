@@ -354,14 +354,19 @@ def fetch_all_news(
     max_age = timedelta(days=5)
 
     tasks: List[Tuple[str, Dict[str, Any]]] = []
-    for category in ("china", "global", "ai"):
+    for category in ("china_politics", "china", "global", "ai"):
         for fcfg in feeds_cfg.get(category, []):
             tasks.append((category, fcfg))
 
-    raw_by_cat: Dict[str, List[Dict[str, Any]]] = {"china": [], "global": [], "ai": []}
+    raw_by_cat: Dict[str, List[Dict[str, Any]]] = {
+        "china_politics": [],
+        "china": [],
+        "global": [],
+        "ai": [],
+    }
     feed_stats: List[Dict[str, Any]] = []
 
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=14) as pool:
         future_map = {
             pool.submit(_fetch_single_feed, fcfg, cat, now_utc, max_age, timeout): (cat, fcfg)
             for cat, fcfg in tasks
@@ -381,12 +386,17 @@ def fetch_all_news(
             if items:
                 raw_by_cat[cat].extend(items)
 
-    # 跨池智能去重与摘要升级：若同一标题在官方直连 RSS 中自带完整英文导语，自动替换干瘪版本
+    # 跨池智能去重与摘要升级：优先保留 china_politics 专属政局报道，再保留 china/ai/global
     seen_items_by_key: Dict[str, Dict[str, Any]] = {}
-    dedup_by_cat: Dict[str, List[Dict[str, Any]]] = {"china": [], "global": [], "ai": []}
+    dedup_by_cat: Dict[str, List[Dict[str, Any]]] = {
+        "china_politics": [],
+        "china": [],
+        "global": [],
+        "ai": [],
+    }
     skipped_by_history = 0
 
-    for cat in ("china", "ai", "global"):
+    for cat in ("china_politics", "china", "ai", "global"):
         for it in raw_by_cat[cat]:
             title = it["title"]
             if len(title) < 10 or _is_noise(title, noise_keywords):
@@ -414,11 +424,16 @@ def fetch_all_news(
             dedup_by_cat[cat].append(it)
 
     # 计算跨媒体同题共振信号
-    all_unique = dedup_by_cat["china"] + dedup_by_cat["global"] + dedup_by_cat["ai"]
+    all_unique = (
+        dedup_by_cat["china_politics"]
+        + dedup_by_cat["china"]
+        + dedup_by_cat["global"]
+        + dedup_by_cat["ai"]
+    )
     _annotate_cross_source_resonance(all_unique)
 
     cleaned_by_cat: Dict[str, List[Dict[str, Any]]] = {}
-    for cat in ("china", "global", "ai"):
+    for cat in ("china_politics", "china", "global", "ai"):
         boost_rules = boost_cfg.get(cat, [])
         for it in dedup_by_cat[cat]:
             it["score"] = _score_item(it, it["weight"], boost_rules, now_utc)
@@ -428,9 +443,13 @@ def fetch_all_news(
     ok_feeds = sum(1 for s in feed_stats if s["ok"] and s["count"] > 0)
     total_feeds = len(feed_stats)
     with_summary_cnt = sum(
-        1 for cat in ("china", "global", "ai") for it in cleaned_by_cat[cat] if len(it.get("summary", "")) >= 35
+        1
+        for cat in ("china_politics", "china", "global", "ai")
+        for it in cleaned_by_cat[cat]
+        if len(it.get("summary", "")) >= 35
     )
     return {
+        "china_politics": cleaned_by_cat["china_politics"],
         "china": cleaned_by_cat["china"],
         "global": cleaned_by_cat["global"],
         "ai": cleaned_by_cat["ai"],
