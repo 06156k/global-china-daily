@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="海外视野日报" />
+  <title>海外视野 · 每日全球与涉华精读 · 2026-12-13</title>
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --surface: #FFFFFF;
+      --surface-soft: #FAF9F5;
+      --text: #1A1A1A;
+      --text-secondary: #4A4A4A;
+      --muted: #767676;
+      --border: #E5E0D5;
+      --china: #A61C2E;
+      --china-bg: #FDF2F4;
+      --global: #1B4374;
+      --global-bg: #F0F5FB;
+      --ai: #5B21B6;
+      --ai-bg: #F5F1FD;
+      --shadow: 0 2px 10px rgba(26, 26, 26, 0.04);
+      --radius: 14px;
+    }
+    [data-theme="dark"] {
+      --bg: #121316;
+      --surface: #1C1E24;
+      --surface-soft: #23262E;
+      --text: #ECEEF2;
+      --text-secondary: #C5CAD3;
+      --muted: #8E95A3;
+      --border: #2C303A;
+      --china: #F06A7B;
+      --china-bg: rgba(240, 106, 123, 0.12);
+      --global: #6BA6F2;
+      --global-bg: rgba(107, 166, 242, 0.12);
+      --ai: #B794F6;
+      --ai-bg: rgba(183, 148, 246, 0.12);
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(48px + env(safe-area-inset-bottom));
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding: 20px 0 16px;
+      border-bottom: 2px solid var(--text);
+      margin-bottom: 14px;
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .archive-select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 12px;
+      outline: none;
+    }
+    .theme-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .masthead h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .masthead-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .meta-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    /* Pure CSS Tabs (works even when JS or localStorage is restricted) */
+    .tab-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg);
+      padding: 10px 0;
+      margin: 0 -16px 14px;
+      padding-left: 16px;
+      padding-right: 16px;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      display: inline-block;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+    #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-china:checked ~ .nav-bar label[for="tab-china"],
+    #tab-global:checked ~ .nav-bar label[for="tab-global"],
+    #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
+    #tab-briefs:checked ~ .nav-bar label[for="tab-briefs"] {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    #tab-china:checked ~ .section-block:not([data-section="china"]),
+    #tab-global:checked ~ .section-block:not([data-section="global"]),
+    #tab-ai:checked ~ .section-block:not([data-section="ai"]),
+    #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {
+      display: none;
+    }
+    #tab-china:checked ~ #sec-overview,
+    #tab-global:checked ~ #sec-overview,
+    #tab-ai:checked ~ #sec-overview,
+    #tab-briefs:checked ~ #sec-overview {
+      display: none;
+    }
+
+    /* Overview Hero */
+    .overview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .overview-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--china);
+      margin-bottom: 8px;
+    }
+    .overview-text {
+      font-size: 15.5px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+    .highlights-box {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--text);
+    }
+    .highlights-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .highlights-list {
+      padding-left: 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .highlights-list li { margin-bottom: 4px; }
+    .highlights-list li:last-child { margin-bottom: 0; }
+
+    /* Sections */
+    .section-block { margin-bottom: 28px; }
+    .section-block.hidden { display: none; }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    .section-header.sec-china { border-bottom-color: var(--china); }
+    .section-header.sec-global { border-bottom-color: var(--global); }
+    .section-header.sec-ai { border-bottom-color: var(--ai); }
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .sec-china .section-title { color: var(--china); }
+    .sec-global .section-title { color: var(--global); }
+    .sec-ai .section-title { color: var(--ai); }
+    .section-count {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Cards */
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .card-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .topic-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-china { background: var(--china-bg); color: var(--china); }
+    .tag-global { background: var(--global-bg); color: var(--global); }
+    .tag-ai { background: var(--ai-bg); color: var(--ai); }
+    .src-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-left: auto;
+    }
+    .src-pill {
+      font-size: 11px;
+      color: var(--muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .card-title {
+      font-size: 17.5px;
+      font-weight: 750;
+      line-height: 1.42;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .card-body {
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      text-align: justify;
+    }
+    .insight-box {
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 14.2px;
+      line-height: 1.65;
+    }
+    .insight-china { background: var(--china-bg); border-left: 3px solid var(--china); }
+    .insight-global { background: var(--global-bg); border-left: 3px solid var(--global); }
+    .insight-ai { background: var(--ai-bg); border-left: 3px solid var(--ai); }
+    .insight-label {
+      font-size: 12px;
+      font-weight: 750;
+      margin-bottom: 4px;
+    }
+    .insight-china .insight-label { color: var(--china); }
+    .insight-global .insight-label { color: var(--global); }
+    .insight-ai .insight-label { color: var(--ai); }
+    .impact-line {
+      font-size: 13.8px;
+      color: var(--text-secondary);
+      padding: 8px 12px;
+      background: var(--surface-soft);
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .impact-tag {
+      font-weight: 700;
+      color: var(--text);
+      margin-right: 4px;
+    }
+    .ref-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+    .ref-link {
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .ref-link:hover { color: var(--text); text-decoration: underline; }
+
+    /* Quick Briefs (Expandable Translation) */
+    .brief-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .brief-item {
+      border-bottom: 1px solid var(--border);
+      transition: background 0.15s ease;
+    }
+    .brief-item:last-child { border-bottom: none; }
+    .brief-item[open] { background: var(--surface-soft); }
+    .brief-summary {
+      display: block;
+      padding: 14px 16px;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .brief-summary::-webkit-details-marker { display: none; }
+    .brief-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .mini-badge {
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .badge-china { background: var(--china-bg); color: var(--china); }
+    .badge-global { background: var(--global-bg); color: var(--global); }
+    .badge-ai { background: var(--ai-bg); color: var(--ai); }
+    .brief-mode {
+      font-size: 10.5px;
+      font-weight: 650;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .mode-full { background: #E7F6EC; color: #166534; }
+    .mode-digest { background: var(--surface-soft); color: var(--muted); border: 1px solid var(--border); }
+    [data-theme="dark"] .mode-full { background: rgba(34, 197, 94, 0.16); color: #86EFAC; }
+    .brief-time { margin-left: auto; }
+    .brief-chevron {
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 0.2s ease;
+      margin-left: 4px;
+    }
+    .brief-item[open] .brief-chevron { transform: rotate(180deg); color: var(--text); }
+    .brief-title {
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.48;
+      color: var(--text);
+    }
+    .brief-orig {
+      font-size: 12.2px;
+      line-height: 1.4;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .brief-expand {
+      padding: 0 16px 15px;
+      border-top: 1px dashed var(--border);
+      margin-top: 2px;
+      padding-top: 12px;
+    }
+    .brief-detail {
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      text-align: justify;
+      margin-bottom: 10px;
+    }
+    .brief-kp {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--global);
+      border-radius: 8px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+    }
+    .brief-actions {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .empty-tip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span>2026-12-13 · 早报</span>
+        <div class="controls">
+          <select id="archiveSelect" class="archive-select" aria-label="往期归档">
+            <option value="index.html">最新一期 (2026-12-13)</option>
+<option value="2026-12-13.html" selected>2026-12-13</option>
+          </select>
+          <button id="themeToggle" class="theme-btn" type="button">深色</button>
+        </div>
+      </div>
+      <h1>海外视野 · 每日全球与涉华精读</h1>
+      <div class="masthead-sub">主流外媒看中国 × 全球要闻 × AI 前沿动态</div>
+      <div class="meta-strip">
+        <span class="meta-pill">DeepSeek 深度精读版</span>
+        <span class="meta-pill">成功抓取 25/25 个海外信源</span>
+        <span class="meta-pill">更新于 2026-12-13 17:08</span>
+      </div>
+    </header>
+
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-briefs" />
+
+    <nav class="nav-bar">
+      <div class="tabs">
+        <label class="tab-btn" for="tab-all">全部精读</label>
+        <label class="tab-btn" for="tab-china">海外看中国 (6)</label>
+        <label class="tab-btn" for="tab-global">全球要闻 (5)</label>
+        <label class="tab-btn" for="tab-ai">AI 前沿 (5)</label>
+        <label class="tab-btn" for="tab-briefs">原文速览</label>
+      </div>
+    </nav>
+
+    <section class="overview-card" id="sec-overview">
+      <div class="overview-kicker">TODAY'S BRIEFING · 今日 1 分钟导读</div>
+      <p class="overview-text">今日海外视野的主轴是「G20 迈阿密峰会前的三角博弈」：特朗普与习近平将在峰会晚宴再度会面，但英伟达芯片外流风波令中美关系在贸易休战表象下暗流涌动，习近平据报正为休战之外的更大较量做准备；与此同时，加拿大与印度签署覆盖95%关税的贸易协定、特朗普将在峰会期间与越南签约，显示美国关税压力正重塑亚太与美洲的贸易版图。俄乌方向，普京与泽连斯基分别与特朗普通话后支持圣诞与新年停火并敲定换俘，但泽连斯基被排除在G20之外引发争议。AI领域，OpenAI发布可原生理解音视频的GPT-6.3 Astra，却同时被曝产品收入未达标、硬件计划推迟，英伟达则以「只租不卖」应对芯片走私，中美AI竞合与资本纪律同步收紧。</p>
+      <div class="highlights-box">
+        <div class="highlights-title">今日 3 大必看焦点</div>
+        <ul class="highlights-list"><li>习特将在G20晚宴再会，英伟达芯片外流令中美关系路径更崎岖</li><li>加拿大印度签贸易协定削减95%关税，特朗普关税威胁阴影笼罩</li><li>OpenAI发布GPT-6.3 Astra原生理解音视频，但产品收入未达标42%</li></ul>
+      </div>
+    </section>
+
+    <section class="section-block" data-section="china">
+      <div class="section-header sec-china">
+        <h2 class="section-title">海外主流媒体看中国</h2>
+        <span class="section-count">共 6 篇深度精读</span>
+      </div>
+      
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">01</span>
+                <span class="topic-tag tag-china">中美经贸</span>
+                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">路透</span><span class="src-pill">彭博</span><span class="src-pill">联合早报</span></div>
+              </div>
+              <h3 class="card-title">习特G20晚宴再会，芯片风波添变数</h3>
+              <p class="card-body">据美联社与路透社报道，特朗普将在迈阿密G20峰会结束后设晚宴招待习近平，美国官员刻意淡化紧张气氛；彭博社称习近平已启程赴美出席峰会，央视亦证实此行。联合早报指出，中美贸易休战在科技竞争加剧的背景下得以维持，但学者警告明年可能爆发新一轮科技战。美联社强调，英伟达芯片外流事件令中美关系路径更为崎岖。南华早报分析，此次G20会面可能为特朗普提供巩固其对华政治遗产的机会。另据彭博社，习近平正为贸易休战之外的更大较量做准备。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>美联社与路透社侧重会晤安排与「淡化紧张」的官方口径；彭博社与联合早报更强调休战的脆弱性与明年科技战风险；南华早报则从特朗普国内政治遗产角度切入。整体看，西方媒体在「会晤象征意义」与「结构性对抗」之间保持张力叙事。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 会晤本身难改中美科技与贸易的结构性摩擦，市场应关注晚宴后是否释放芯片出口管制或关税豁免的具体信号，以及明年一季度科技战是否升级。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYk92dWI4OWdLOUxVeEY0Wm1DTkJoNl9lQ3BXV3RuRURvMXZxWnJ2QzQ1RWNhYmJmRXZ1R1pmSVRpd3RxQUtxSE1CS2htSnVzRmFCNFdsUDAwSGs3d3JkSFdYV29VelVDOWQ2VHRteG9MbFJ1VEpqSy14TkxWTHhXcm5fb1RDbm9SX0ZjSlJaZFlRMmRnY2pGMXhFUUFqNkpVeVhzZzR2U3BWaXgtZHZ5VEF0MzVXcFFVTFAtNXI2dlJKSl9kVnI3VzVQYlVKdnlX?oc=5" target="_blank" rel="noopener noreferrer">联合早报 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg.com 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">02</span>
+                <span class="topic-tag tag-china">科技博弈</span>
+                <div class="src-group"><span class="src-pill">日经亚洲</span></div>
+              </div>
+              <h3 class="card-title">中美AI安全对话因芯片出口新限制受挫</h3>
+              <p class="card-body">日经亚洲报道，在美方新一轮芯片出口管制出台后，中美AI安全对话陷入停滞。该报道将对话受阻与出口限制直接挂钩，显示两国在人工智能安全这一本应「去政治化」的议题上，仍难以摆脱芯片与算力管制的牵连。此前双方曾就AI安全保持沟通渠道，但最新管制措施令对话氛围恶化。报道未披露对话暂停的具体层级与恢复时间表。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>日经亚洲从亚洲视角切入，强调出口管制对技术对话的外溢效应，与欧美媒体聚焦峰会外交形成互补，凸显「安全对话」正被「芯片管制」绑架的现实。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> AI安全对话停滞意味着中美在风险管控上的护栏变薄，后续需关注双方是否在G20期间或之后重启技术层沟通，以及管制清单是否进一步扩大。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdC1BYlRJc0dIXzJpNzFfTmNfNC03cUJaTTNMZndCNU1vX3E5aDAwalFhRlctVEJ4MWFoQXN6NEgtaUJpekZlU1lBd1VsbnRoS0FXVTl1YnRWaTVublJESVNFQXFndFU4Tk16NDBuSnUwWG1RYUY1V3hBREltSy0wQjhkNUpqTGtuMV81TGtjc28yVU9WLW9adi1YT3lQaXN2RHJCV3FIZ0NyX1hIeG1RU1dINkVoSlZ1eHQ3TUdXNXhZZkN2TUgtM1N4LXh0VUZRUnc?oc=5" target="_blank" rel="noopener noreferrer">Nikkei Asia 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">03</span>
+                <span class="topic-tag tag-china">地缘外交</span>
+                <div class="src-group"><span class="src-pill">南华早报</span><span class="src-pill">FT</span><span class="src-pill">路透</span></div>
+              </div>
+              <h3 class="card-title">加拿大印度签贸易协定，亚太版图生变</h3>
+              <p class="card-body">据南华早报、金融时报与路透社报道，加拿大与印度签署贸易协定，将削减或降低95%的关税，并在农业关税上作出让步、附带投资承诺。南华早报指出，此举发生在加拿大对华接触之后，且正值特朗普关税威胁 looming。路透社补充，协定包含农业关税优惠与投资承诺。该协定被视为加拿大在美中之间寻求贸易多元化的动作，也反映印度在亚太贸易网络中地位上升。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报将加印协定置于「加拿大对华接触」与「特朗普关税威胁」的双重背景下解读；FT与路透社更侧重协定本身的关税覆盖比例与农业让步细节，叙事重心在贸易自由化而非地缘对冲。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 加印协定可能削弱美国关税施压的联盟效应，也为中国观察「中等强国绕开美国重组贸易链」提供样本，后续关注协定生效时间及是否引发特朗普报复性关税。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5" target="_blank" rel="noopener noreferrer">South China Morning Post 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDF1dmhGOHM3dzdIOGpFYWFsaEpPTEdreG1lQ0xmUTMxbmd0ekk0RDFWRUh6clVma05tcEhZQV84UFdGb0IwN0t1Y19MUGtrdTEyNUVmeG1FQjFYOVo5TlpvcVVGdEIxZXRmbldMME40OTdJZG4zNDBHeE9ubzBoMlVlemc?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">04</span>
+                <span class="topic-tag tag-china">产业链</span>
+                <div class="src-group"><span class="src-pill">路透</span><span class="src-pill">南华早报</span><span class="src-pill">TechCrunch</span></div>
+              </div>
+              <h3 class="card-title">英伟达改卖为租，防芯片流入中国</h3>
+              <p class="card-body">路透社报道，英伟达正以「出租而非出售」的方式提供芯片，并承担老化硬件的风险；南华早报进一步指出，英伟达将对Vera Rubin AI系统采取只租不卖模式，以遏制芯片流向中国。TechCrunch报道，英伟达CEO黄仁勋本月第三次在国会作证，阐述其防止芯片外流的计划。此外，路透社报道一名中国高管在美国英伟达芯片案中被起诉，其公司称运营正常。多重动作显示英伟达在出口管制压力下调整商业模式。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透社聚焦商业模式转变与硬件折旧风险；南华早报强调「防流入中国」的政策动机；TechCrunch则从黄仁勋国会作证的政治压力切入。三家媒体共同勾勒出英伟达在合规与营收之间的艰难平衡。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 只租不卖模式可能降低芯片二次流转风险，但也改变AI算力的资本开支结构，中国云厂商与AI企业的获取成本与合规路径将受影响，需关注后续租赁定价与管制细则。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">05</span>
+                <span class="topic-tag tag-china">地缘外交</span>
+                <div class="src-group"><span class="src-pill">AP</span></div>
+              </div>
+              <h3 class="card-title">马来西亚赞中国贸易更公平，铁路通车</h3>
+              <p class="card-body">美联社报道，马来西亚总理安瓦尔称赞中国贸易「更公平」，并出席一条由中国支持的重大铁路链接的开通仪式。该铁路项目被视为中马共建「一带一路」的标志性成果，安瓦尔在仪式上将对华贸易的公平性与基础设施合作相挂钩。报道未披露铁路的具体里程与投资额，但强调这是马来西亚近期对华示好的重要动作，与区域国家在中美之间的平衡策略相呼应。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>美联社以「安瓦尔赞中国贸易更公平」为标题，突出东南亚领导人对中美贸易模式的对比评价，叙事上偏向呈现中国在区域经济中的吸引力，与西方媒体对华谨慎基调形成对照。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 铁路通车与高层表态强化中国在东南亚的基建存在，后续关注该项目是否延伸至区域互联互通网络，以及马来西亚在美中之间的平衡是否引发美国关税或投资审查压力。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3A0QVBLLUpPLWFaQWdvZ2RjUm1sRVNLcHpWMnJTSlYySVB1UzJTWGlxN2lfY0JHUl9tRTV1MWp3aFdlN3JkUDhZa2otUHdoMlNpVWw0YUU0QnpDUU4wOEl5clhMZWxGLTlYc3Y2azRRbGhVSUp6VTdNQi1QbDlSb054cWd0SHpzSnhCdTYzbw?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">06</span>
+                <span class="topic-tag tag-china">社会观察</span>
+                <div class="src-group"><span class="src-pill">BBC</span></div>
+              </div>
+              <h3 class="card-title">中国毕业生求职难，学历信仰动摇</h3>
+              <p class="card-body">BBC报道，一名中国顶尖学生投出500份申请仍未能找到工作，折射出中国毕业生在经济放缓背景下的就业困境。报道称，对许多中国毕业生而言，「学历带来更好生活」的信念正在瓦解。该报道以个体案例切入，呈现青年失业压力对家庭预期与社会心态的冲击。报道未提供全国失业率数据，但以「500份申请无果」的细节强化叙事张力。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>BBC以个人故事为叙事主线，侧重社会心理与预期变化，属于典型的西方媒体「个体化」报道框架；与日经、早报等偏宏观数据的报道相比，更强调青年群体的挫败感与结构性压力。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 青年就业是中国内需与消费信心的关键变量，后续关注稳就业政策是否加码、服务业与平台经济吸纳能力，以及社会预期变化对消费与房地产的传导。</div>
+              <div class="ref-row"><a class="ref-link" href="https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC News 原文 ↗</a></div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="global">
+      <div class="section-header sec-global">
+        <h2 class="section-title">全球重要新闻</h2>
+        <span class="section-count">共 5 篇深度精读</span>
+      </div>
+      
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">01</span>
+                <span class="topic-tag tag-global">地缘政治</span>
+                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">BBC</span><span class="src-pill">经济学人</span><span class="src-pill">半岛</span></div>
+              </div>
+              <h3 class="card-title">俄乌支持节日停火，换俘敲定</h3>
+              <p class="card-body">据美联社与BBC报道，特朗普称普京已同意与乌克兰实施两个节日停火，并敲定换俘；普京与泽连斯基分别与特朗普通话讨论换俘与停火方案。经济学人简报亦确认俄乌支持节日停火、美国政府避免停摆。半岛电视台报道，特朗普称普京将以视频方式参加G20，泽连斯基则抨击乌克兰被排除在峰会之外。经济学人另文警告「特朗普再次威胁乌克兰」，显示停火背后仍有压力博弈。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>节日停火若落实，将短暂缓和能源与粮食市场风险溢价，但停火范围有限且泽连斯基被排除在G20之外，说明和平进程仍由大国主导，后续关注停火是否延续至节后及换俘执行情况。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">02</span>
+                <span class="topic-tag tag-global">宏观央行</span>
+                <div class="src-group"><span class="src-pill">彭博</span><span class="src-pill">路透</span></div>
+              </div>
+              <h3 class="card-title">G7央行收官：ECB、BOE、BOJ齐加息</h3>
+              <p class="card-body">彭博社报道，欧洲央行、英国央行与日本央行将在2026年收官阶段加息，完成G7加息「全扫」。路透社报道，美联储政策制定者对通胀路径表达担忧；彭博社称美联储官员Goolsbee认为官方在通胀问题上存在落后风险。此外，路透社报道纽约联储将重启储备管理购买，巴西通胀回升而央行维持高利率。多重信号显示全球货币政策仍偏紧。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>G7同步加息将推高全球融资成本，压制风险资产与新兴市场资本流动，对中国而言，外需与汇率压力上升，后续关注美联储12月点阵图与日央行加息节奏。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVU1bkRNRXpucDFldW5TQmpDUlFuWFVnZ1RQRlZKMWlkWk1JcHdMUTRsR2pkR2lFRFhQUEJGblRLbzJnWEVLWHE1cWVPdV9ZYzdxWVBNRC1vcjYtNEo4a3puYWQ4cW9kS3hYWTNwLUpRdWZ2a0ZueW44QnQ3RkNGTFVlQi13c3hycXc2U0stWEpodndERFlBNndmU2h0bnB1YXRyQ0loUnB2U3dpOFpNUHA4c24xUQ?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg.com 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3d0ODFnVElPQ2Q5dHZKUG9nZmw2RXBOQTF6cWxjYmpqcUEzbTBGUXA4WWVBZ29jY0ZhRnJheXV1OVJldm9Jb2NEWE1DdHh5NkttYWtXWGl1eUFTZUJ4OXkzNjdkTkQ1SDBJNy1iQTNYS2FDdEk2Ukx3ZzZWX1Q0QU9VQTh1b1F3R1J3Qi1fdUUwMFhlNWt2bUZVcW1ENk9Ed1kweTJ2NGhXSmp1eEE?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg.com 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">03</span>
+                <span class="topic-tag tag-global">能源贸易</span>
+                <div class="src-group"><span class="src-pill">路透</span><span class="src-pill">纽约时报</span></div>
+              </div>
+              <h3 class="card-title">美墨G20贸易协定恐难达成</h3>
+              <p class="card-body">路透社报道，美墨在G20期间达成贸易协定的可能性不大，因华盛顿正加大关税压力。纽约时报分析，美国对亚洲的贸易与技术施压可能成为墨西哥的「机会」，即墨西哥或可承接部分转移产能。两篇报道共同勾勒出美国关税政策在美洲的连锁效应：对墨施压与对亚洲施压并行，区域贸易格局面临重组。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>美墨协定搁浅意味着北美贸易不确定性延续，墨西哥作为「近岸外包」受益者的角色与关税风险并存，对中国出口企业而言，需关注产能经墨西哥转口的合规风险。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">04</span>
+                <span class="topic-tag tag-global">欧美政局</span>
+                <div class="src-group"><span class="src-pill">FT</span></div>
+              </div>
+              <h3 class="card-title">乌克兰央行行长因与泽连斯基紧张辞职</h3>
+              <p class="card-body">金融时报报道，乌克兰央行行长因与总统泽连斯基的紧张关系而辞职。该报道未披露具体冲突细节，但将辞职归因于双方在货币政策或机构独立性上的分歧。此举发生在乌克兰战时经济承压、外部援助不确定性上升的背景下，可能影响乌克兰的汇率稳定与与国际货币基金组织的合作节奏。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>央行行长辞职可能削弱乌克兰宏观政策连续性，影响战时融资与汇率稳定，后续关注继任者是否维持紧缩立场及IMF援助谈判进展。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFYyRVd2U3RMVFdNX3VvNnNCSkttTlFqQ25kTE1GZXR0ZDRCNFFSQUJfaVh2cWkwdGRCbXFFRWM1SHVfbEtCbVU0dEJxZW54MUVCOTMwSjdRUWpqaDl6T1k1WnJ3T3p0eWxRSlhUQWpsOUw5VVEtbEd4TnhsYXEtVXBVY2k?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">05</span>
+                <span class="topic-tag tag-global">欧美政局</span>
+                <div class="src-group"><span class="src-pill">WSJ</span><span class="src-pill">纽约时报</span></div>
+              </div>
+              <h3 class="card-title">欧洲右转与战争边缘：两篇WSJ警示</h3>
+              <p class="card-body">华尔街日报发表两篇评论/报道：一篇称「欧洲正处于战争边缘，却无人愿承认」，另一篇聚焦「两位女性推动欧洲右转」。纽约时报报道，法国戛纳市长搅动法国选举；另据纽约时报，乌克兰前陆军总司令称西方对俄罗斯威胁准备不足。半岛电视台另报道美国参议员展示装饰成圣诞风格的炸弹外壳引发争议。多篇报道共同呈现欧洲政治右转与安全焦虑交织的图景。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>欧洲政治右转与安全焦虑可能影响对乌援助、对华政策协调与防务开支，后续关注法国选举走向、北约防务承诺及欧洲对华贸易政策是否趋硬。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGhPaFdfSUF3NktyakFsckt2VzlIZnc2LWZBajBzcktPZnRDeDJGRVpvWktYV2ZkcU9Za0NtRzZjX3hiVlZWbzdpQWJvRXN4TmNlOVJLbzFVeFVRRGZJMXRXeUcyOTZvUmItdW1GOUdXVmV2QTVVSjk1eEZpTWxtNkdyVVhZd1JYdUxJ?oc=5" target="_blank" rel="noopener noreferrer">The New York Times 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1BtZ2RvRFNpRUgzZmZHU0tMeUpScmpUSl9yRmxfMVdkMENpNS1qZ2ZSNi10LThudTg0QUwxNC1FWXI3Ni1JZHRfclMwZDFwX0Q5RWthR19RSWxNaXJSVUVEcmlqRzlGakgxMFU5ZzdwOEFVVzlReHFTR0paQlN4c1ctcUZNV0lxX1FZSjBn?oc=5" target="_blank" rel="noopener noreferrer">The New York Times 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5" target="_blank" rel="noopener noreferrer">WSJ 原文 ↗</a></div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="ai">
+      <div class="section-header sec-ai">
+        <h2 class="section-title">AI 与前沿科技动态</h2>
+        <span class="section-count">共 5 篇深度精读</span>
+      </div>
+      
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">01</span>
+                <span class="topic-tag tag-ai">大模型进展</span>
+                <div class="src-group"><span class="src-pill">路透</span><span class="src-pill">The Verge</span></div>
+              </div>
+              <h3 class="card-title">OpenAI发布GPT-6.3 Astra，原生理解音视频</h3>
+              <p class="card-body">路透社与The Verge报道，OpenAI发布新一代旗舰模型GPT-6.3 Astra，称其更高效，并首次实现原生理解音频与视频——不再需要先将动态与声音拆解为静态图像和文字转录再处理。OpenAI表示该模型旨在追赶Anthropic。The Verge强调「原生感知」是核心卖点，意味着多模态处理从「拼接式」转向「端到端」。报道未披露具体参数规模与定价。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>原生音视频理解将降低多模态应用的延迟与信息损失，利好实时交互、视频分析与Agent场景；但OpenAI同时面临收入与硬件计划压力，模型迭代能否转化为商业回报是关键观察点。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">The Verge AI 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">02</span>
+                <span class="topic-tag tag-ai">资本与监管</span>
+                <div class="src-group"><span class="src-pill">彭博</span><span class="src-pill">路透</span></div>
+              </div>
+              <h3 class="card-title">OpenAI收入未达标42%，硬件计划推迟</h3>
+              <p class="card-body">彭博社报道，OpenAI产品收入较目标低42%；路透社援引Fortune报道称，OpenAI不会按计划在2026年揭晓其硬件设备。两则消息叠加，显示OpenAI在模型竞赛之外面临商业化与产品节奏的双重压力。此前OpenAI刚发布GPT-6.3 Astra，但收入缺口与硬件延期表明，技术领先尚未完全转化为营收。报道未披露收入目标的具体金额。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>收入缺口与硬件延期反映AI头部公司「高投入、慢变现」的结构性矛盾，可能促使OpenAI调整定价与企业服务策略，也为其竞争对手Anthropic、谷歌提供追赶窗口。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg.com 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">03</span>
+                <span class="topic-tag tag-ai">资本与监管</span>
+                <div class="src-group"><span class="src-pill">路透</span></div>
+              </div>
+              <h3 class="card-title">Anthropic将纳入纳斯达克100指数</h3>
+              <p class="card-body">路透社报道，Anthropic将于12月21日加入纳斯达克100指数，与科技巨头并列。此举意味着Anthropic的市值与流动性获得主流指数认可，将带来被动资金配置。报道未披露具体权重，但纳入指数通常反映公司规模与市场地位达到门槛。结合OpenAI收入未达标的消息，Anthropic在资本市场的相对强势更为突出。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>纳入纳指100将提升Anthropic的机构可见度与融资能力，强化其与OpenAI的双雄格局；对AI板块而言，指数化资金流入可能加剧头部集中，开发者生态与云合作将成为下一阶段竞争焦点。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">04</span>
+                <span class="topic-tag tag-ai">资本与监管</span>
+                <div class="src-group"><span class="src-pill">TechCrunch</span></div>
+              </div>
+              <h3 class="card-title">前OpenAI安全人士游说国会监管前沿AI</h3>
+              <p class="card-body">TechCrunch报道，前OpenAI与Anthropic的安全员工正推动立法，以放缓前沿AI开发。他们称，实验室内部的竞争压力削弱了确保AI安全的努力。这些「内部人」转向 lawmakers，试图通过外部监管约束前雇主。报道未披露具体立法草案内容，但显示AI安全议题正从公司内部治理转向公共政策博弈。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>安全内部人游说国会，意味着AI治理的「自律模式」受到挑战，若立法推进，前沿模型的训练与发布节奏可能受合规审查影响，对OpenAI、Anthropic等头部实验室的研发策略构成新变量。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">TechCrunch AI 原文 ↗</a></div>
+            </article>
+            
+
+            <article class="news-card">
+              <div class="card-meta">
+                <span class="card-num">05</span>
+                <span class="topic-tag tag-ai">芯片算力</span>
+                <div class="src-group"><span class="src-pill">TechCrunch</span><span class="src-pill">MIT科技评论</span></div>
+              </div>
+              <h3 class="card-title">英伟达紧缩波及Anthropic数据中心</h3>
+              <p class="card-body">TechCrunch报道，Nscale为Anthropic建设的数据中心因英伟达「紧缩时代」而暂停施工。MIT科技评论简报则聚焦英伟达的反走私计划与AI在IVF中的应用。两则报道共同显示，英伟达在出口管制与合规压力下调整算力供给节奏，进而影响下游AI基础设施项目。报道未披露暂停的具体原因与复工时间。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>数据中心停工反映算力供应链的「合规摩擦」正传导至AI公司的基础设施扩张，Anthropic的算力部署可能延迟；对行业而言，租赁模式与合规审查将重塑算力成本结构。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" target="_blank" rel="noopener noreferrer">TechCrunch AI 原文 ↗</a><a class="ref-link" href="https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/" target="_blank" rel="noopener noreferrer">MIT Technology Review 原文 ↗</a></div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="briefs">
+      <div class="section-header">
+        <h2 class="section-title">外媒原文快讯速览</h2>
+        <span class="section-count">点击任意条目展开中文译文</span>
+      </div>
+      <div class="brief-list">
+        
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-13 05:06 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普与习近平准备再次会晤，英伟达事件令美中关系更崎岖</div>
+                <div class="brief-orig">Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>英伟达事件叠加科技竞争，美中高层会晤面临更复杂背景</div>
+                <p class="brief-detail">美联社报道，特朗普与习近平正准备再次举行会晤，但英伟达相关事件的影响使美中关系面临更崎岖的道路。报道未披露会晤具体时间与地点。此前两国在贸易领域达成阶段性休战，但科技竞争持续升温，芯片出口管制等问题成为双边关系中的敏感议题。此次会晤筹备之际，双方在人工智能与半导体领域的博弈仍在延续，为高层互动增添不确定性。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5" target="_blank" rel="noopener noreferrer">查看 AP News 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Nikkei Asia</span>
+                  <span class="brief-time">12-12 10:40 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">日经亚洲：芯片出口新限制下美中AI安全对话受挫</div>
+                <div class="brief-orig">US-China AI safety talks falter under fresh chip export curbs</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>芯片出口新限制冲击美中AI安全对话，技术治理沟通受阻</div>
+                <p class="brief-detail">《日经亚洲》报道，在美国实施新一轮芯片出口限制的背景下，美中两国关于人工智能安全的对话遭遇挫折。报道称相关磋商未能顺利推进，但未提供具体细节。芯片出口管制一直是美中科技博弈的核心议题之一，美方以国家安全为由限制先进半导体对华出口，中方则对此表示反对。AI安全对话受挫意味着两国在新兴技术治理领域的沟通渠道面临压力，可能影响全球AI风险管控合作。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdC1BYlRJc0dIXzJpNzFfTmNfNC03cUJaTTNMZndCNU1vX3E5aDAwalFhRlctVEJ4MWFoQXN6NEgtaUJpekZlU1lBd1VsbnRoS0FXVTl1YnRWaTVublJESVNFQXFndFU4Tk16NDBuSnUwWG1RYUY1V3hBREltSy0wQjhkNUpqTGtuMV81TGtjc28yVU9WLW9adi1YT3lQaXN2RHJCV3FIZ0NyX1hIeG1RU1dINkVoSlZ1eHQ3TUdXNXhZZkN2TUgtM1N4LXh0VUZRUnc?oc=5" target="_blank" rel="noopener noreferrer">查看 Nikkei Asia 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">联合早报</span>
+                  <span class="brief-time">12-12 23:03 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">联合早报：美中贸易休战维持，科技竞争加剧，学者预警明年或现科技战</div>
+                <div class="brief-orig">US-China trade truce holds as tech rivalry intensifies ahead of fourth Xi-Trump meeting; scholars warn of fresh tech war next year</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>贸易休战难掩科技角力，学者预警明年或现新科技战</div>
+                <p class="brief-detail">《联合早报》报道，在第四次习特会前夕，美中贸易休战得以维持，但科技竞争持续加剧。学者警告称明年可能爆发新一轮科技战。报道指出，两国在贸易领域保持阶段性缓和，然而在半导体、人工智能等关键技术领域的角力并未停歇。第四次习特会即将举行，外界关注双方能否在科技议题上取得进展。学者的预警反映出市场对美中科技摩擦长期化的担忧。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYk92dWI4OWdLOUxVeEY0Wm1DTkJoNl9lQ3BXV3RuRURvMXZxWnJ2QzQ1RWNhYmJmRXZ1R1pmSVRpd3RxQUtxSE1CS2htSnVzRmFCNFdsUDAwSGs3d3JkSFdYV29VelVDOWQ2VHRteG9MbFJ1VEpqSy14TkxWTHhXcm5fb1RDbm9SX0ZjSlJaZFlRMmRnY2pGMXhFUUFqNkpVeVhzZzR2U3BWaXgtZHZ5VEF0MzVXcFFVTFAtNXI2dlJKSl9kVnI3VzVQYlVKdnlX?oc=5" target="_blank" rel="noopener noreferrer">查看 联合早报 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-13 02:20 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">泽连斯基再邀特朗普访乌，节日停火安排已定</div>
+                <div class="brief-orig">Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>泽连斯基再邀特朗普访乌，节日停火与美对乌政策受关注</div>
+                <p class="brief-detail">美联社报道，乌克兰总统泽连斯基再次邀请美国总统特朗普访问乌克兰，与此同时节日期间的停火安排已经确定。报道未说明停火的具体范围与期限。泽连斯基此前曾多次邀请特朗普访乌，此次在节日停火背景下再度发出邀请。特朗普在俄乌冲突问题上的立场备受关注，其与泽连斯基的互动可能影响美国对乌政策走向。停火安排能否落实及后续和平进程仍存不确定性。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5" target="_blank" rel="noopener noreferrer">查看 AP News 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">TechCrunch AI</span>
+                  <span class="brief-time">12-12 18:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">前OpenAI与Anthropic安全内部人士转向立法者，以约束前雇主</div>
+                <div class="brief-orig">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>前OpenAI和Anthropic安全员工加入Encode，推动立法强制AI公司限制递归自我改进并加强安全。</div>
+                <p class="brief-detail">过去一周，两名前安全员工——一位来自Anthropic，一位来自OpenAI——宣布计划将他们的AI安全斗争从实验室带到立法领域。</p><p class="brief-detail">他们属于越来越多的AI内部人士群体，这些人逐渐认为，开发世界上最强大AI系统的公司不能依靠自我监管，需要立法来强制它们采取行动。</p><p class="brief-detail">曾任职于Anthropic的加文·温伯格本周宣布辞职，加入倡导负责任AI发展的非营利组织Encode。最近被解雇的前OpenAI安全员工贾斯敏·王（她称解雇情况“可疑”）也加入了Encode。两人将为AI政策制定中更技术性的方面提供建议。</p><p class="brief-detail">“我们离拥有超人类能力如此之近，却离能够通过超级智能确保其安全如此之远，”温伯格告诉TechCrunch。“这些公司感觉被困在这场竞赛中……而他们没有采取足够措施摆脱困境。通过政策解决这一集体行动问题是最重要的事情。”</p><p class="brief-detail">Encode成立于2020年，已成为AI立法中的活跃参与者。它共同发起了加州SB 53法案——一项要求主要AI开发者更公开安全信息的2025年法律，并表示帮助通过了纽约的RAISE法案。现在它共同发起加州SB 27法案，名为《保持人类对AI的控制法案》，该法案将赋予州政府逐步升级的方式来强制放缓。例如，该法案将允许州政府限制用于前沿AI研发的计算资源，包括递归自我改进（RSI）。它还将强制开发者在最后一次更改前沿模型的“权重”（决定其行为的数值设置）后等待一段时间（具体时长仍在制定中），才能使用该模型推进前沿AI发展。</p><p class="brief-detail">“最终，限制RSI看起来就是限制AI发展的输入和AI循环，”王说，并指出计算能力等要素。</p><p class="brief-detail">王、温伯格以及今年离开AI实验室的越来越多的其他技术工作者将他们的行动归因于他们在这些公司内部目睹的情况，包括公开安全承诺与内部决策之间的差距、安全担忧让位于商业压力，以及在风险未解决和领域未知的情况下推动加速RSI。</p><p class="brief-detail">“Anthropic明确地、有意地奔向递归自我改进，”温伯格说。</p><p class="brief-detail">他说，他很高兴推动立法，要求现在对AI发展速度施加严格限制，“因为我们迫切需要时间发展更强的安全科学。”他说，当他在二月份加入Anthropic时，公司的AI模型Claude领导了约1%的研发工作。到八月，这一数字增长到约26%。在十一月的一份报告中，评估AI系统的非营利组织METR估计，AI本身可能对Anthropic模型改进速度的近期加速贡献了约80%，尽管它强调该数字高度不确定。</p><p class="brief-detail">王和温伯格都同意，在顶级专家确信可以安全实现之前，AI实验室不应试图达到RSI。</p><p class="brief-detail">温伯格还呼应了最近许多人提出的担忧：尽管Anthropic自称为“AI安全公司”，但它“从根本上试图获胜并率先到达，因为他们认为自己会处理得更好。”</p><p class="brief-detail">温伯格和王都描述了前雇主的工作场所文化，将竞争置于安全之上。他们说，在Anthropic和OpenAI，大多数员工专注于营销、销售、产品发布和新的AI能力，而不是安全和“对齐”——确保AI系统按人们意图行事的工作。</p><p class="brief-detail">据一位知情人士透露，这种模式延伸到OpenAI的安全研究。该公司吹嘘的许多工作，包括关于AI以非预期方式行为的报告和监控系统，最初是员工的个人项目，而非领导层的倡议。另一位消息人士证实了这一点，但提醒说OpenAI历史上所有重大研究进展都源于自下而上的文化。</p><p class="brief-detail">OpenAI反驳了这一说法，指出领导层曾两次决定暂停前沿模型训练，并因GPT-6.1 Astra未达到公司安全标准而推迟发布。</p><p class="brief-detail">“这些决定是在付出真实竞争代价的情况下由领导层做出的，”OpenAI发言人告诉TechCrunch。</p><p class="brief-detail">该公司补充说，领导层设定全公司研究优先级，并有意聘请世界上最优秀的研究人员来识别问题并寻求解决方案。</p><p class="brief-detail">在最近一篇关于“控制前沿节奏”的文章中，Anthropic CEO达里奥·阿莫代伊倡导立法，强制AI公司阻止“在安全性和保障性没有相应改进的情况下训练或部署达到某些能力阈值的模型”。他说，Anthropic已规定在使用能力显著更强的模型推进未来模型之前有14天的等待期，并将其下一个模型的预训练推迟了至少六周——尽管一些人认为时间不够。</p><p class="brief-detail">阿莫代伊还指出，Anthropic正在将数十名研究人员从提升AI能力的工作转移到使其更安全的工作上。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">查看 TechCrunch AI 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-11 13:06 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">巴西通胀回升，央行维持高利率</div>
+                <div class="brief-orig">Brazil Inflation Picks Up as Central Bank Holds Rates High</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>巴西通胀回升强化央行高利率立场，经济增长承压</div>
+                <p class="brief-detail">彭博社报道，巴西通胀出现回升，而该国央行继续将利率维持在高位。报道未披露具体通胀数据与利率水平。巴西央行此前为应对通胀压力而保持紧缩货币政策，此次通胀回升可能强化其维持高利率的立场。高利率环境对巴西经济增长构成制约，同时影响消费者与企业融资成本。市场关注巴西央行后续政策路径，以及通胀走势对拉美最大经济体的影响。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVU1bkRNRXpucDFldW5TQmpDUlFuWFVnZ1RQRlZKMWlkWk1JcHdMUTRsR2pkR2lFRFhQUEJGblRLbzJnWEVLWHE1cWVPdV9ZYzdxWVBNRC1vcjYtNEo4a3puYWQ4cW9kS3hYWTNwLUpRdWZ2a0ZueW44QnQ3RkNGTFVlQi13c3hycXc2U0stWEpodndERFlBNndmU2h0bnB1YXRyQ0loUnB2U3dpOFpNUHA4c24xUQ?oc=5" target="_blank" rel="noopener noreferrer">查看 Bloomberg.com 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-11 16:41 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美联储古尔斯比：官员们在通胀问题上可能落后</div>
+                <div class="brief-orig">Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>古尔斯比警示美联储或落后于通胀形势，政策预期受关注</div>
+                <p class="brief-detail">彭博社报道，美联储官员古尔斯比表示，他担心政策制定者在通胀问题上可能已经落后。古尔斯比指出存在官员们对通胀形势反应滞后的风险。这一表态反映出美联储内部对通胀路径的担忧。此前美联储在利率决策上面临平衡通胀与经济增长的挑战。古尔斯比的言论可能影响市场对美联储未来货币政策走向的预期，投资者关注后续经济数据与官员表态。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3d0ODFnVElPQ2Q5dHZKUG9nZmw2RXBOQTF6cWxjYmpqcUEzbTBGUXA4WWVBZ29jY0ZhRnJheXV1OVJldm9Jb2NEWE1DdHh5NkttYWtXWGl1eUFTZUJ4OXkzNjdkTkQ1SDBJNy1iQTNYS2FDdEk2Ukx3ZzZWX1Q0QU9VQTh1b1F3R1J3Qi1fdUUwMFhlNWt2bUZVcW1ENk9Ed1kweTJ2NGhXSmp1eEE?oc=5" target="_blank" rel="noopener noreferrer">查看 Bloomberg.com 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-11 20:50 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美联储决策者对通胀路径表示担忧</div>
+                <div class="brief-orig">Fed policymakers express concerns about inflation path</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美联储决策者忧心通胀路径，利率政策走向待观察</div>
+                <p class="brief-detail">路透社报道，美联储政策制定者对通胀路径表达了担忧。报道未具体说明哪些官员发表相关言论及详细内容。这一担忧出现在美联储评估货币政策立场之际，通胀走势直接影响利率决策。决策者的顾虑可能涉及通胀回落速度、劳动力市场紧张程度以及外部冲击等因素。市场密切关注美联储后续会议信号，以判断利率政策调整的时机与幅度。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-11 19:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">OpenAI发布GPT-6.3 Astra，力图追赶Anthropic</div>
+                <div class="brief-orig">OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>OpenAI推出GPT-6.3 Astra，AI大模型竞争持续升温</div>
+                <p class="brief-detail">路透社报道，OpenAI发布了GPT-6.3 Astra，旨在跟上竞争对手Anthropic的步伐。报道未披露该模型的具体性能参数与发布时间细节。OpenAI与Anthropic在人工智能大模型领域竞争激烈，双方不断推出新版本以争夺市场与技术领先地位。此次发布被视为OpenAI应对竞争压力的举措。AI行业迭代迅速，模型能力与安全性成为各方角力的重点，市场关注新模型的实际表现与应用前景。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">South China Morning Post</span>
+                  <span class="brief-time">12-13 01:53 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">加拿大在中国外联后敲定印度贸易协议，特朗普关税威胁逼近</div>
+                <div class="brief-orig">Canada seals India trade deal after China outreach, as Trump tariff threat looms</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>加拿大敲定印度贸易协议，应对特朗普关税威胁</div>
+                <p class="brief-detail">《南华早报》报道，加拿大在与印度接触后敲定了双边贸易协议，与此同时特朗普的关税威胁日益逼近。报道未提供协议具体条款。加拿大此前寻求拓展贸易伙伴以分散风险，此次与印度达成协议被视为其贸易多元化努力的一部分。特朗普的关税威胁给加拿大出口带来压力，加方需在复杂的外部环境中平衡与主要经济体的关系。该协议对加印经贸往来及地区贸易格局具有意义。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5" target="_blank" rel="noopener noreferrer">查看 South China Morning Post 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-12 21:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">彭博：欧洲央行、英国央行、日本央行加息将完成2026年G7收官</div>
+                <div class="brief-orig">ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>欧英日央行加息或完成G7紧缩收官，全球金融影响受关注</div>
+                <p class="brief-detail">彭博社报道，欧洲央行、英国央行与日本央行的加息行动将在2026年收官阶段完成对七国集团（G7）的覆盖。报道称这三大央行预计将实施加息，从而使G7成员在2026年末普遍进入加息周期。此前部分G7央行已采取紧缩措施。全球主要央行政策转向反映各国对通胀形势的应对。加息节奏与幅度将影响全球金融市场、汇率及资本流动，市场密切关注各央行后续指引。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5" target="_blank" rel="noopener noreferrer">查看 Bloomberg.com 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-11 20:05 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">英伟达以芯片销售换租赁，承担老旧硬件风险</div>
+                <div class="brief-orig">Nvidia trades chip sales for rentals, taking on risks of aging hardware</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>英伟达转向芯片租赁模式，承担硬件老化风险</div>
+                <p class="brief-detail">路透社报道，英伟达正将部分芯片销售转为租赁模式，从而承担与老旧硬件相关的风险。报道未披露具体交易规模与客户信息。这一转变意味着英伟达在商业模式上作出调整，从一次性销售转向提供租赁服务，可能涉及硬件折旧与残值风险。租赁模式有助于降低客户初始成本，但也使英伟达承担资产老化带来的财务压力。市场关注该策略对英伟达营收结构与风险敞口的影响。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-11 10:30 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">彭博：习近平准备在贸易休战之外与特朗普展开更大博弈</div>
+                <div class="brief-orig">Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>贸易休战之外美中博弈升级，习特会面临深层挑战</div>
+                <p class="brief-detail">彭博社报道，中国国家主席习近平正准备在贸易休战之外与美国总统特朗普展开更大规模的博弈。报道称双方在贸易领域的缓和并未消除更深层次的竞争。这一判断出现在美中科技竞争加剧、芯片出口管制等议题持续发酵的背景下。习近平与特朗普即将再次会晤，外界关注两国能否在贸易之外的领域管控分歧。报道反映出美中关系在休战表象下仍面临结构性挑战。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5" target="_blank" rel="noopener noreferrer">查看 Bloomberg.com 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Financial Times</span>
+                  <span class="brief-time">12-11 10:38 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">乌克兰央行行长因与泽连斯基关系紧张辞职</div>
+                <div class="brief-orig">Ukraine’s central bank governor resigns over tensions with Zelenskyy</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>乌克兰央行行长因与泽连斯基紧张关系辞职，政策连续性受关注</div>
+                <p class="brief-detail">《金融时报》报道，乌克兰中央银行行长因与总统泽连斯基关系紧张而辞职。报道未披露辞职的具体时间与继任安排。乌克兰央行在战时经济环境下承担稳定货币与金融体系的重要职责，行长辞职可能引发对政策连续性的关注。此次人事变动反映乌克兰政府内部在经济政策上的分歧。市场关注乌克兰央行后续领导层调整及其对货币政策、汇率与金融稳定的影响。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFYyRVd2U3RMVFdNX3VvNnNCSkttTlFqQ25kTE1GZXR0ZDRCNFFSQUJfaVh2cWkwdGRCbXFFRWM1SHVfbEtCbVU0dEJxZW54MUVCOTMwSjdRUWpqaDl6T1k1WnJ3T3p0eWxRSlhUQWpsOUw5VVEtbEd4TnhsYXEtVXBVY2k?oc=5" target="_blank" rel="noopener noreferrer">查看 Financial Times 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">The Verge AI</span>
+                  <span class="brief-time">12-11 19:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">OpenAI称GPT-6.3 Astra现已原生理解视频和音频</div>
+                <div class="brief-orig">OpenAI says GPT-6.3 Astra now natively understands video and audio</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>OpenAI发布新旗舰模型GPT-6.3 Astra，首次原生处理音视频，性能效率双提升，并扩展至编程与3D建模。</div>
+                <p class="brief-detail">OpenAI最新旗舰AI模型将音频和视频一起处理，而非作为静态图像和文本转录，从而获取更多关于正在发生的事情的信息。</p><p class="brief-detail">OpenAI最新旗舰AI模型将音频和视频一起处理，而非作为静态图像和文本转录，从而获取更多关于正在发生的事情的信息。</p><p class="brief-detail">OpenAI正在推出GPT-6.3 Astra，这是其新的、更高效的旗舰AI模型，该公司称该模型首次能够原生感知音频和视频。现在，GPT-6.3 Astra可以直接处理这些信息，而无需先使用工具将运动和声音分解为静态图像和文本转录。</p><p class="brief-detail">其结果是创意任务的性能大幅提升，使其能够检测说话者语调的变化，同时更好地理解声音与动作的对应关系。在OpenAI分享的一段视频中，该公司展示了GPT-6.3 Astra如何通过观察球员和球的运动并聆听球拍击球声来重建一场网球回合。</p><p class="brief-detail">该模型在创建和编辑视频方面也更为出色，并且通过将视频帧一起处理而非单独处理，使用了更少的token。“这使得视频分析更快、成本更低，”OpenAI研究副总裁Mia Glaese在新闻发布会上表示。</p><p class="brief-detail">该模型在性能和效率上的改进也延伸至编程、3D建模和工程领域。OpenAI称，在衡量多步骤任务中智能体性能的基准测试Terminal-Bench 4.1上，GPT-6.3 Astra的表现优于Gemini 4 Neon和Claude Fable 5.2。据OpenAI称，它还更擅长更清晰地沟通，并且“更好地理解你的意思”。</p><p class="brief-detail">AI编程应用Codex和Responses API中还新增了“持久”模式，使GPT-6.3 Astra能够更长时间地处理特定任务。“它让模型能够长时间独立处理复杂任务，必要时通常超过24小时，”OpenAI技术人员Thibault Sottiaux表示。“它会更多地挑战自己的假设，并通过自行进行大量实验来验证其初步结果。”</p><p class="brief-detail">GPT-6.3 Astra的发布正值人们对AI对密码学——互联网安全的基石——的影响日益担忧之际。OpenAI和Anthropic表示，它们未发布的模型发现了密码学中的弱点，并支持推动后量子标准。与GPT-6.2 Astra类似，OpenAI表示新模型在其准备框架内达到了网络安全的“关键”阈值，并且在生物和化学能力方面仍为“高风险”。</p><p class="brief-detail">与此同时，据OpenAI技术人员Thibault Sottiaux称，其对齐性能与GPT-6.2 Astra“相当”。OpenAI在新闻稿中表示，在一些评估中，新模型“更有可能继续执行警告之后的动作或采取超出用户要求的行为”。</p><p class="brief-detail">GPT-6.3 Astra现已在ChatGPT和Codex中向所有Plus、Pro、Business、Edu和Enterprise用户推出。OpenAI还将GPT-6.3的使用量较GPT-6.2 Astra提高了三倍。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">查看 The Verge AI 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+      </div>
+    </section>
+
+    <footer>
+      信源覆盖：Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge<br/>
+      内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      function safeGet(k) {
+        try { return window.localStorage.getItem(k); } catch (e) { return null; }
+      }
+      function safeSet(k, v) {
+        try { window.localStorage.setItem(k, v); } catch (e) {}
+      }
+
+      // 1. 深色/浅色主题切换（安全容错，避免本地预览/隐私模式报错）
+      try {
+        const root = document.documentElement;
+        const btn = document.getElementById('themeToggle');
+        const saved = safeGet('gcd_theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          root.setAttribute('data-theme', 'dark');
+          btn.textContent = '浅色';
+        }
+        btn.addEventListener('click', () => {
+          const isDark = root.getAttribute('data-theme') === 'dark';
+          if (isDark) {
+            root.removeAttribute('data-theme');
+            safeSet('gcd_theme', 'light');
+            btn.textContent = '深色';
+          } else {
+            root.setAttribute('data-theme', 'dark');
+            safeSet('gcd_theme', 'dark');
+            btn.textContent = '浅色';
+          }
+        });
+      } catch (e) {}
+
+      // 2. 切换页签时平滑回到顶部（页签本身已由纯 CSS 驱动，无 JS 也能点）
+      try {
+        document.querySelectorAll('.tab-radio').forEach((radio) => {
+          radio.addEventListener('change', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      } catch (e) {}
+
+      // 3. 往期日期切换
+      try {
+        const sel = document.getElementById('archiveSelect');
+        sel.addEventListener('change', (e) => {
+          const val = e.target.value;
+          if (val) window.location.href = val;
+        });
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
