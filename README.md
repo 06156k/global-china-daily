@@ -2,6 +2,8 @@
 
 全自动海外主流媒体与前沿 AI 每日深度早报：每天 **北京时间 07:30** 通过 GitHub Actions 自动抓取 12 家全球主流媒体 + 硅谷 AI 科技媒体，经 DeepSeek API 编译为**免跳外链、手机优先排版**的中文深度精读，部署到 GitHub Pages 并支持 Bark / 飞书一键推送到手机。
 
+- **在线手机版**：https://06156k.github.io/global-china-daily/
+
 ## 核心板块
 1. **海外主流媒体看中国**：覆盖 Reuters、AP、FT、Bloomberg、NYT、WSJ、BBC、The Economist、Nikkei Asia、SCMP、联合早报、Al Jazeera，支持同题多视角口径对比。
 2. **全球重要新闻**：聚焦地缘政治、主要央行与宏观经济、能源贸易与重大国际局势。
