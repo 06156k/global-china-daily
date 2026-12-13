@@ -7,10 +7,10 @@ project:
 
 # 三级情报漏斗配额：第1级宽进保留全量高质量去噪候选（约 130-150 条），交由第2级 AI 选题会统一语义聚类与精选
 limits:
-  china_candidates: 52
-  global_candidates: 46
+  china_candidates: 60
+  global_candidates: 48
   ai_candidates: 48
-  max_per_feed: 6
+  max_per_feed: 9
   quick_brief_count: 15
 
 # 信源配置：双轨制 —— 优先使用带编辑亲写导语的官方一手直连 RSS（提升事实准确度），辅以 Google News 定向检索补齐无公开 RSS 的媒体
@@ -230,6 +230,13 @@ noise_keywords:
 boost_keywords:
   china:
     - ["us-china", 3]
+    - ["xi ", 3]
+    - ["xi's", 3]
+    - ["beijing", 2]
+    - ["power", 2]
+    - ["governance", 2]
+    - ["leadership", 2]
+    - ["politics", 2]
     - ["tariff", 2]
     - ["stimulus", 2]
     - ["pboc", 2]
