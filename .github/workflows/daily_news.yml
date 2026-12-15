@@ -6,8 +6,8 @@ on:
     paths-ignore:
       - "reports/**"
   schedule:
-    # 北京时间每天早上 07:30 = UTC 23:30
-    - cron: "30 23 * * *"
+    # 北京时间每天早上 07:17 = UTC 23:17（避开整点/半点全球调度高峰）
+    - cron: "17 23 * * *"
   workflow_dispatch:  # 支持在 GitHub 网页或手机端随时一键手动生成
 
 permissions:
