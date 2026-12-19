@@ -1,18 +1,12 @@
 {
-  "title": "海外视野早报 · 2026-12-20（20篇精读）",
-  "subtitle": "政局4 · 涉华5 · 全球5 · AI/6G 6 | 关注命中 9",
-  "body": "• [涉华] 美商务部黑名单新增47家实体，长鑫与DeepSeek在列，芯片获取管制再收紧。\n• [全球] 全球央行年末同步收紧，ECB与BOJ加息，日本批准66.3万亿日元五年扩军。\n• [AI/6G] 爱立信AI-RAN商用超6万站点，OpenAI发布GPT-Live-1.2全双工视频交互。\n• [关注] 王毅在WAICO首会警告AI失控风险，上海市委书记因AI政策处理不当落马。\n\n★ 雷达命中 9 篇：[涉华 · DeepSeek/出口管制] 美商务部黑名单新增47家实体含长鑫与DeepSeek",
-  "overview": "今日主线：美商务部将长鑫、DeepSeek等47家实体列入黑名单，英伟达芯片走私遭国会质询，中方延长对美欧韩合成橡胶反倾销税五年，中美科技与贸易博弈同步升级。国内上海市委书记因AI政策处理不当落马，王毅在WAICO首会警告AI失控风险，中外联合军演条例明年生效。全球央行年末同步收紧，ECB与BOJ加息，日本批准66.3万亿日元扩军。AI与通信侧，爱立信AI-RAN商用超6万站点，OpenAI发布全双工视频交互模型，Anthropic限制Claude用于预训练研究。",
-  "watchlist_items": [
-    "[涉华 · DeepSeek/出口管制] 美商务部黑名单新增47家实体含长鑫与DeepSeek",
-    "[涉华 · 英伟达/出口管制] 卢特尼克就英伟达芯片走私接受两党质询",
-    "[涉华 · 关税] 中国延长对美欧韩合成橡胶反倾销税",
-    "[全球 · 美联储] 全球央行年末同步收紧，ECB与BOJ加息",
-    "[AI/通信 · Anthropic] Anthropic限制Claude用于预训练研究"
-  ],
+  "title": "海外视野早报 · 2026-12-20",
+  "subtitle": "快讯版 · 抓获 41/41 个信源",
+  "body": "• China pulls first screenings of ‘Dune: Part Three’\n• ‘Dune’ China Premiere Scrapped Amid Reported Dalai Lama Row\n• China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
+  "watchlist_items": [],
+  "overview": "",
   "stats": {
     "ok_feeds": 41,
     "total_feeds": 41,
-    "total_articles": 20
+    "total_articles": 3
   }
 }
