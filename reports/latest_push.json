@@ -1,12 +1,18 @@
 {
-  "title": "海外视野早报 · 2026-12-20",
-  "subtitle": "快讯版 · 抓获 41/41 个信源",
-  "body": "• China pulls first screenings of ‘Dune: Part Three’\n• ‘Dune’ China Premiere Scrapped Amid Reported Dalai Lama Row\n• China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
-  "watchlist_items": [],
-  "overview": "",
+  "title": "海外视野早报 · 2026-12-20（20篇精读）",
+  "subtitle": "政局4 · 涉华5 · 全球5 · AI/6G 6 | 关注命中 9",
+  "body": "• [政局/涉华] 上海书记AI政策处理成落马因素，王毅同日推全球AI治理并警告失控竞争。\n• [全球] 全球央行年末集体转鹰，ECB与BOJ同步加息，日本防卫预算创纪录点名中国。\n• [AI/6G] OpenAI发布GPT-Live-1.2全双工视频交互，爱立信AI-RAN商用超6万站点。\n• [关注] 美商务部就英伟达对华芯片出口遭两党围攻，实体黑名单扩至日企与Megaspeed。\n\n★ 雷达命中 9 篇：[涉华 · 英伟达] 卢特尼克就英伟达芯片出口遭两党围攻",
+  "overview": "今日主线是治理与博弈同步收紧：上海书记AI政策处理成落马因素，王毅推全球AI治理并警告失控竞争；美方就英伟达对华芯片出口遭两党围攻，实体黑名单扩至日企。全球央行年末集体转鹰，ECB与BOJ同步加息，日本防卫预算创纪录点名中国。AI与通信侧，OpenAI全双工视频交互落地，爱立信AI-RAN商用超6万站点，6G演进与芯片软件护城河争夺同步升温。",
+  "watchlist_items": [
+    "[涉华 · 英伟达] 卢特尼克就英伟达芯片出口遭两党围攻",
+    "[涉华 · OpenAI] 中国仿人机器人领先优势或遭美国反超",
+    "[全球 · 美联储] 全球央行年末集体转鹰，ECB与BOJ同步加息",
+    "[AI/通信 · OpenAI] OpenAI发布GPT-Live-1.2，全双工视频交互落地",
+    "[AI/通信 · 6G/AI-RAN] 爱立信AI-RAN商用超6万站点，5G-A向6G演进"
+  ],
   "stats": {
-    "ok_feeds": 41,
+    "ok_feeds": 40,
     "total_feeds": 41,
-    "total_articles": 3
+    "total_articles": 20
   }
 }
