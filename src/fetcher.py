@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import html
 import re
+import threading
+import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
@@ -19,18 +21,21 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
 ATOM_NS = {"atom": "http://www.w3.org/2005/Atom"}
+_GOOGLE_NEWS_SEMAPHORE = threading.Semaphore(3)
 
 _STOPWORDS: Set[str] = {
-    "about", "after", "again", "against", "amid", "among", "around", "back",
-    "because", "before", "being", "between", "both", "china", "chinese", "could",
-    "despite", "down", "during", "first", "from", "global", "government", "have",
-    "into", "just", "last", "like", "make", "makes", "market", "markets", "more",
-    "most", "move", "much", "near", "news", "next", "official", "officials",
-    "other", "over", "plan", "plans", "report", "reports", "said", "says", "show",
-    "shows", "some", "still", "take", "takes", "than", "that", "their", "them",
-    "then", "there", "these", "they", "this", "through", "time", "today", "under",
-    "warn", "warns", "week", "what", "when", "where", "which", "while", "will",
-    "with", "world", "would", "year", "years",
+    "about", "after", "again", "against", "american", "amid", "among", "around", "back",
+    "because", "before", "beijing", "being", "between", "billion", "both", "china",
+    "chinese", "chips", "company", "could", "countries", "country", "despite", "down",
+    "during", "europe", "first", "from", "global", "government", "have", "into", "just",
+    "last", "like", "make", "makes", "market", "markets", "million", "more", "most",
+    "move", "much", "near", "news", "next", "nvidia", "official", "officials", "openai",
+    "other", "over", "people", "plan", "plans", "report", "reports", "said", "says",
+    "show", "shows", "some", "still", "taiwan", "take", "takes", "talks", "tariff",
+    "tariffs", "than", "that", "their", "them", "then", "there", "these", "they", "this",
+    "through", "time", "today", "trade", "trump", "under", "warn", "warns", "washington",
+    "week", "what", "when", "where", "which", "while", "will", "with", "world", "would",
+    "year", "years",
 }
 
 
@@ -117,7 +122,7 @@ def _annotate_cross_source_resonance(items: List[Dict[str, Any]]) -> None:
     token_sets = [_extract_salient_tokens(it["title"], it.get("summary", "")) for it in items]
     for i, it in enumerate(items):
         toks_i = token_sets[i]
-        if len(toks_i) < 2:
+        if len(toks_i) < 3:
             it["resonance_sources"] = 1
             continue
         matched_outlets: Set[str] = {it["source"].lower()}
@@ -127,8 +132,11 @@ def _annotate_cross_source_resonance(items: List[Dict[str, Any]]) -> None:
             other_src = other["source"].lower()
             if other_src in matched_outlets:
                 continue
-            overlap = toks_i & token_sets[j]
-            if len(overlap) >= 2:
+            toks_j = token_sets[j]
+            overlap = toks_i & toks_j
+            union_size = len(toks_i | toks_j)
+            jaccard = (len(overlap) / union_size) if union_size else 0.0
+            if len(overlap) >= 3 or (len(overlap) >= 2 and jaccard >= 0.25):
                 matched_outlets.add(other_src)
         it["resonance_sources"] = len(matched_outlets)
 
@@ -139,14 +147,10 @@ def _score_item(
     boost_rules: List[List[Any]],
     now_utc: datetime,
 ) -> float:
-    """软性预排序分：优先有官方一手导语、多媒共振、高时效与高权威度信源。"""
+    """软性预排序分：综合媒体权威度、多媒共振、时效性与领域参考词（不因无摘要而惩罚通讯社）。"""
     score = float(base_weight)
 
-    # 1. 官方一手导语加分（提升事实准确度权重）
-    if len(item.get("summary", "")) >= 45:
-        score += 2.5
-
-    # 2. 客观跨媒体共振加分（多家不同媒体同题报道）
+    # 1. 客观跨媒体共振加分（多家不同媒体同题报道）
     res_cnt = int(item.get("resonance_sources", 1))
     if res_cnt >= 2:
         score += min((res_cnt - 1) * 2.5, 7.5)
@@ -190,8 +194,26 @@ def _fetch_single_feed(
         "Accept": "application/rss+xml, application/xml, text/xml, */*",
     }
     try:
-        resp = requests.get(url, headers=headers, timeout=timeout)
-        resp.raise_for_status()
+        resp = None
+        last_exc: Optional[Exception] = None
+        for attempt in range(2):
+            try:
+                if is_google_news:
+                    with _GOOGLE_NEWS_SEMAPHORE:
+                        resp = requests.get(url, headers=headers, timeout=timeout)
+                else:
+                    resp = requests.get(url, headers=headers, timeout=timeout)
+                if resp.status_code in (429, 502, 503, 504) and attempt == 0:
+                    time.sleep(1.2)
+                    continue
+                resp.raise_for_status()
+                break
+            except Exception as exc:
+                last_exc = exc
+                if attempt == 0:
+                    time.sleep(0.8)
+        if resp is None or resp.status_code >= 400:
+            raise last_exc or RuntimeError("HTTP error")
         root = ET.fromstring(resp.content)
     except Exception as exc:
         return feed_name, [], str(exc)

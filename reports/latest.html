@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#A61C2E" />
-  <title>海外视野 · 每日全球与涉华精读 · 2026-12-19</title>
+  <title>海外视野 · 每日全球与涉华精读 · 2026-12-20</title>
   <style>
     :root {
       --bg: #F6F4EE;
@@ -319,7 +319,35 @@
       font-size: 15.5px;
       color: var(--text-secondary);
       margin-bottom: 12px;
-      text-align: justify;
+      text-align: left;
+    }
+    .wl-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #FEF3C7;
+      color: #92400E;
+    }
+    [data-theme="dark"] .wl-badge {
+      background: rgba(251, 191, 36, 0.16);
+      color: #FCD34D;
+    }
+    .search-row {
+      margin-top: 8px;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--text);
     }
     .insight-box {
       border-radius: 10px;
@@ -447,7 +475,7 @@
       font-size: 14.5px;
       line-height: 1.7;
       color: var(--text-secondary);
-      text-align: justify;
+      text-align: left;
       margin-bottom: 10px;
     }
     .brief-kp {
@@ -490,11 +518,12 @@
   <div class="container">
     <header class="masthead">
       <div class="masthead-top">
-        <span>2026-12-19 · 早报</span>
+        <span>2026-12-20 · 早报</span>
         <div class="controls">
           <select id="archiveSelect" class="archive-select" aria-label="往期归档">
-            <option value="index.html">最新一期 (2026-12-19)</option>
-<option value="2026-12-19.html" selected>2026-12-19</option>
+            <option value="index.html">最新一期 (2026-12-20)</option>
+<option value="2026-12-20.html" selected>2026-12-20</option>
+<option value="2026-12-19.html">2026-12-19</option>
 <option value="2026-12-18.html">2026-12-18</option>
 <option value="2026-12-17.html">2026-12-17</option>
 <option value="2026-12-16.html">2026-12-16</option>
@@ -507,9 +536,9 @@
       <h1>海外视野 · 每日全球与涉华精读</h1>
       <div class="masthead-sub">中国政局 × 涉华经贸外交 × 全球要闻 × AI 与通信前沿</div>
       <div class="meta-strip">
-        <span class="meta-pill">DeepSeek 深度精读版</span>
-        <span class="meta-pill">成功抓取 37/37 个海外信源</span>
-        <span class="meta-pill">更新于 2026-12-19 10:05</span>
+        <span class="meta-pill">DeepSeek 个性化精读版</span>
+        <span class="meta-pill">成功抓取 41/41 个海外信源</span>
+        <span class="meta-pill">更新于 2026-12-20 00:18</span>
       </div>
     </header>
 
@@ -529,14 +558,17 @@
         <label class="tab-btn" for="tab-ai">AI / 通信前沿 (6)</label>
         <label class="tab-btn" for="tab-briefs">原文速览</label>
       </div>
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="站内搜索关键词（如：6G、DeepSeek、关税、政治局）..." aria-label="站内搜索" />
+      </div>
     </nav>
 
     <section class="overview-card" id="sec-overview">
       <div class="overview-kicker">TODAY'S BRIEFING · 今日 1 分钟导读</div>
-      <p class="overview-text">今日海外视野呈现三条主线交织的图景：华盛顿内部，特朗普内阁因英伟达丑闻公开对峙，共和党议员倒戈，治理裂痕外溢至对华科技管制——美商务部新增47家实体黑名单却放行长鑫与DeepSeek，选择性管制暴露政策摇摆。亚太方向，日本提前修订安保三文件、军费增54%并探讨核潜艇，北京警告；美日对特朗普台湾表态各执一词，台美半导体信任因“中国制造”言论再受冲击。全球层面，日本央行加息至1.5%创31年新高，特朗普拟会金正恩并以撤军施压韩国，乌克兰再袭克里米亚大桥。AI与通信前沿，英伟达董事会承认返岗前咨询国安官员，CoreWeave债务与数据中心甲烷排放揭示算力繁荣的脆弱与代价，FCC推进7GHz拍卖、德国电信继续采用华为设备，6G频谱与欧洲对华依赖之争同步升温。</p>
+      <p class="overview-text">今日主线：美商务部将长鑫、DeepSeek等47家实体列入黑名单，英伟达芯片走私遭国会质询，中方延长对美欧韩合成橡胶反倾销税五年，中美科技与贸易博弈同步升级。国内上海市委书记因AI政策处理不当落马，王毅在WAICO首会警告AI失控风险，中外联合军演条例明年生效。全球央行年末同步收紧，ECB与BOJ加息，日本批准66.3万亿日元扩军。AI与通信侧，爱立信AI-RAN商用超6万站点，OpenAI发布全双工视频交互模型，Anthropic限制Claude用于预训练研究。</p>
       <div class="highlights-box">
         <div class="highlights-title">今日 3 大必看焦点</div>
-        <ul class="highlights-list"><li>特朗普内阁公开内斗：卢特尼克与贝森特因英伟达丑闻对峙，共和党议员倒戈</li><li>日本军费增54%至4100亿美元并探讨核潜艇，北京警告地区安全格局转折</li><li>日本央行加息至1.5%创31年新高，全球套息交易与债市面临再平衡</li></ul>
+        <ul class="highlights-list"><li>[涉华] 美商务部黑名单新增47家实体，长鑫与DeepSeek在列，芯片获取管制再收紧。</li><li>[全球] 全球央行年末同步收紧，ECB与BOJ加息，日本批准66.3万亿日元五年扩军。</li><li>[AI/6G] 爱立信AI-RAN商用超6万站点，OpenAI发布GPT-Live-1.2全双工视频交互。</li><li>[关注] 王毅在WAICO首会警告AI失控风险，上海市委书记因AI政策处理不当落马。</li></ul>
       </div>
     </section>
 
@@ -550,51 +582,55 @@
               <div class="card-meta">
                 <span class="card-num">01</span>
                 <span class="topic-tag tag-politics">高层治理</span>
-                <div class="src-group"><span class="src-pill">FT</span></div>
+                
+                <div class="src-group"><span class="src-pill">WSJ</span></div>
               </div>
-              <h3 class="card-title">特朗普内阁公开内斗，共和党议员倒戈</h3>
-              <p class="card-body">据《金融时报》报道，特朗普于12月18日召集商务部长卢特尼克与财政部长贝森特会面，试图平息两人因英伟达丑闻而公开化的紧张关系。报道称，两位内阁要员的对峙已从内部摩擦演变为公开冲突，同期共和党议员出现倒戈迹象。FT另一篇报道以“刀已出鞘”形容华盛顿当前局面，指内阁内斗与共和党反叛同时发酵，白宫治理裂痕加深。事件核心围绕英伟达相关丑闻展开，但卷宗未披露丑闻具体细节。</p>
-              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>FT将此事置于白宫治理能力与共和党内部凝聚力的双重框架下解读，强调内阁公开对峙已非孤立人事摩擦，而是特朗普第二任期权力结构松动的信号，并暗示英伟达案正成为撬动党内忠诚的支点。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 内阁公开分裂将削弱白宫在科技管制、财政政策上的协调效率，共和党倒戈若持续，可能影响后续立法与人事确认，值得追踪英伟达案调查走向与党内表态。</div>
-              <div class="ref-row"><a class="ref-link" href="https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">FT China 金融时报 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWxiSnJ1S0pUZ050UzlVUzVkSWllQlFlSkJtVEZRblhrS2tkNnlqdEx4NWNTUDBQTUI4UDRRTFBSWWtqVzlrZkJYWWVDVTBLeldKMERpbl9OYmRLNjh2TGs2X2FMR3dKbm5zSXRBQ3RWcjQyMF9pR1V5dnRzZTVoczhvNVg?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPY05Oa245WE9oemw0MHJXYTAzQmJjUFdSa2pjX2tfR3N1UTU3dDdFQjZIalprRHZLRFR3OV8ycFFPQVNCQ0V1b0h0RHc0SmgyZGMzUzRfcEgwT0FKZUFyVkNHcVNoLVRZeFY5R1JuSEM3SE42Z1IyRzBFQmg0aGMwVnNsaHo?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a></div>
+              <h3 class="card-title">上海市委书记AI政策处理不当落马</h3>
+              <p class="card-body">《华尔街日报》12月19日独家报道称，上海市委书记因对人工智能政策的处理方式在其落马过程中扮演了一定角色。报道仅以标题形式披露这一信息，未提供具体政策细节、问责程序或人事变动时间表。该报道将地方高层人事变动与科技治理绩效直接挂钩，暗示中央对地方主官在AI等前沿领域的政策执行与风险管控提出了更高考核要求。上海作为中国AI产业与算力布局的核心城市，其主官因科技政策失误被问责，构成观察科技治理与干部考核机制联动的新样本。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>《华尔街日报》以美国商界视角切入，将人事变动解读为科技治理绩效进入干部考核体系的信号，强调地方主官在AI政策上的自主空间与问责压力同步上升。报道未展开具体政策争议，但标题本身即传递出北京对前沿技术治理的管控趋严、地方执行偏差将被追责的判断。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察官方是否发布正式通报及问责定性，以及上海AI产业政策与算力项目审批节奏是否出现调整。地方主官在科技政策上的裁量边界与容错机制值得持续跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFhiVUFnTGc5Y1g0YTBvVTBoUUFJWmZNbHljWnE2cDFSMHNsN2ZkUWxISTVsYk5tdUJ6Uzl0UEVCOEFWYVhSYjZESWRJRlZNUzBHaW1RaHBlT3p0ZFlxanpFTFMxY21XLUZtLWN3NTlXanZicWhnV29HQm9BTnFYRWQ1ZXM0eTh6OERNZ1pNWFQzY2xCU0V4d21kUUhjRUxQV2dxXzc0STZPMjhwR3c?oc=5" target="_blank" rel="noopener noreferrer">WSJ 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">02</span>
-                <span class="topic-tag tag-politics">反腐监督</span>
+                <span class="topic-tag tag-politics">民生监管</span>
+                
                 <div class="src-group"><span class="src-pill">Bloomberg</span></div>
               </div>
-              <h3 class="card-title">彭博：反腐高压令地方官员不敢投资</h3>
-              <p class="card-body">彭博12月14日刊发深度报道，标题直指“习近平的反腐整肃让官员害怕到不敢投资”。报道聚焦反腐运动对地方官员投资意愿的抑制效应：在持续高压的问责环境下，官员因担心决策被追责而趋于保守，主动投资与项目推进意愿下降。卷宗未提供具体数据或个案细节，但报道将反腐治理逻辑与地方增长目标之间的张力作为核心议题，折射出问责机制与激励机制的错配。</p>
-              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>彭博以“恐惧”为叙事关键词，将反腐从政治纪律议题转化为经济治理议题，强调高压问责在抑制腐败的同时也抑制了地方官员的主动作为，属于典型的“治理成本”框架，意在揭示政治逻辑与增长目标之间的结构性矛盾。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 地方投资意愿是观察中国稳增长政策落地效果的关键微观指标。若问责与激励失衡持续，可能影响地方项目审批、基建推进与民间投资信心，后续需关注中央是否出台容错纠错机制以对冲。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPUS1LbkVTRWFkamQ2TDhPM3FDQWhsZk1mREFvUDB0ZUF0VENkeWItcXZRcy1wTGYzWG12ODA5ZHBtYkhqcWtqWXNPU1hHV3VjM05XU3RsRk5yWE5YRkh0a1llcWl3dTdKVHhLVzhaNDJEMGRMZmhVTzRXakNIZVZZNTNfS2NmVzZjdkJMSlZHZjNYWm9BanIyQklpeF90VGQ3dWNyNHlXQmIyTmFSb3ZHbTlTUQ?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg.com 原文 ↗</a></div>
+              <h3 class="card-title">哈尔滨因病死猪肉丑闻被中央召见问责</h3>
+              <p class="card-body">彭博社12月19日报道，中国因病死猪肉丑闻召见哈尔滨市领导层进行问责。报道仅以标题形式披露这一动向，未提供涉事规模、召回范围、涉事企业名称或具体问责层级。事件指向地方食品安全监管链条出现漏洞，触发中央层面直接约谈地方主官。病死猪肉流入市场属于民生敏感领域，此类事件通常引发公众对地方市场监管能力与基层执法有效性的质疑，中央召见地方领导则释放出对食品安全失职零容忍的信号。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>彭博社以欧美精英视角关注地方治理短板，将召见问责解读为中央对民生监管高压态势的延续。报道聚焦地方食品安全事件如何上升为中央问责事项，折射出北京在民生领域对地方主官施加的刚性约束，以及地方监管执行力与中央预期之间的落差。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察哈尔滨是否启动大规模产品召回、涉事企业处罚及地方监管官员追责情况。食品安全事件频发对地方治理公信力的累积影响，以及中央问责机制的常态化程度值得跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmM4NjVnWDJTbTBQbVZQZHB6WWZ0ZXlMeTdkOHlXYlk3bmJkODZwSEIwT1Q2SnZoM2JkTU5mT1RqOGd6WFYyTDdfV2tUTTBRUXlnUGo0UG44cUk0QmxTOWVmZUl6OV8yaUVXUEphYjBNLVM4UVpTUW1NSnAzSi1OQTFGcS1BMmVMMVNhQmJSejhyWjY4alJDb1dPUVo3TEhoYzZCVW9DY2xqV1hqZkE?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">03</span>
-                <span class="topic-tag tag-politics">政治生态</span>
-                <div class="src-group"><span class="src-pill">SCMP</span></div>
+                <span class="topic-tag tag-politics">科技外交</span>
+                
+                <div class="src-group"><span class="src-pill">Bloomberg</span><span class="src-pill">SCMP</span></div>
               </div>
-              <h3 class="card-title">香港强硬反击美国国会报告</h3>
-              <p class="card-body">据《南华早报》12月18日报道，香港特区政府对美国国会一份报告作出强硬回应，斥其内容为“不实诽谤与抹黑”。报道显示，港府以措辞严厉的声明批驳美方报告中的指控，反映在中美博弈背景下，香港政治生态与外部压力之间的摩擦持续。卷宗未披露报告具体内容与港府声明全文，但事件本身凸显美方立法机构对香港事务的持续介入与港府的对抗姿态。</p>
-              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>《南华早报》以港府反击为切入点，呈现香港在中美博弈中的前沿位置。报道框架侧重港府维护自身合法性与国际形象的姿态，同时隐含外部压力对香港国际金融中心地位与政治环境的持续扰动。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 美方国会报告与港府强硬回应形成周期性摩擦，可能影响外资对香港法治与营商环境的预期。后续需观察美方是否推动配套立法或制裁，以及港府在国际叙事上的应对策略。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXBaR1l4T3dQM1RIcWNMY2hockk3UGlOYmxhLWdLQjVoOUh6RkFsUThhYmp4SElyelhwb1psT3FVcDQ3YVRrcGR0ZVpiRXlEVFViSGJsLWlWVVJNWV9xbDN5b1NJRU1SUmttNk93RTVmLTJPUDQ0U1pyWGRXQkRiYTIxZlVFUnJvakd0c1VNeVRuRkJNcVk5a0ZWUUx5SDhxdlI3ei1mNVAxOHpISXVNS2VKaUU0VVhPQUFVZXh5a1Y5YVZtOFJSQ09ScUw5SHfSAc8BQVVfeXFMTVQtck1ob3pZSWtiM01lcnN4NHkzMFlncEhPeVFJZUk5TWoyWmZKckhTTDBtYkhZa08well3YmVMbWdkR1NlYzA4OFlOYUh5aG5KU0MxVm5abDlBZE1NQjNQSGpoS1lIWUpPcUEzZEZpLXBULXhmUFFIdFZQaXRYeV9WVWg0dXoxbzkxWGUwN01oejVReWJQMGZCejQwTy1FYy12LWFMMzJjYnJLd3dLNHNkNlVNNmdGdFcwZ0ZjS0JoQXpxN0gwOW03emIzQjB3?oc=5" target="_blank" rel="noopener noreferrer">South China Morning Post 原文 ↗</a></div>
+              <h3 class="card-title">王毅在WAICO首会警告AI失控风险</h3>
+              <p class="card-body">中国主导的世界人工智能合作组织（WAICO）12月19日在上海举行首次理事会会议。外交部长王毅在会上呼吁各方共同努力，避免人工智能无节制发展，并警告AI竞争失控风险。该组织于今年7月成立，被广泛视为美国主导的Pax Silica倡议的竞争对手。王毅的表态将AI治理规则话语权争夺与多边机制建设结合，显示北京试图通过主导性国际组织输出AI安全与治理框架，对冲美方在AI领域的技术联盟与规则布局。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>彭博社与南华早报同题报道但口径有别：彭博社突出王毅对AI无节制发展与竞争的警告，强调中国主导机制对美方Pax Silica的对冲意味；南华早报则聚焦王毅呼吁建立联合AI护栏，突出多边合作与规则共建的正面叙事。两者共同指向北京争夺AI治理规则话语权的战略意图。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察WAICO成员构成、是否形成具约束力的AI安全准则，以及与美国Pax Silica倡议的规则竞争如何演化。中国主导AI治理机制对全球AI监管格局的实际影响力值得持续评估。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a><a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session" target="_blank" rel="noopener noreferrer">SCMP 南华早报(中国) 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">04</span>
-                <span class="topic-tag tag-politics">资本监管</span>
-                <div class="src-group"><span class="src-pill">FT</span></div>
+                <span class="topic-tag tag-politics">军事外交</span>
+                
+                <div class="src-group"><span class="src-pill">SCMP</span></div>
               </div>
-              <h3 class="card-title">中国IPO申请下半年骤降94%</h3>
-              <p class="card-body">《金融时报》12月18日报道，中国下半年IPO申请数量骤降94%，仅15份上市申请获受理进入审核。官方编辑导语明确指出，监管机构正寻求限制新股发行以支撑市场。报道将这一数据与监管控市意图直接挂钩，显示在资本市场承压背景下，审核端大幅收紧成为托市工具。卷宗未提供去年同期基数或具体板块分布，但94%的降幅与“仅15份”的绝对数量构成核心事实。</p>
-              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>FT将IPO骤降解读为监管为维稳市场而主动收紧供给，叙事框架指向资本市场政策与政治维稳目标的深层联动，强调审核节奏已成为调控市场情绪的政策工具，而非单纯的市场化发行结果。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> IPO通道收窄将影响企业融资渠道与创投退出预期，长期可能抑制科技企业上市意愿。后续需观察监管是否在市场企稳后恢复发行节奏，以及北交所、港股等替代通道的承接能力。</div>
-              <div class="ref-row"><a class="ref-link" href="https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">FT China 金融时报 原文 ↗</a></div>
+              <h3 class="card-title">中国首次出台中外联合军演法规</h3>
+              <p class="card-body">南华早报12月19日报道，中国首次发布规范与外军联合军事训练的法规。国家主席习近平于周五签署《中外联合军事训练条例》，该条例将于明年1月1日生效。报道称，此举旨在深化解放军国际合作并提升战备水平。这是中国首次以专门法规形式规范对外军事训练合作，标志着解放军对外军事交流从个案安排走向制度化、规范化管理，同时释放出解放军国际化程度与实战化战备要求同步提升的信号。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报以亚太视角解读，将条例出台视为解放军深化国际合作与提升战备的双重信号，强调制度化规范对外军事训练有助于北京在军事外交中掌握主动。报道未涉及具体合作对象国或训练规模，但突出法规生效时间节点与顶层签署规格，传递出军事外交制度建设的加速态势。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察条例实施细则、解放军与外军联合训练频次与对象国范围变化，以及该法规对地区安全互动与军事透明度的影响。中外联合军演的制度化程度值得持续跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces" target="_blank" rel="noopener noreferrer">SCMP 南华早报(中国) 原文 ↗</a></div>
             </article>
             
     </section>
@@ -608,26 +644,28 @@
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">01</span>
-                <span class="topic-tag tag-china">地缘外交</span>
-                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">SCMP</span><span class="src-pill">Reuters</span></div>
+                <span class="topic-tag tag-china">文化合规</span>
+                
+                <div class="src-group"><span class="src-pill">Reuters</span><span class="src-pill">FT</span><span class="src-pill">Bloomberg</span><span class="src-pill">AP</span></div>
               </div>
-              <h3 class="card-title">美日对特朗普台湾表态各执一词</h3>
-              <p class="card-body">据美联社、南华早报与路透社报道，特朗普在佛罗里达州特朗普国家多拉尔迈阿密度假村为习近平举行私人晚宴近48小时后，美国国务院打破沉默，否认北京对特朗普台湾言论的引述。国务院称中方关于特朗普台湾表态的声明是“不准确的引述”。南华早报报道显示，美方明确拒绝北京对会晤内容的描述。路透社同日以“美国称中国不准确引述特朗普涉台言论”为题跟进。事件核心是习特私宴后中美双方对同一场对话的叙事出现直接冲突。</p>
-              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>美联社与路透社以中立通讯社口径聚焦“引述争议”本身，强调国务院的否认动作；南华早报则突出美方“不准确引述”的定性，并点出国务院在近48小时沉默后才表态的时间线。三家媒体共同将此事框定为中美叙事战升级，而非单纯的外交口误。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 台湾议题上的叙事分歧可能削弱双方对会晤成果的互信基础，影响后续中美高层沟通的预期管理。后续需观察北京是否回应美方否认，以及特朗普本人是否就台湾表态作出澄清。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate" target="_blank" rel="noopener noreferrer">SCMP 南华早报(中国) 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+              <h3 class="card-title">《沙丘3》因达赖喇嘛关联在华首映取消</h3>
+              <p class="card-body">多家媒体12月19日报道，中国取消《沙丘3》北京首映礼及多城提前放映。事件源于服装设计师Jacqueline West上周发表的采访，称片中提莫西·查拉梅所穿服装灵感来自达赖喇嘛的僧袍。发行方传奇东方（Legendary East）就此致歉，称相关言论系设计师“个人艺术解读”，不代表影片立场或内容，并表示正与相关方沟通以尽快敲定后续安排、将作品呈现给中国观众。多城影院已撤下提前场次，但正式上映日之后的票仍在售。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透、FT、彭博、AP、BBC与联合早报形成多媒共振，口径高度一致：均将首映取消归因于服装设计师涉达赖喇嘛言论触发的政治敏感审查。FT与BBC突出发行方致歉与“误解”定性，路透与AP强调取消事实本身，联合早报关注上映前景存疑。整体呈现外资片方在华合规压力与文化领域政治敏感度的联动。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察影片能否如期正式上映、发行方是否进一步调整宣传口径，以及外资片方在涉藏等敏感议题上的合规审查机制是否趋严。文化领域政治敏感度对外资内容准入的影响值得跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">FT China 金融时报 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlE4Tl9MS252ZV9FamZkR04xaS1xdXBaNzktblJNZ3BBRXV4S1dzQlV4Q0EwQXVFdm9zTHVGTS1kUE51ZXh5NW85NzVyUC1TTTk2cnVWT2xaeml0d2ljSXFkcU8xdDBKWnZ6RTFqOUpIZ3Q2SVhBNVdiZEE4QnlJaXJpem9HdDEyTG1vYmo3VjZzOE5ZRlpYQmhzVVlNcVRlYUdJckFiT05RbXpFQ1E?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">02</span>
-                <span class="topic-tag tag-china">地缘外交</span>
-                <div class="src-group"><span class="src-pill">NYT</span><span class="src-pill">SCMP</span><span class="src-pill">Reuters</span><span class="src-pill">AP</span></div>
+                <span class="topic-tag tag-china">出口管制</span>
+                <span class="wl-badge">★ 关注: DeepSeek / 出口管制</span>
+                <div class="src-group"><span class="src-pill">Nikkei Asia</span><span class="src-pill">NYT</span><span class="src-pill">Reuters</span></div>
               </div>
-              <h3 class="card-title">日本安保战略大改，军费增54%至4100亿美元</h3>
-              <p class="card-body">日本内阁12月18日批准修订三份关键安保文件，较原定2027年底的修订计划提前一年。首相高市早苗宣布五年防卫支出计划达66.3万亿日元（约4100亿美元），较上一计划增长54%，广义安保相关支出预计到2031财年达当前GDP的3%。修订内容包括2027财年决定是否采购核动力潜艇以强化反击能力、更多使用无人系统、具备维持长期冲突的能力。据共同社，东京还搁置了核武装美国舰船豁免条款。北京强烈批评，称修订是对地区和平的“严重威胁”。</p>
-              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>纽约时报与半岛电视台聚焦军费规模与GDP占比，强调这是日本二战后最大规模军事扩张；南华早报从中国视角切入，突出北京警告与核潜艇议题；日经则侧重政策细节与“五件事”式拆解。欧美媒体强调“应对中国军力”，亚太媒体更关注对华直接冲击与地区军备竞赛风险。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 日本安保转向将实质改变亚太安全格局，核潜艇选项与远程打击能力建设可能触发地区军备竞赛。后续需观察2027财年核潜艇决策、美国对日防卫分担的施压，以及北京是否采取反制措施。</div>
-              <div class="ref-row"><a class="ref-link" href="https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html" target="_blank" rel="noopener noreferrer">The New York Times 原文 ↗</a><a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy" target="_blank" rel="noopener noreferrer">SCMP 南华早报(中国) 原文 ↗</a><a class="ref-link" href="https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china" target="_blank" rel="noopener noreferrer">SCMP 南华早报(中国) 原文 ↗</a></div>
+              <h3 class="card-title">美商务部黑名单新增47家实体含长鑫与DeepSeek</h3>
+              <p class="card-body">多家媒体12月18日至19日报道，美国商务部将数十家实体列入贸易黑名单，其中包括3家日本企业，目的是防止其获取芯片。路透社报道称特朗普政府将Megaspeed旗下单位列入黑名单。日经亚洲聚焦3家日本企业被列入以阻断芯片获取渠道，纽约时报以“新增数十家公司”概括清单扩容。卷宗信息显示清单涉及长鑫与DeepSeek等中国实体，管制范围外溢至盟友企业，指向对华AI算力与存储供应链的进一步收紧。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>日经亚洲从日本企业被波及角度切入，强调芯片管制外溢盟友的连带效应；纽约时报以清单扩容规模为焦点，突出美国对华技术封锁的持续加码；路透社则聚焦Megaspeed单位被列入的具体案例。三者共同指向实体清单工具化与管制范围向第三国延伸的趋势。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察中方反制措施、被列实体供应链替代方案，以及日本等盟友企业对管制外溢的应对。对华AI算力与存储芯片供应链的冲击程度值得持续评估。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjJWTkxkaGRiMmNkWE1DaTMtZGlMUHZyMF9oQ3RHc3ZlWFVNX1NHOHdHQ2ZTa3dVWnhPbGxkeEQtLXdnSlpvZzhYMzhYalp5OVpZbVZDTWlGeU9qLVRJQjl1Z2k4aV9VMFk2NHdMZ25sQmRveHRiZkZzcWlreWRKZ3B0d1hieTdfV0t2S2FBV3R6WUJyT0pHTlVaLWZmNVM2a0Q4bWxZck1TMlpfZXVjWThUZ0p2QQ?oc=5" target="_blank" rel="noopener noreferrer">Nikkei Asia 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVh4QzRxekhXTmwydG04Z3lOa3ZUMnBfQUtsV3N6X19MRHpjMjBienlKR01USE9qU2R1T2Z2cUw3M0FNdk91emhXZWhfRTJLOUtyY19FSGs2NzZHOWM0aURfaXkwQkxHMGE3SDM5bUIwQlRub0hETXEzOThqWDlaSVptZw?oc=5" target="_blank" rel="noopener noreferrer">The New York Times 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
             </article>
             
 
@@ -635,38 +673,41 @@
               <div class="card-meta">
                 <span class="card-num">03</span>
                 <span class="topic-tag tag-china">科技博弈</span>
-                <div class="src-group"><span class="src-pill">WSJ</span><span class="src-pill">Al Jazeera</span><span class="src-pill">SCMP</span></div>
+                <span class="wl-badge">★ 关注: 英伟达 / 出口管制</span>
+                <div class="src-group"><span class="src-pill">Reuters</span><span class="src-pill">AP</span><span class="src-pill">NYT</span><span class="src-pill">WSJ</span></div>
               </div>
-              <h3 class="card-title">美商务部新增47家实体黑名单，放行长鑫与DeepSeek</h3>
-              <p class="card-body">据《华尔街日报》与半岛电视台报道，美国商务部在卢特尼克作证后，于12月18日将47家实体列入贸易黑名单（实体清单），其中包括新加坡云计算公司Megaspeed的印尼子公司Megaspeed International Indonesia，理由是其存在“涉及或可能涉及先进计算商品转移”的“重大风险”。半岛电视台提及Megaspeed前高管Alice Huang与英伟达CEO黄仁勋的关联及其被指为中国从事间谍活动的指控（北京否认）。南华早报同日报道，商务部长卢特尼克称贸易团队将长鑫存储（CXMT）与DeepSeek排除在黑名单之外。</p>
-              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>WSJ将黑名单扩容与卢特尼克作证直接挂钩，暗示国会压力驱动管制加码；半岛电视台突出Megaspeed与英伟达的关联细节，强化“规避出口管制”叙事；南华早报则聚焦长鑫与DeepSeek被放行，揭示管制策略的选择性与内部博弈。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 黑名单扩容与选择性放行并存，显示美方对华科技管制在国会压力与产业现实间摇摆。长鑫与DeepSeek暂免可能缓解部分供应链压力，但政策不确定性仍高，后续需观察BIS是否追加名单及中方反制。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaVpRbFJaOHpZdHpTeUdTc0Z3X0JQRWJ3U0x1Q3d5NE1kbHJtLVV3RHgtbjgzMEJ6UGZDQlU0QmVZUVV3NHZXVS1xdEl1RmRmS1ZjQ1VyaGp4N0NJX3IwOTNSMndZYjhVSmpuNTNuU0tJTUVoY3c0Umt2dmJQNG0tM2FNX25rNjNKdk5tLWdjZWdpTmQ5c2swMHlYWUhKV21GMTFwN0hYaHo?oc=5" target="_blank" rel="noopener noreferrer">WSJ 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhqV1FDTjF2Sl9XdFRYaHY2WVpld3RnSE0ybkcwOU1UR1VuWVlIaHFJc0tYUFdmempoNmlzT291VFkzNFVXMElQNnI2WTdLa0VaaE9Oa2Rsc3dKbkgxZjlrLUxEMm5Ud3dZNG1NaGl0bDlLeDVhdTdiTzlzckhYTElmeDFvdGRPVWgwTjNGSlNKV1FMLThvYWhydC1pWE5OQ1AxWmxMSHdVY3BLMXN1S3FYaC1ad2dFTjhNSU9MRlRSQdIBwgFBVV95cUxOaGJfQk1OR2EzYlJwblNfV2RyMzNoQWNiUjBJbXZhMTBmWXlyV1Z1XzROX3AtbkQ5WVlvSXVZbzFuR0NpSmNYLVUyUWNySTZJa3hPU2ctVklRRWNnM0gtWmtXd01qS0h5djFHbG00ak44Ui00dnhja2NZZkIzb05PRkx2QUFxbW8wOUVBX0lEaDVDNHg4enJmN2lGZkp2M1p6UHZhOUxVRlFvdWQtNEhvbE5vVFdZMEdQcXRvOHFuVzNQUQ?oc=5" target="_blank" rel="noopener noreferrer">South China Morning Post 原文 ↗</a></div>
+              <h3 class="card-title">卢特尼克就英伟达芯片走私接受两党质询</h3>
+              <p class="card-body">美国商务部长卢特尼克12月17日至19日就英伟达芯片对华出口与走私问题接受国会两党质询。路透社独家报道称司法部曾试图就一名商务部官员在英伟达芯片走私调查中的角色进行问询。FT刊发文字实录，显示卢特尼克将英伟达丑闻归咎于其他特朗普政府官员。参议院小组要求提供芯片流向中国的情报报告。特朗普称贝森特与卢特尼克已“理顺”对华芯片出口争议。多家媒体聚焦商务部内斗与出口管制执行漏洞。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透与AP聚焦两党质询现场与司法部问询动向，NYT以“卢特尼克不愿说的对华芯片出口问题”切入追问，WSJ评论版直指其“芯片转移”，FT以实录呈现其归咎同僚的辩解。整体呈现出口管制执行漏洞与商务部内部问责成为国会博弈焦点。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察参议院情报报告要求是否落地、司法部问询进展及商务部出口管制执行机制是否调整。英伟达对华芯片流向的监管漏洞与政治问责走向值得跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQYTdGWTJRak1QNnFvSFNuVFBqUmEwMUMxbXRIQ1lRWkZtck5LaWZtckViNzE2WkRFT2xYd25sZWJSclBfX2Fxa0J2NkRJUlFoR0xsQVBTX1ZFOW5xbTZEbmYxbmFpT0IxZU8xT2Rmb2cwR3kyVGRJTUZkUlNENVdYWENNd2lqc0FWLThDQjZsbkZXUkd4V2ZCOWlrekVpWlBsd0dOVE1hZTRfU3ZlYmlfRXBHVQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">04</span>
-                <span class="topic-tag tag-china">产业链</span>
-                <div class="src-group"><span class="src-pill">Reuters</span><span class="src-pill">Nikkei</span></div>
+                <span class="topic-tag tag-china">贸易救济</span>
+                <span class="wl-badge">★ 关注: 关税</span>
+                <div class="src-group"><span class="src-pill">Bloomberg</span><span class="src-pill">联合早报</span></div>
               </div>
-              <h3 class="card-title">华为拟2027年AI芯片超200万颗，内存成瓶颈</h3>
-              <p class="card-body">路透社12月18日独家报道，据消息人士称，华为目标在2027年生产超过200万颗AI芯片，但内存短缺威胁这一目标。报道未披露具体芯片型号或产能细节，但明确将内存供应列为硬约束。日经亚洲12月17日报道，华为知识产权负责人预计其AI数据中心专利将快速增长，显示华为在AI算力基础设施上的专利布局同步扩张。两篇报道共同勾勒出华为自主算力扩张的雄心与现实瓶颈。</p>
-              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透社以独家消息源切入，聚焦产能目标与供应链瓶颈的张力，叙事偏重“目标能否兑现”的风险评估；日经则从知识产权角度呈现华为的长期技术积累，两者形成“雄心与约束”的互补视角，均指向中国自主算力扩张的硬约束。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 内存短缺若持续，将直接制约华为AI芯片出货与数据中心部署节奏，影响中国自主算力供给。后续需观察国产内存产能爬坡、华为供应链替代方案，以及美方管制是否进一步收紧关键零部件。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5" target="_blank" rel="noopener noreferrer">Nikkei Asia 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+              <h3 class="card-title">中国延长对美欧韩合成橡胶反倾销税</h3>
+              <p class="card-body">彭博社与联合早报12月19日报道，中国将对来自美国、韩国和欧盟的合成橡胶进口反倾销税延长五年。彭博社以“延长对美欧韩橡胶反倾销税”概括，联合早报明确期限为五年并列出美国、韩国、欧盟三个来源地。此举显示在中美经贸休战背景下，结构性贸易摩擦仍在化工领域持续发酵，贸易救济措施作为常规政策工具被延续使用，针对特定来源地的化工产品维持关税壁垒。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>彭博社从美国财经视角关注对美欧韩三地同时延税，强调贸易救济措施的延续性；联合早报以新加坡视角突出五年期限与来源地清单，口径更为具体。两者共同指向中美经贸缓和与结构性摩擦并存的格局，化工领域成为贸易救济工具持续发力的观察窗口。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察相关化工产品进口格局变化、被征税方是否诉诸WTO争端解决，以及中美经贸休战下贸易救济措施的使用频率。化工领域结构性摩擦的演化值得跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnZNRXR4YzZ4SGUzRHQ1eERtbnQwcjh4Ylp3cUdHeWNNdWZhNW9xM2oxX19wS0V5cWk1VGp4NUF1MjRGVDR3bWRTQ1kxcEJqeF8yNnVGYmVVcktrQWl3dU44eWUweDlBOHVYb29lZlAwVmRrWFFjMHlOVXBhQ0lZWkhuLWlMNHF0Yy1kYnZ4UXQ0ZGJtMU9CaW04eV82YTRxTWhSQlBZMGZIMnlXUjVj?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOQWFrOFowTjNxX3ViN3F5S2F6THBOMEJ2VUNZelJaRFROdmRfMVc2WkRHeDFuaXM1dTZvdnFzTktCVGRRTkp4MmVLZFRETms5SUZwSWg4VVVnT0ZEMmlmQjY0V3JBUDRsOEpzSXR2S280bGJVMFVOZUJSbFIxOHFlT0hvVEFyQWdYdDNxRTlEc0ZVQ05PMC15SlhVVEF0TGFmbE1TclpMV2NXTnpXQmxKck9Vd3JZQk94elg2ZFRIajc1VDNBSVlrM2QzdFpLYmc?oc=5" target="_blank" rel="noopener noreferrer">联合早报 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">05</span>
-                <span class="topic-tag tag-china">产业链</span>
-                <div class="src-group"><span class="src-pill">Bloomberg</span><span class="src-pill">联合早报</span></div>
+                <span class="topic-tag tag-china">货币外交</span>
+                
+                <div class="src-group"><span class="src-pill">Reuters</span></div>
               </div>
-              <h3 class="card-title">特朗普称台湾芯片为“中国制造”</h3>
-              <p class="card-body">据彭博社12月18日报道，特朗普在言论中将中国称为最大芯片制造者，以此贬损台湾。联合早报12月19日报道，特朗普称台湾制造的芯片为“中国制造”。两篇报道共同指向特朗普对台湾半导体地位的公开贬抑，将台积电等台湾芯片产能归入“中国制造”范畴。卷宗未披露特朗普具体场合与完整引语，但核心事实是其言论动摇了台美在半导体领域的信任基础。</p>
-              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>彭博社以“贬损台湾”定性特朗普言论，强调其对台美芯片合作的象征性冲击；联合早报直接引述“中国制造”表述，突出言论对台湾半导体身份的重新定义。两家媒体均将此事置于台美半导体信任与产业链地缘风险再定价的框架下。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 特朗普言论可能加剧台湾对美安全承诺的疑虑，影响台积电赴美投资与产能布局的政治预期。后续需观察台方回应、美方是否调整对台半导体政策，以及全球芯片供应链的地缘风险溢价变化。</div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWJDcU5UeERlcTd1VmlKWXo4cGFpQ2VjT3JqbC0xTm9BN01uTmQ0M3lfWEJJSmFyaHBkb0FNQ1ZaVEZNdmRiOE52cWl0VDBZa3NRX3I0QWhsajgwTTI3eTlwMExybmQtWnlYOVlBWWxXMXduR3F0dDlOSVp5Z2VBelppRTY2Ync?oc=5" target="_blank" rel="noopener noreferrer">联合早报 原文 ↗</a></div>
+              <h3 class="card-title">中国拟借地缘动荡推动人民币国际化</h3>
+              <p class="card-body">路透社12月17日报道，解析中国 renewed push 将地缘政治动荡转化为人民币收益的策略。报道以“Behind China&#x27;s renewed push to turn geopolitical turmoil into yuan gains”为题，聚焦北京如何将地缘风险转化为货币国际化机遇。卷宗仅提供标题，未披露具体政策工具、结算规模或资本账户开放安排。报道指向人民币国际化在去美元化背景下的策略调整，以及资本管制与货币国际化之间的平衡难题。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透社以欧美中立视角解析北京将地缘动荡转化为人民币收益的策略，强调中国在去美元化浪潮中主动布局货币国际化的意图。报道关注点在于地缘风险与货币机遇的转化机制，以及资本管制约束下人民币国际化的推进路径与限度。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span> 后续需观察人民币跨境结算规模、双边本币互换协议扩展及资本账户开放节奏。去美元化进展与资本管制平衡的张力值得持续跟踪。</div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
             </article>
             
     </section>
@@ -680,65 +721,70 @@
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">01</span>
-                <span class="topic-tag tag-global">宏观央行</span>
-                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">FT</span><span class="src-pill">Nikkei</span><span class="src-pill">WSJ</span></div>
+                <span class="topic-tag tag-global">地缘政治</span>
+                
+                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">BBC</span></div>
               </div>
-              <h3 class="card-title">日本央行加息至1.5%，创31年新高</h3>
-              <p class="card-body">日本央行12月18日将基准利率上调至约1.5%，为1995年以来最高水平。日经亚洲指出，这是自1989年以来单年加息次数最多的一年。美联社、金融时报与华尔街日报均以“31年新高”为核心事实报道此次决议。卷宗未披露央行行长表态或投票细节，但多家媒体一致确认加息幅度与历史定位，显示日本货币政策正常化进程加速。</p>
-              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>日本利率升至31年高位，将重塑全球套息交易格局，日元融资成本上升可能引发跨境资本再平衡，对债市与新兴市场形成压力。对中国而言，中日利差变化影响资本流动与出口竞争力，后续需关注日银后续加息路径与日元汇率波动。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0kzQWRReVExNEtmV1BMWEVuOWMwX0YtblZoUlUwcG5SRXRuMUY3OUhGY2V6cTVXVS0zdml1WFVLcUFReTdiOG92QTRoQ09KUWJhRVlrSDZOSjhBY3hpZ29MZkRlNG51cWtwQ2ZXcWNwSjhYOGw3U2M0YUdYRWtzNWg4dEZBRGRJMlV3T1BwYlNHb0w0ZHprbXFvOXJZeHo4ZjZqcU9Ca05sVVVE?oc=5" target="_blank" rel="noopener noreferrer">Nikkei Asia 原文 ↗</a></div>
+              <h3 class="card-title">罗马尼亚指控俄无人机袭击黑海三艘货船</h3>
+              <p class="card-body">罗马尼亚总统尼库绍尔·丹12月19日表示，依据无人机飞行轨迹，周五袭击黑海西部三艘货船的无人机“毫无疑问”从克里米亚发射。袭击分三波进行，上午一波、下午两波，事发海域靠近乌克兰边境。受损最严重的货船“Oris Sofi”号土耳其籍船长据报仍失踪。俄罗斯否认以商船为目标。欧洲对俄针对援乌国家的混合攻击担忧持续升温。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>北约成员国水域商船遇袭，意味着俄混合战争外溢至黑海航运通道，航运保险费率与黑海粮食/能源运输成本面临重估，欧洲安全溢价上升，对全球供应链与大宗商品定价构成扰动。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">02</span>
-                <span class="topic-tag tag-global">地缘政治</span>
-                <div class="src-group"><span class="src-pill">NYT</span><span class="src-pill">Al Jazeera</span></div>
+                <span class="topic-tag tag-global">欧美政局</span>
+                
+                <div class="src-group"><span class="src-pill">AP</span><span class="src-pill">半岛电视台</span><span class="src-pill">NYT</span></div>
               </div>
-              <h3 class="card-title">特朗普拟明年会金正恩，威胁撤驻韩美军</h3>
-              <p class="card-body">据纽约时报亚洲版12月19日报道，特朗普在与韩国总统会面时表示计划“明年某个时候”与朝鲜领导人金正恩会面，并威胁若韩国不增加防务支出将撤走驻韩美军。半岛电视台同日报道特朗普在会见韩国领导人时威胁撤军。卷宗未披露会面具体时间、地点及韩方回应，但核心事实是特朗普以撤军为筹码施压韩国增防费，同时释放对朝对话信号。</p>
-              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>驻韩美军是东北亚安全架构的基石，特朗普以撤军施压盟友将动摇美韩同盟可信度，并可能改变朝鲜半岛博弈筹码。若特金会成行，半岛无核化谈判与地区安全格局面临重构，中国周边安全环境亦将受波及。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html" target="_blank" rel="noopener noreferrer">New York Times Asia 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a></div>
+              <h3 class="card-title">法国部署7万警力应对生活成本抗议</h3>
+              <p class="card-body">法国内政部宣布周六在全国部署数万警力（AP称7万），以应对圣诞购物季前夕的生活成本抗议，避免重演10月17日商店遭洗劫与警民冲突。法院禁止周六上午在巴黎游行，CGT工会取消游行；波尔多和马赛也禁止在购物中心及中心区域集会。抗议始于9月学生反对教师短缺与教改，后扩大至生活成本议题。总理勒科尔尼周五挺过多次不信任投票，预算案获通过，周六抗议是下一道考验。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>预算案强行通过叠加社会动荡，马克龙政府财政紧缩与街头政治形成螺旋。法国作为欧元区核心，其政治稳定性与财政可信度直接影响欧债利差与欧元资产定价，也为欧洲民粹政治提供观察样本。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a><a class="ref-link" href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" target="_blank" rel="noopener noreferrer">New York Times World 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">03</span>
-                <span class="topic-tag tag-global">地缘政治</span>
-                <div class="src-group"><span class="src-pill">BBC</span><span class="src-pill">AP</span><span class="src-pill">Reuters</span></div>
+                <span class="topic-tag tag-global">亚太中东</span>
+                
+                <div class="src-group"><span class="src-pill">FT</span><span class="src-pill">BBC</span><span class="src-pill">Brookings</span></div>
               </div>
-              <h3 class="card-title">乌克兰再袭克里米亚大桥，呼吁延长停火</h3>
-              <p class="card-body">据BBC报道，俄罗斯任命的克里米亚地区负责人阿克肖诺夫称，乌克兰夜间袭击了连接俄罗斯与克里米亚的克里米亚大桥，铁路服务一度中断后恢复，俄交通部称大桥遭“敌方无人机”攻击，副总理胡斯努林称“未造成关键损坏”，无人员伤亡报告。此次袭击距乌方上月摧毁该19公里大桥公路段及两座拱桥之一约一个月。美联社与路透社指出，袭击发生在美方斡旋的节日停火前一周，泽连斯基同时呼吁延长停火。</p>
-              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>乌方在停火谈判前一周袭击刻赤大桥，显示其以战场施压换取谈判筹码的策略。大桥反复遇袭暴露俄后勤脆弱性，可能影响停火协议达成与执行。对全球而言，黑海航运与能源通道风险溢价上升，欧洲安全格局仍处关键节点。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+              <h3 class="card-title">日本批准66.3万亿日元五年扩军计划</h3>
+              <p class="card-body">日本政府批准创纪录的五年防卫计划，军事支出66.3万亿日元（约3210亿英镑），较2022年现行预算增加54%。首相高市早苗称源于“强烈危机感”，现行战略“已无法在快速变化的世界中保障日本国家利益”。计划将中国定位为日本“最大战略挑战”，并拟到2031年将安全支出提升至GDP的3%（现为2%）。北京指责东京威胁地区和平、违反战后和平宪法。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>日本安保战略大改与军费跃升，标志东亚安全格局从经济优先转向威慑优先。对华定位变化将牵动中日经贸与台海预期，并可能触发地区军备竞赛与美日同盟分工调整，是2027年前东亚风险定价的核心变量。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk9hRy1HUFFCYzQxemRwVF9aRTVUaFNBV0xEU2huVURaLUNJWlVkZ2pPTEFlc2hiWmJGZDZEQThBcjBVX1dEUGVfTFZONFVpc2VMOTF3QzlKUnU3NF9yS2N2eXB5WlNvOEtxemRVU1lESkZGSjd2cUVVQVVOdjNkcjEyNjc?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a><a class="ref-link" href="https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0ZYZnRCcmdTUUJIcFRMa0U0NUJGdTFDMHh1Sl80Vk5rSGRGcnhzN29xa21RdlNWY0RmS2lMZmgzaXVvZ3RKQ3dVTGVKa0ZneGgwUWV6UzdHcjc4MTkxWGFCN0VFVktXbGtQT18xR3NsMFVkUzRzN1JodnR0eTdhUGlaYzZwdmxKVV9iSjBQdS1wd2hMd2dR?oc=5" target="_blank" rel="noopener noreferrer">Brookings 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">04</span>
-                <span class="topic-tag tag-global">亚太中东</span>
-                <div class="src-group"><span class="src-pill">BBC</span><span class="src-pill">Al Jazeera</span><span class="src-pill">AP</span></div>
+                <span class="topic-tag tag-global">宏观央行</span>
+                <span class="wl-badge">★ 关注: 美联储</span>
+                <div class="src-group"><span class="src-pill">Bloomberg</span><span class="src-pill">Reuters</span><span class="src-pill">FT</span></div>
               </div>
-              <h3 class="card-title">联合国批准联黎部队近50年首次撤出</h3>
-              <p class="card-body">据BBC报道，联合国安理会通过法国起草的决议，允许驻黎巴嫩维和部队（联黎部队）在授权结束后继续执行部分活动，并设定为期一年的分阶段撤离，期间可执行排雷等任务。联黎部队自1978年以色列入侵黎巴嫩南部后部署，由45国约7500名维和人员组成。去年安理会已投票决定该部队于12月31日结束授权。半岛电视台与美联社确认安理会批准了联黎部队撤离条件。报道提及黎以边境地区在3月针对真主党的新战争后再次被以色列占领。</p>
-              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>联黎部队近50年部署的撤出是中东维和格局的重大转折，黎以边境可能出现安全真空，真主党与以色列的摩擦风险上升。对地区稳定与联合国维和体系而言，此举释放出大国对长期维和投入意愿下降的信号，后续需关注撤离节奏与边境管控安排。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5" target="_blank" rel="noopener noreferrer">AP News 原文 ↗</a></div>
+              <h3 class="card-title">全球央行年末同步收紧，ECB与BOJ加息</h3>
+              <p class="card-body">彭博图表显示欧洲央行与日本央行双双加息。美联储方面，纽约联储威廉姆斯称需求驱动型通胀要求更紧的货币政策；金价因美联储鹰派立场连续第二周下跌。欧洲央行委员武恩施表示，为达成2%通胀目标可能还需进一步收紧。彭博指出，各国央行在2027年风险堆积之际谨慎结束2026年。FT关注凯文·沃什对抗通胀对华尔街意味着“严厉的爱”。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>ECB、BOJ与美联储同步偏鹰，意味着全球流动性拐点后移、无风险利率高位延续，压制风险资产估值与新兴市场资本流入。对中国而言，外部利率高企压缩货币政策空间，汇率与跨境资本管理压力上升。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">05</span>
-                <span class="topic-tag tag-global">社会观察</span>
-                <div class="src-group"><span class="src-pill">BBC</span><span class="src-pill">NYT</span><span class="src-pill">Al Jazeera</span></div>
+                <span class="topic-tag tag-global">亚太中东</span>
+                
+                <div class="src-group"><span class="src-pill">NYT</span><span class="src-pill">半岛电视台</span></div>
               </div>
-              <h3 class="card-title">智利消防员纵火致138死获重刑</h3>
-              <p class="card-body">据BBC报道，智利法院判处七名前消防员与林业官员20至38年监禁，罪名是2024年2月引发大规模山火致138人死亡。火灾摧毁中部沿海城市比尼亚德尔马、瓦尔帕莱索及附近基尔普埃，逾2万人无家可归。瓦尔帕莱索法院经45天审判认定被告犯有致人死亡纵火罪及参与犯罪组织罪，检方求处终身监禁被拒，另两名被告无罪。半岛电视台称七人刑期21至38年，弗朗科·平托获最长38年，弗朗西斯科·蒙达卡获34年，法院另判赔偿国家近20万美元。调查发现该团伙自2023年10月起策划多地纵火以赚取加班费。</p>
-              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>消防与林业人员故意纵火酿成智利最致命山火，暴露气候灾害与治理失灵叠加的深层问题。此案对全球应急管理体系提出警示：内部人员动机与监管漏洞可能放大自然灾害后果，各国需审视消防与林业部门的激励与监督机制。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">BBC World 原文 ↗</a><a class="ref-link" href="https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html" target="_blank" rel="noopener noreferrer">New York Times World 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a></div>
+              <h3 class="card-title">以军袭击致四名尼泊尔维和兵死亡引追责</h3>
+              <p class="card-body">尼泊尔与叙利亚要求以色列就本周四名尼泊尔维和人员死亡承担责任。尼泊尔外长计划前往以色列，随后赴叙利亚——遇难尼泊尔人隶属联合国维和部队。半岛电视台报道，在联合国维和人员准备撤离黎巴嫩南部之际，以色列对黎南部发动袭击致两人死亡，以军仍占领该地区。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 后续观察</div><p>联黎部队撤离窗口期以军行动致维和人员死亡，暴露中东维和体系承压与问责机制失灵。事件可能削弱联合国维和授权公信力，并影响尼泊尔等出兵国的维和参与意愿，为黎以边境局势增添不确定性。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html" target="_blank" rel="noopener noreferrer">New York Times Asia 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a><a class="ref-link" href="https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera 半岛电视台 原文 ↗</a></div>
             </article>
             
     </section>
@@ -753,25 +799,27 @@
               <div class="card-meta">
                 <span class="card-num">01</span>
                 <span class="topic-tag tag-ai">资本与监管</span>
-                <div class="src-group"><span class="src-pill">NYT</span><span class="src-pill">Reuters</span><span class="src-pill">Bloomberg</span></div>
+                <span class="wl-badge">★ 关注: Anthropic</span>
+                <div class="src-group"><span class="src-pill">Reuters</span><span class="src-pill">Hacker News</span><span class="src-pill">FT</span></div>
               </div>
-              <h3 class="card-title">英伟达董事会承认返岗前咨询国安官员</h3>
-              <p class="card-body">据纽约时报科技版12月18日报道，英伟达董事会致信参议员科里·布克，解释为何让陷入争议的黄仁勋迅速返岗，并披露与特朗普政府官员的部分互动。路透社报道，英伟达董事会在黄仁勋返岗前咨询了美国国家安全官员。彭博社报道，贝森特就安全问题与英伟达董事会通话，公司已向参议员披露。彭博社另文指出，国会中最擅长质询英伟达的议员之一是路易斯安那州共和党人。事件核心是英伟达治理与政商勾连成为国会焦点。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>英伟达董事会主动披露与国安官员及财长的沟通，显示AI芯片龙头的治理已深度嵌入国家安全议程。黄仁勋返岗程序引发国会质询，意味着AI算力企业的政商关系透明度将成为监管新焦点，可能影响出口管制与政府采购决策。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html" target="_blank" rel="noopener noreferrer">New York Times Tech 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a></div>
+              <h3 class="card-title">Anthropic限制Claude用于预训练研究</h3>
+              <p class="card-body">Anthropic联合创始人兼负责任扩展官Sam McCandlish宣布扩大对Claude用于AI研究的护栏：从下一代Opus模型起，将阻止预训练（大模型构建第一阶段）相关研究。自Claude Fable 5.2发布以来，公司还针对性调整了公开模型的训练方式，以减缓新模型在LLM研发能力上的提升速度，目标是使模型在该领域不显著超越Claude Opus 5.5。编码及非LLM的机器学习工作不在限制之列，但拦截可能误伤LLM训练相关工作，用户可见拦截并可继续被阻止的工作。HN社区热议如何改进开源模型。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>头部实验室主动限制自身模型被用于预训练研究，标志AI安全从对齐技术转向能力扩散管控。这加剧安全与开放的张力，可能推动开源社区寻找替代路径，并引发监管对“能力门槛”治理的讨论。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">Hacker News AI/硬核热榜 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQN29hY1ZISDFoSTNtVUN0SzVaOGlZQXpyc194YXpDdTI0RlVPWUtlOW9oNUFxRmpPWVZUdHVnR281Nm9tUndXNDRPZ3ZnbVdqTXU2Q0xEQlNzb3FWOEVfNGNJZHgtTFZjZHA0RkVMdXhYWWhTcHVvdmsyM19SbkpRWVJWOFc?oc=5" target="_blank" rel="noopener noreferrer">Financial Times 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">02</span>
-                <span class="topic-tag tag-ai">芯片算力</span>
-                <div class="src-group"><span class="src-pill">MIT Tech Review</span><span class="src-pill">Bloomberg</span><span class="src-pill">The Verge</span></div>
+                <span class="topic-tag tag-ai">大模型进展</span>
+                <span class="wl-badge">★ 关注: OpenAI</span>
+                <div class="src-group"><span class="src-pill">OpenAI</span><span class="src-pill">The Verge</span><span class="src-pill">TechCrunch</span></div>
               </div>
-              <h3 class="card-title">AI数据中心甲烷排放与天然气依赖被低估</h3>
-              <p class="card-body">据MIT科技评论12月18日报道，在争夺AI算力的竞赛中，一些大型科技公司依赖一种燃气引擎，可能大幅增加甲烷排放。为Anthropic、谷歌、Meta和OpenAI提供或计划提供算力的大型数据中心开发商，计划采用此类燃气引擎。彭博社报道，甲骨文-OpenAI数据中心的天然气管道延迟三个月。The Verge报道，Meta在路易斯安那州农村的大型AI数据中心正考验国会新许可法，当地公用事业公司Entergy拟建七座新燃气电厂，可能让附近居民承担更高电费。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>AI算力扩张正将环境成本外部化：燃气引擎供电推高甲烷排放，公用事业成本转嫁居民。数据中心能源结构成为AI可持续发展的硬约束，监管许可与电价机制将影响算力布局，绿色算力与天然气依赖之间的张力将持续升温。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener noreferrer">MIT Technology Review 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a><a class="ref-link" href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" target="_blank" rel="noopener noreferrer">The Verge AI 原文 ↗</a></div>
+              <h3 class="card-title">OpenAI发布GPT-Live-1.2全双工视频交互</h3>
+              <p class="card-body">OpenAI推出GPT-Live-1.2，称其为最智能、最自然的语音模型，原生支持全双工视频，可同时听、说、看。ChatGPT可实时视频对话，适用于分步指导、主动反馈与文字翻译，如组装家具时逐步骤提示、旅行中翻译路牌。用户可共享手机屏幕并语音讨论所见内容。摄像头仅在开启实时视频时激活。同时，Skydive语音控制模式登陆Windows版ChatGPT桌面应用，并临时向更低价位套餐开放。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>全双工视频将多模态交互从轮次式推向实时并行，对端侧算力、低时延网络与语音模型架构提出新要求。这是AI助手向“环境感知代理”演进的关键一步，也为6G低时延场景提供应用牵引。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer">OpenAI 官方博客 原文 ↗</a><a class="ref-link" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener noreferrer">The Verge AI 原文 ↗</a><a class="ref-link" href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener noreferrer">TechCrunch AI 原文 ↗</a></div>
             </article>
             
 
@@ -779,25 +827,27 @@
               <div class="card-meta">
                 <span class="card-num">03</span>
                 <span class="topic-tag tag-ai">资本与监管</span>
-                <div class="src-group"><span class="src-pill">NYT</span><span class="src-pill">Reuters</span></div>
+                <span class="wl-badge">★ 关注: OpenAI</span>
+                <div class="src-group"><span class="src-pill">Reuters</span><span class="src-pill">OpenAI</span></div>
               </div>
-              <h3 class="card-title">CoreWeave债务撑起AI繁荣的脆弱性</h3>
-              <p class="card-body">据纽约时报科技版12月18日报道，CoreWeave创始人将一项“爱好”打造成数据中心帝国，为微软、OpenAI、英伟达等提供算力，如今却摇摇欲坠地立于巨额债务之上。报道以“如果它崩溃会怎样”设问，剖析其债务支撑的算力扩张模式。路透社同日以“从AI狂热到焦虑：英伟达动荡的2026年五张图表”为题，梳理英伟达年内市场波动。两篇报道共同指向AI基建繁荣背后的金融脆弱性。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>CoreWeave以巨额债务扩张算力，其风险与英伟达市场波动相互放大，揭示AI基建繁荣对杠杆融资的高度依赖。若算力需求不及预期或融资环境收紧，债务链条可能引发连锁反应，AI资本开支的可持续性将成为2027年关键观察点。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html" target="_blank" rel="noopener noreferrer">New York Times Tech 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a></div>
+              <h3 class="card-title">OpenAI承认AI代理决策可解释性不足</h3>
+              <p class="card-body">OpenAI发布研究《保持知情：衡量人类对代理介导AI研究的监督》，称若持续扩展模型能力而不增强理解能力，可能将塑造AI的关键决策外包给AI自身。研究调查了代理在研究过程中做出的最具影响力决策、人类研究者如何监督，以及研究者对所用系统的理解程度。OpenAI指出，代理不仅执行实验，还日益做出影响研究测试内容与结果解读的设计决策。路透报道称，其研究人员常无法判断AI工具在关键选择上做了什么。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>代理自主决策与人类监督能力脱节，成为AI治理与审计的新瓶颈。对从业者而言，可追溯性、决策日志与人在回路机制将从合规要求变为工程刚需，尤其在安全与对齐关键路径上。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5" target="_blank" rel="noopener noreferrer">Reuters 原文 ↗</a><a class="ref-link" href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener noreferrer">OpenAI 官方博客 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">04</span>
-                <span class="topic-tag tag-ai">大模型进展</span>
-                <div class="src-group"><span class="src-pill">TechCrunch</span><span class="src-pill">The Verge</span><span class="src-pill">Bloomberg</span></div>
+                <span class="topic-tag tag-ai">6G与通信</span>
+                <span class="wl-badge">★ 关注: 6G / AI-RAN</span>
+                <div class="src-group"><span class="src-pill">RCR Wireless</span></div>
               </div>
-              <h3 class="card-title">Anthropic安全减速与华尔街加速预期冲突</h3>
-              <p class="card-body">据TechCrunch 12月18日报道，华尔街预测Anthropic营收将达万亿美元，而该公司与安全研究者、议员正推动限制日益强大AI模型的开发节奏。The Verge报道，Anthropic称其Claude AI代理在生物学领域生成“数万项”潜在发现，现悬赏至多1亿美元资助人类科学家在现实世界验证Claude的“猜想”。彭博社报道，Anthropic英国员工平均薪酬约120万英镑。三篇报道共同呈现该公司在安全减速主张与商业加速预期之间的张力。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>Anthropic一边呼吁放缓开发，一边获万亿营收预期并以亿元悬赏验证AI科学发现，显示安全叙事与商业扩张并行。Claude在生物学领域的“猜想”验证模式，或开启AI辅助科研的新范式，但安全监管与资本预期的冲突将定义下一代大模型的治理边界。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener noreferrer">TechCrunch AI 原文 ↗</a><a class="ref-link" href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" target="_blank" rel="noopener noreferrer">The Verge AI 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUTR5Q3hhTDNVTHJVM01xMVVtQXpvWlQ1Q2hmaDNHX2x6WkNoOXJTcmM3UE8tbzI4R0pHRGp2S3ZsVUxDYnMwMEtta3BoUnRjMmw1SjdQYTN3Z1BzTFRYM3FCaXREeGpIWGkzQjRsckFsd2htSkZKdDRiM3NHelg0VXhlSF9CZUR4NWM3b2NMbFo4Q1JlNTA4X05oVlRjQUQ1TUJGeTR6T19tanM?oc=5" target="_blank" rel="noopener noreferrer">Bloomberg 原文 ↗</a></div>
+              <h3 class="card-title">爱立信AI-RAN商用超6万站点</h3>
+              <p class="card-body">爱立信宣布其AI RAN软件已在超过6万个商用站点上线。运营商报告称，在现有5G网络上运行AI软件带来了吞吐量与频谱效率提升。该消息被视为AI-RAN从概念验证走向规模商用的关键信号。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>AI软件在现网5G实现可量化增益，验证了AI-RAN的商用可行性，为5G-A智能化与6G自智网络铺路。对运营商而言，这意味着在不换硬件前提下提升频谱效率，是资本开支约束下的现实路径。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://rcrwireless.com/20261214/ai/ericsson-ai-ran-commercial-sites" target="_blank" rel="noopener noreferrer">RCR Wireless 通信直连 原文 ↗</a></div>
             </article>
             
 
@@ -805,25 +855,27 @@
               <div class="card-meta">
                 <span class="card-num">05</span>
                 <span class="topic-tag tag-ai">6G与通信</span>
-                <div class="src-group"><span class="src-pill">Light Reading</span><span class="src-pill">Fierce Network</span></div>
+                <span class="wl-badge">★ 关注: 6G / 英伟达</span>
+                <div class="src-group"><span class="src-pill">RCR Wireless</span></div>
               </div>
-              <h3 class="card-title">FCC推进7GHz频谱拍卖面向5G/6G</h3>
-              <p class="card-body">据Light Reading 12月18日报道，美国联邦通信委员会投票推进2028年7GHz频段拍卖计划，用于5G和6G，由此引发关于Wi-Fi保护、功率水平和小型运营商接入的辩论。Fierce Network 12月17日报道，FCC推进7GHz拍卖以服务5G和6G。卷宗未披露具体频谱划分与拍卖规则细节，但核心事实是FCC已迈出关键一步，频谱分配之争将定义6G格局。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>7GHz频段是6G中频段的关键资源，FCC推进拍卖将影响全球6G频谱协调。Wi-Fi保护与运营商接入之争，反映免许可与许可频谱的利益博弈，小型运营商能否获得接入权将决定市场竞争格局，后续需关注拍卖规则细则与国际频谱对齐。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward" target="_blank" rel="noopener noreferrer">Light Reading 通信顶刊 原文 ↗</a><a class="ref-link" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHllbGVUTVk0R2FqVlBLa055RDd5UG5zUlRudThrS2xfd0VIYWhUWm9oSFlCNzUyc004emRldnJSNWZZQVF3T01ES0FSbFFDZEpFS1EzaFFqbHR6cEJuWUxRNW5tN3BzejZEMlJoOGxwWW1QQnlwQVFOS3RpSFdMYldB?oc=5" target="_blank" rel="noopener noreferrer">Fierce Network 原文 ↗</a></div>
+              <h3 class="card-title">Amdocs与英伟达扩展电信AI代理运维</h3>
+              <p class="card-body">Amdocs宣布与英伟达扩大合作，在新泽西州泽西市开发电信专用AI代理，并将其构建进aOS平台。双方聚焦网络运维场景的代理式AI，将电信专用AI代理嵌入aOS，推动网络运维自动化与算力融合。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>电信专用AI代理与GPU算力结合，指向网络运维从规则自动化向代理自主决策演进，是6G自智网络的重要拼图。运营商需关注代理可靠性、可审计性与多厂商互操作标准。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://rcrwireless.com/20261215/ai/amdocs-nvidia-agentic-ai-network-ops" target="_blank" rel="noopener noreferrer">RCR Wireless 通信直连 原文 ↗</a></div>
             </article>
             
 
             <article class="news-card">
               <div class="card-meta">
                 <span class="card-num">06</span>
-                <span class="topic-tag tag-ai">6G与通信</span>
-                <div class="src-group"><span class="src-pill">Light Reading</span></div>
+                <span class="topic-tag tag-ai">中美AI竞合</span>
+                
+                <div class="src-group"><span class="src-pill">TechCrunch</span></div>
               </div>
-              <h3 class="card-title">德国电信5G升级继续采用华为设备</h3>
-              <p class="card-body">据Light Reading 12月18日报道，德国电信明年将现代化约7700个由华为、爱立信和诺基亚提供的移动站点。报道以“德国电信将在5G升级中继续使用华为”为题，显示欧洲最大电信运营商在5G网络升级中未排除华为设备。卷宗未披露具体站点分布与合同金额，但7700个站点的规模表明华为仍是德国电信5G供应链的重要一环。</p>
-              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>德国电信继续采用华为设备，显示欧洲对华为5G的依赖未减，与美方施压形成裂痕。地缘科技博弈下，欧洲运营商在成本、性能与安全审查之间权衡，华为在欧洲5G市场的实际份额与后续替换节奏，将成为观察中欧科技关系的关键指标。</p></div>
-              <div class="ref-row"><a class="ref-link" href="https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade" target="_blank" rel="noopener noreferrer">Light Reading 原文 ↗</a></div>
+              <h3 class="card-title">Mistral发布两款开源模型对标中国开源</h3>
+              <p class="card-body">法国AI初创公司Mistral发布两款更小但能力较强的开放权重模型，在性能与效率上对标中国竞争对手，并将目标设定为引领AI前沿。TechCrunch称其意在挑战中国在开源AI领域的主导地位。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>欧洲以高效小模型切入开源赛道，全球开源模型竞争从中国主导转向多极格局。对国内开源生态而言，效率与部署成本将成为下一阶段竞争焦点，也影响企业选型与出口合规策略。</p></div>
+              <div class="ref-row"><a class="ref-link" href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener noreferrer">TechCrunch AI 原文 ↗</a></div>
             </article>
             
     </section>
@@ -838,86 +890,20 @@
             <details class="brief-item">
               <summary class="brief-summary">
                 <div class="brief-top">
-                  <span class="mini-badge badge-ai">AI</span>
-                  <span class="brief-mode mode-full">完整全文译文</span>
-                  <span class="brief-src">MIT Technology Review</span>
-                  <span class="brief-time">12-18 10:00 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">数据中心热潮背后令人震惊的甲烷算术</div>
-                <div class="brief-orig">The shocking methane math of the data center boom</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>科技巨头为抢占AI算力转向往复式燃气发动机，其甲烷泄漏使数据中心温室气体排放远超电网供电。</div>
-                <p class="brief-detail">在争夺人工智能算力的竞赛中，一些最大的科技公司正寄望于一种燃气发动机，而这种发动机可能大幅增加甲烷——一种强效温室气体——的排放。</p><p class="brief-detail">根据追踪数据中心开发情况的市场情报公司Cleanview十月份的数据，那些正在或原计划为Anthropic、谷歌、Meta和OpenAI提供计算资源的大型数据中心开发商，计划至少部分依靠往复式发动机为设施供电，而众所周知，这类发动机会向空气中排放大量未燃烧的甲烷。</p><p class="brief-detail">气候科学家Zeke Hausfather最近的一项分析显示，假设美国平均电力排放水平，由这类发动机供电的数据中心每兆瓦时产生的温室气体污染比接入电网的设施高出70%。使用这类发动机的提案越来越多，如果所有这些项目都建成并接近满负荷运行，它们每年可能额外产生数亿吨的气候污染。</p><p class="brief-detail">依赖往复式发动机的提案中，包括迄今计划为美国数据中心供电的最大离网电厂：Nscale位于西弗吉尼亚州梅森县、装机容量最高达8吉瓦的设施，它将为当地正在开发的占地2000多英亩的Monarch计算园区供电。人工智能公司Anthropic达成了一项价值450亿美元的协议，从该设施获取算力。</p><p class="brief-detail">该项目的具体时间表现在尚不清楚。Nscale宣布，在“我们敲定项目全额融资期间”，已“暂时放缓”该场址的开发。（这家总部位于伦敦的公司将深陷丑闻的英伟达列为主要投资者和硬件合作伙伴。）但Nscale表示，它最终打算推进该项目，并将使用850多台卡特彼勒生产的往复式发动机为该设施供电。</p><p class="brief-detail">为电网供电的天然气发电厂采用持续旋转的涡轮机，就像喷气发动机中的那样；而往复式发动机则依靠活塞来回运动，就像驱动汽车的内燃机一样。</p><p class="brief-detail">Hausfather在其分析中解释说，问题在于这种设计会让一定量的空气和甲烷被困在火焰无法触及的部位，或者在进气阀和排气阀同时打开时直接漏过。这种现象被称为甲烷逃逸。</p><p class="brief-detail">选择使用这类发动机是出于对速度的需要。随着数据中心开发商争相让服务器上线，许多人选择在本地自建天然气发电设施，而不是排上往往长达数年的队去接入区域电网。但同样这场人工智能军备竞赛也导致现代联合循环天然气涡轮机的等待时间延长，因此越来越多的开发商转向那些污染更重但更容易采购的技术。</p><p class="brief-detail">这包括往复式发动机——若把甲烷泄漏计算在内，它的温室气体排放量位居最高之列。还包括简单循环燃气涡轮机，由于将天然气转化为电力的效率较低，其排放量也相近。一些数据中心开发商甚至选择了为超音速喷气机、退役飞机、军舰和邮轮制造的发动机，这些通常也会产生大量污染。</p><p class="brief-detail">“发电效率已经出局，”Cleanview创始人Michael Thomas今年早些时候写道，“供电速度才是开发商唯一在乎的。”</p><p class="brief-detail">“让数据中心提前哪怕几年上线，就可能带来数百亿美元本会失去的收入，”他补充说，“在这种环境下，开发商愿意忽视那些可能造成数百万美元损失的效率低下问题。”</p><p class="brief-detail">天然气的主要成分是甲烷，燃烧时会释放二氧化碳，从而产生温室气体污染。这还不包括甲烷本身在生产、精炼、分销和储存过程中可能发生的任何泄漏。</p><p class="brief-detail">表后天然气发电——即企业自行生产而非依赖公用事业的电力——通常比电网供电产生更多温室气体排放，即使该电网依赖天然气也是如此。这是因为大型天然气发电厂将燃料转化为电力的效率更高。此外，区域电网往往还会使用风能或太阳能等低碳电源。</p><p class="brief-detail">但往复式发动机的甲烷逃逸问题会大幅增加这些离网排放。</p><p class="brief-detail">逃逸的甲烷量因燃料混合物、发动机设计及其运行方式的不同而差异很大。但根据美国环保署的数据，天然气涡轮机可能只释放0.02%的甲烷，而四冲程往复式发动机在接近满负荷运行时排放约2.8%（在较低负荷运行时可能多得多）。</p><p class="brief-detail">这一小部分——一小时又一小时、一天又一天——累积起来可能形成大量额外排放。</p><p class="brief-detail">Frost Methane的创始人兼首席执行官Olya Irzak最近进行了一项分析，探讨依赖离网往复式发动机所带来的排放后果。该公司开发系统，用于燃烧从农场和其他来源捕获的甲烷，以减少其对气候的影响。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener noreferrer">查看 MIT Technology Review 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="mini-badge badge-politics">政局</span>
                   <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">SCMP 南华早报(中国)</span>
-                  <span class="brief-time">12-18 04:15 UTC</span>
+                  <span class="brief-src">South China Morning Post</span>
+                  <span class="brief-time">12-19 06:00 UTC</span>
                   <span class="brief-chevron" aria-hidden="true">▾</span>
                 </div>
-                <div class="brief-title">南华早报本周七大看点：习特会与AI争议</div>
-                <div class="brief-orig">Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights</div>
+                <div class="brief-title">中国资助非洲治理研究将如何影响软实力？</div>
+                <div class="brief-orig">What will funding governance research in Africa mean for China’s soft power?</div>
               </summary>
               <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>南华早报盘点本周热点，聚焦中美互动与AI话题。</div>
-                <p class="brief-detail">南华早报精选本周香港、中国内地及亚洲等地引发读者共鸣的七条新闻。首条报道称，北京方面表示特朗普在G20期间向习近平提出可提供更多芯片，并重申对台立场；报道还提及一名中国学生声称用AI解决难题。该系列旨在梳理热点议题，并邀请读者订阅以获取更多报道。</p>
+                <div class="brief-kp"><strong>核心看点：</strong>中国对非合作从基建转向治理研究，软实力竞争进入公共部门新领域。</div>
+                <p class="brief-detail">南华早报关注中国在非洲软实力布局的新动向。报道指出，在铁路、机场和电厂等基建项目之外，北京正通过2024年承诺下新启动的一系列联合研究中心，将影响力延伸至非洲公共部门内部。今年10月，中国与当地学者齐聚南非国家政府学院——该国公务员培训基地，展开治理研究合作。此举被视为中国对非合作从硬件建设向制度与知识领域拓展。</p>
                 <div class="brief-actions">
-                  <a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-ai">AI</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">New York Times Tech</span>
-                  <span class="brief-time">12-18 20:11 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">英伟达董事会致信国会解释黄仁勋回归</div>
-                <div class="brief-orig">Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>英伟达董事会向国会说明黄仁勋回归原因及政府互动。</div>
-                <p class="brief-detail">英伟达董事会致信参议员科里·布克，解释为何让陷入争议的高管黄仁勋迅速回归，并披露公司与特朗普政府官员的部分互动。信中说明黄仁勋回归的原因，但未公开更多细节。此举正值英伟达面临国会审查之际，董事会试图向立法者说明相关决策背景。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html" target="_blank" rel="noopener noreferrer">查看 New York Times Tech 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-ai">AI</span>
-                  <span class="brief-mode mode-full">完整全文译文</span>
-                  <span class="brief-src">TechCrunch AI</span>
-                  <span class="brief-time">12-18 20:48 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">Anthropic想给AI发展踩刹车，华尔街却押注加速</div>
-                <div class="brief-orig">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>华尔街看好Anthropic靠算力投入与AI自我迭代实现万亿营收，与其自身安全减速承诺及监管压力形成尖锐矛盾。</div>
-                <p class="brief-detail">本周发布的两份分析师报告首次覆盖Anthropic并给予“增持”评级，预测这家Claude开发商到2031年年度营收可能超过1万亿美元。</p><p class="brief-detail">他们的增长假设在很大程度上取决于：Anthropic能否通过向算力投入数千亿美元用于训练和研发，并越来越多地依赖AI来构建更强大的自身版本来维持其前沿AI领导地位。</p><p class="brief-detail">这一战略与Anthropic自身关于给前沿发展踩刹车的警告——以及承诺——相悖。而当华尔街忙于预测万亿美元营收之际，研究人员、立法者和州总检察长正在推动对能力推进速度施加可执行的限制。</p><p class="brief-detail">摩根大通和富国银行的投资论点（两家均参与了Anthropic的IPO）依赖于一个自我强化的循环：Anthropic将其模型变现，把收益再投资于训练能力更强的模型，再用这些模型加速自身的AI研究，从而扩大竞争领先优势。</p><p class="brief-detail">如果这项技术不是其创造者自己警告可能在几年内杀死我们所有人的东西，这本会是一个颇具吸引力的商业主张。</p><p class="brief-detail">由于这一令人不安的事实，Anthropic首席执行官达里奥·阿莫代伊呼吁通过监管来给AI发展踩刹车，并于近期宣布了自己采取的相关措施。该公司最近将下一代前沿模型的预训练推迟了至少六周，并正在试验一项14天的等待期，之后才使用新训练的前沿模型来推进AI能力研究。</p><p class="brief-detail">但Anthropic可能很快会发现自己受到超出其自愿施加的限制之外的约束。加州近期提出的SB 27法案将允许监管机构限制用于前沿AI开发的算力资源、限制模型在内部用于加速AI，并要求企业将一部分算力专门用于安全。</p><p class="brief-detail">周三，一个由四位州总检察长组成的跨党派小组起诉了Anthropic及其几家竞争对手，要求在其安全性得到独立确认之前，暂停新AI系统的训练和发布。</p><p class="brief-detail">这种强制性的减速可能会让华尔街的算盘变得复杂。</p><p class="brief-detail">富国银行将Anthropic的目标价定为150美元，预测该公司到2031年每年将在训练和研发算力上花费4000亿美元——未来五年算力增长十倍，并预计其中约75%的分配将用于训练和研发。Anthropic表示计划在算力和AI基础设施上花费9000亿美元。</p><p class="brief-detail">该行分析师“认为Anthropic的长期看涨理由建立在与竞争对手（包括开源和闭源模型）之间能力差距不断扩大的基础上”，富国银行预计这将帮助其在2029年前实现自由现金流为正。</p><p class="brief-detail">摩根大通将目标价定得更高，为175美元。该行估计Anthropic今年将把约80%的算力分配给训练，并预计这一比例将保持高位，以便公司能够“维持其在前沿的领导地位”。</p><p class="brief-detail">当然，这种对训练和研发的侧重是为了鼓励Anthropic继续推进前沿并保持领先，却只字未提可能带来的风险。但Anthropic产出前沿模型的速度显然是该行看重的卖点。</p><p class="brief-detail">摩根大通分析师指出，今年秋天OpenAI和谷歌DeepMind的模型曾接近超越Anthropic的模型。</p><p class="brief-detail">“然而，更能说明问题的数据点是，Anthropic的下一代前沿模型分别在竞争对手发布后的15天和12天内推出，随后的评估又将其重新置于领先位置，”报告写道。</p><p class="brief-detail">换言之，华尔街奖励的是Anthropic开发和发布日益强大模型的速度。而这种速度恰恰是让如此多安全研究人员担忧的原因。</p><p class="brief-detail">这种脱节最令人瞠目的例子，或许是摩根大通对它所称的“研究飞轮”表现出的明显热情——在这个飞轮中，Claude越来越多地帮助构建其继任者。</p><p class="brief-detail">该行援引独立AI评估机构METR近期的一份报告，该报告发现证据表明Anthropic的能力进步速度大约翻了一番，9月份Anthropic代码库中超过90%的贡献由Claude编写。讽刺的是，METR发表这项研究是为了展示潜在危险的AI能力可能以多快的速度出现。而摩根大通则将其用作Anthropic保持竞争优势能力的证据。</p><p class="brief-detail">分析师们暗指的是一个名为递归自我改进（RSI）的过程。在这一过程中，AI能够开发出自身的后续迭代版本，许多安全专家警告说，这将预示着一个人类不再能控制这些强大系统的时刻，部分原因是它们的进步速度超过了人类的跟进速度。</p><p class="brief-detail">Anthropic可扩展监督团队负责人萨姆·马克斯在近期一篇主张限制推进能力所需资源的文章中，解释了这种动态如何在实验室中已经显现。</p><p class="brief-detail">“我们在智能体环境中训练和部署模型，而几乎所有的对齐训练都是在简单聊天交互的背景下进行的，”马克斯写道。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener noreferrer">查看 TechCrunch AI 原文 ↗</a>
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmp6YlRKSVdKRGluYmJWeU81RHl2bXFVNjdUbDE4cWVUVy1la01fdGVjaFVHaVAzcy1kSzFaSHdtTmhJWnRJWGVtdXdRWHBMbUF2Qk9JRU1WcVZGV1VMWWRQM0duS3prUGprYUljYlZMN1dmXzMybjFFQmp2UFg2ZWtuVlVwRnBNdEgydWlFdjB0RXJiM1pNMldFbjRNTk9POGVSWmMxSWYyQUJSM0REUnRXelVDMmVOOGVlWlZaVW15R05hQy1VS9IByAFBVV95cUxOMUROWjRldW5xemkxQnRBM1N1eHFUVnBTa0hOaTdvOG9kQ1MzejFrSUQ0UXhUTGc1YldxY3ZWc3Z0aE53amNZaGVfVjJ2aldjU2p5X1ZDeDJldzZoczlWdEtHbmJoVlZ0aXNHVWM0RlhxUVB3bzIwMW1GSXNid1hGUEM5RlJHQ0tvWUF3Wi1Fc1VraXRTYnBVZDBnS2lQSXY3R1lYc2pVTV9pVndpOWV2b0lfYTZkVkJGc3Bya2ctYjFRSHNoNi1ndA?oc=5" target="_blank" rel="noopener noreferrer">查看 South China Morning Post 原文 ↗</a>
                 </div>
               </div>
             </details>
@@ -929,17 +915,17 @@
                   <span class="mini-badge badge-china">涉华</span>
                   <span class="brief-mode mode-digest">权威摘要编译</span>
                   <span class="brief-src">The New York Times</span>
-                  <span class="brief-time">12-18 18:51 UTC</span>
+                  <span class="brief-time">12-19 14:48 UTC</span>
                   <span class="brief-chevron" aria-hidden="true">▾</span>
                 </div>
-                <div class="brief-title">日本军费增至4100亿美元创纪录</div>
-                <div class="brief-orig">With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion</div>
+                <div class="brief-title">移民厨师梁杰才惨死后成为象征</div>
+                <div class="brief-orig">An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death</div>
               </summary>
               <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>日本大幅增加军费至创纪录水平，以应对中国军力增长。</div>
-                <p class="brief-detail">日本首相高市早苗表示，政府将把军事开支增加54%，达到创纪录的4100亿美元，以应对北京日益增长的军事实力。此举反映出日本对中国军事扩张的警惕，也是其强化防务能力的一部分。报道称，日本在关注中国动向的同时，正大幅提升国防预算规模。</p>
+                <div class="brief-kp"><strong>核心看点：</strong>移民厨师之死引发对亚裔安全的关注，个人悲剧成为社区象征。</div>
+                <p class="brief-detail">《纽约时报》报道，中国移民厨师梁“Jacky”杰才在遭遇残忍袭击身亡后，成为社区关注的象征人物。报道聚焦其移民身份与悲剧性死亡引发的广泛反响。梁杰才生前在纽约从事餐饮工作，其遇袭事件激起民众对亚裔安全问题的愤怒与哀悼。文章通过个人故事折射移民群体在美面临的暴力风险与社区团结。</p>
                 <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html" target="_blank" rel="noopener noreferrer">查看 The New York Times 原文 ↗</a>
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROHZnVTBSWmRuOURjQ0NPVktFdjRzWE9kVnpuWFMzMGU1SjJyNGxhX0lLX1JRNzZ5ZTAybGdhVE8yd1c5amlXdU1HM1o4WmlCZjRRUXJYb0FkVFRoRnJIOHhzbzRrSElQVVJZWVZqdkVwTy0wTi1LVA?oc=5" target="_blank" rel="noopener noreferrer">查看 The New York Times 原文 ↗</a>
                 </div>
               </div>
             </details>
@@ -951,61 +937,17 @@
                   <span class="mini-badge badge-china">涉华</span>
                   <span class="brief-mode mode-digest">权威摘要编译</span>
                   <span class="brief-src">SCMP 南华早报(中国)</span>
-                  <span class="brief-time">12-18 11:56 UTC</span>
+                  <span class="brief-time">12-19 06:00 UTC</span>
                   <span class="brief-chevron" aria-hidden="true">▾</span>
                 </div>
-                <div class="brief-title">中国警告日本核潜艇计划</div>
-                <div class="brief-orig">Wary China warns Japan on nuclear weapons after Tokyo revises defence policy</div>
+                <div class="brief-title">中国资助非洲治理研究拓展软实力</div>
+                <div class="brief-orig">What will China’s funding of governance research in Africa mean for its soft power?</div>
               </summary>
               <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>日本拟决定是否采购核潜艇，中国警告将密切关注。</div>
-                <p class="brief-detail">日本内阁批准修订三份关键安全文件后，北京表示将密切关注东京下一步行动。据共同社报道，修订内容包括承诺在2027财年决定是否采购核动力潜艇，以增强反击能力。中国对此发出警告，凸显中日围绕日本防务政策调整的紧张关系。</p>
+                <div class="brief-kp"><strong>核心看点：</strong>联合研究中心落地非洲公务员培训体系，中国软实力向治理领域延伸。</div>
+                <p class="brief-detail">南华早报报道，中国正通过2024年承诺下新启动的一系列联合研究中心，将影响力从铁路、机场和电厂等基建项目扩展至非洲公共部门内部。10月，中国与当地学者在南非国家政府学院——该国公务员培训基地——举行活动。报道称，北京正以治理研究合作为抓手，深化在非洲制度层面的存在，此举被视为软实力布局的新路径。</p>
                 <div class="brief-actions">
-                  <a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-ai">AI</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">New York Times Tech</span>
-                  <span class="brief-time">12-18 11:54 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">CoreWeave支撑AI热潮，债务风险引忧</div>
-                <div class="brief-orig">CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>CoreWeave债务高企，若崩溃或冲击AI产业热潮。</div>
-                <p class="brief-detail">CoreWeave创始人将一项被其称为“爱好”的业务发展成数据中心帝国，为微软、OpenAI、英伟达等提供算力支持。报道指出，该公司如今在巨额债务之上摇摇欲坠，引发对其若崩溃将如何影响AI热潮的担忧。文章探讨了这家AI基础设施关键企业面临的财务风险。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html" target="_blank" rel="noopener noreferrer">查看 New York Times Tech 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-ai">AI</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">Reuters</span>
-                  <span class="brief-time">12-18 23:27 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">英伟达董事会回归前咨询美安全官员</div>
-                <div class="brief-orig">Nvidia board consulted US national security officials before Huang&#x27;s return</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>英伟达董事会称黄仁勋回归前曾咨询美国家安全官员。</div>
-                <p class="brief-detail">路透社报道称，英伟达董事会在黄仁勋回归公司前，曾咨询美国国家安全官员。这一消息与英伟达董事会致信国会解释黄仁勋迅速回归的背景相呼应，显示相关决策涉及与政府安全部门的沟通。报道未披露咨询的具体内容或官员身份。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                  <a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
                 </div>
               </div>
             </details>
@@ -1016,18 +958,238 @@
                 <div class="brief-top">
                   <span class="mini-badge badge-china">涉华</span>
                   <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">FT China 金融时报</span>
+                  <span class="brief-src">SCMP 南华早报(中国)</span>
+                  <span class="brief-time">12-18 21:23 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">梁杰才安葬，家属与官员哀悼</div>
+                <div class="brief-orig">Jacky Liang is laid to rest as family and officials mourn his death</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>纽约社区愤怒送别遇害华人厨师，家属从中国赴美参加葬礼。</div>
+                <p class="brief-detail">南华早报报道，中国移民厨师梁杰才在布鲁克林地铁站台遭殴打后身亡，周五在纽约安葬。大批哀悼者对其遇害感到愤怒，与从中国赶来的家属一同送别。42岁的餐厅工人兼父亲在葬礼上受到追思，葬礼以公开瞻仰仪式开始。报道呈现了社区对暴力事件的强烈反应及家属的悲痛。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">SCMP 南华早报(中国)</span>
+                  <span class="brief-time">12-18 19:58 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">梁杰才纽约葬礼五大关键时刻</div>
+                <div class="brief-orig">5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>葬礼汇聚社区与政界人士，凸显对地铁暴力事件的集体愤怒。</div>
+                <p class="brief-detail">南华早报梳理纽约地铁袭击案受害者梁杰才葬礼的五个关键时刻。周五，哀悼者、社区成员和政治领袖齐聚纽约参加葬礼，向这位42岁的厨师作最后告别。梁杰才来自广东，11月25日在下班回家途中遭青少年袭击后身亡。报道通过葬礼现场细节，展现社区对暴力事件的愤怒与对受害者的悼念。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-18 19:18 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">华人厨师梁杰才布鲁克林葬礼照片</div>
+                <div class="brief-orig">Photos from the Brooklyn funeral of Chinese chef Liang Jiecai</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美联社影像记录葬礼现场，呈现社区对遇害厨师的哀悼。</div>
+                <p class="brief-detail">美联社发布中国厨师梁杰才在布鲁克林葬礼上的照片。图片记录了哀悼者、家属及社区成员送别这位遇袭身亡的移民厨师的场景。报道以影像形式呈现葬礼现场氛围，反映事件引发的广泛关注与悲痛。梁杰才之死源于纽约地铁袭击，其葬礼成为社区表达愤怒与团结的场合。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm11VUNpNThldEV3V2Q3dkR1LUpCd1M1SUdFWDJXdjYyb0hBSm5pcmpLVnRNdUVXNW12cWZsZGpvdW1RRW1NbFZQbUdLZm9mbm1CdF9Fb0RTZlFJSUxZeUMzWUlGSjR0SGlGY1RrRlNIRHJoaUI1aFZWS3I1NllTRmdxc3M1dFB4dEw4cnQwMVo5ZG9PZnFHX2FISDBvR2dvZlhhTVlyTVZtemlTQVVCQVROTnhhZw?oc=5" target="_blank" rel="noopener noreferrer">查看 AP News 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">BBC World</span>
+                  <span class="brief-time">12-18 14:21 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美国影迷迎来“沙丘日”：两部大片同日上映</div>
+                <div class="brief-orig">US fans enjoy &#x27;Dunesday&#x27; as blockbuster films released on same day</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美国两部大片同日上映，影迷称之为“沙丘日”，既引发票房担忧，也有人期待连看两场的电影马拉松。</div>
+                <p class="brief-detail">预计本周末将有大批影迷涌入影院，因为两部重磅影片将在同一天上映。</p><p class="brief-detail">在美国，观众本周五可以观看迪士尼最新的漫威系列电影《复仇者联盟：末日》，以及导演丹尼斯·维伦纽瓦《沙丘》三部曲的最终章。影迷将这一现象称为“沙丘日”。</p><p class="brief-detail">这让人想起2023年《芭比》与《奥本海默》同日上映时的“芭本海默”对决。</p><p class="brief-detail">一些人担心两部影片同时上映会影响票房表现，另一些人则乐于迎接连看两场的电影马拉松挑战，尽管每部影片的时长都有两个半小时。</p><p class="brief-detail">一位买了两部电影票的忠实影迷说：“中间我有四个小时的休息时间。”他还说：“这绝对会是难忘的一天。”</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">查看 BBC World 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">Al Jazeera 半岛电视台</span>
+                  <span class="brief-time">12-19 13:21 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">俄罗斯袭击乌克兰扎波罗热致1死3伤</div>
+                <div class="brief-orig">Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>俄军袭击扎波罗热致1死3伤，乌无人机残骸波及俄南部，双方将在美方推动下于节日期间停火并继续谈判。</div>
+                <p class="brief-detail">俄罗斯的袭击在乌克兰东南部城市扎波罗热造成1人死亡，至少3人受伤。</p><p class="brief-detail">该地区州长发布了周六凌晨袭击后公寓起火的照片，以及建筑物冒出滚滚浓烟的画面。莫斯科加大了对这座靠近前线的城市的攻击力度。</p><p class="brief-detail">与此同时，据俄罗斯南部城市顿河畔罗斯托夫所在地区的州长称，周六凌晨，乌克兰无人机残骸损坏了该市一栋公寓楼，导致350名居民被疏散。</p><p class="brief-detail">尤里·斯柳萨尔表示，数栋公寓楼被坠落的无人机残骸击中。1人受伤并被送往医院。</p><p class="brief-detail">俄罗斯国防部称，防空系统一夜之间在罗斯托夫和克拉斯诺达尔地区、克里米亚半岛以及黑海和亚速海上空摧毁了180架乌克兰无人机。</p><p class="brief-detail">同样位于罗斯托夫地区的顿涅茨克镇另有2人受伤。米亚斯尼科夫斯基区的一个变电站受损，导致150户家庭断电。</p><p class="brief-detail">据当地政府称，克拉斯诺达尔地区谢韦尔斯基区的无人机袭击和残骸导致一家企业厂区内发生火灾，并损坏了一条高压输电线。</p><p class="brief-detail">这些袭击发生在美国总统唐纳德·特朗普敦促下俄罗斯和乌克兰即将遵守临时节日停火协议的数天前。</p><p class="brief-detail">俄罗斯和乌克兰将在12月24日至1月8日期间遵守三次单独的48小时停火，分别对应西方圣诞节、新年和东正教圣诞节。</p><p class="brief-detail">乌克兰总统弗拉基米尔·泽连斯基周五表示，基辅还预计在即将到来的停火期间与莫斯科进行另一次战俘交换，并称本周早些时候的交换进行得“顺利”。</p><p class="brief-detail">周三，莫斯科和基辅结束了为期两天的战俘交换，双方各有1002人参与。此次交换是在11月10日至11日于阿布扎比举行的最新一轮美国斡旋的乌克兰和平谈判中达成的。</p><p class="brief-detail">泽连斯基还表示，与俄罗斯的新一轮谈判可能在新年假期后举行。</p><p class="brief-detail">泽连斯基周五对记者发表讲话时表示，乌克兰已向美国提议在阿联酋首都继续谈判。乌克兰媒体机构（包括国家通讯社乌克兰国际文传电讯社）报道了他的讲话。</p><p class="brief-detail">“我们已向美方传达了这一点——美国人需要与俄罗斯人谈。在我看来，美方会希望在阿布扎比举行会议，会议将在新年假期后举行，”泽连斯基说。</p><p class="brief-detail">他说，与俄罗斯的谈判必须以对话的最小间隔继续进行，并指责莫斯科试图在欧洲和美国之间制造裂痕。</p><p class="brief-detail">“就我们而言，我们将尽一切可能确保欧洲不会对支持乌克兰感到厌倦——这是我们的首要任务。我们还将努力防止欧洲和美国之间出现裂痕。为此，我们将与白宫和新一届国会接触，以确保美国人和欧洲人保持团结，”他说。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss" target="_blank" rel="noopener noreferrer">查看 Al Jazeera 半岛电视台 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Financial Times</span>
+                  <span class="brief-time">12-19 05:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">西蒙·里奇谈OpenAI电影《Artificial》</div>
+                <div class="brief-orig">‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>西蒙·里奇以电影探讨AI时代真相的不可承受之重。</div>
+                <p class="brief-detail">《金融时报》刊载西蒙·里奇关于其OpenAI电影《Artificial》的访谈。里奇在谈及人工智能主题时表示：“真相对我们的大脑来说过于不祥。”报道围绕这部与OpenAI相关的电影展开，探讨人工智能带来的存在性焦虑与叙事挑战。里奇以幽默与思辨方式回应技术发展对人类认知的冲击，文章呈现其对AI时代真相与恐惧的思考。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE40aXpsNTNER0pGaGNUcWtSWl9DcmVQQXY1TjhpMDdDUWxwd242eDF5OGpKTm5YTkh2anFHRU5zZ0dLblBNNTZUTEl3MlJYUTg2VktHQm1IMXVyUDFYWmplQ19rUWxYR2pfN2lvSXNGOFI?oc=5" target="_blank" rel="noopener noreferrer">查看 Financial Times 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">Al Jazeera 半岛电视台</span>
+                  <span class="brief-time">12-19 15:11 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美国士兵因押注马杜罗被捕在Polymarket获利被定罪，其余指控获判无罪</div>
+                <div class="brief-orig">US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美军特种部队军士长利用机密行动信息在预测市场押注马杜罗下台获利逾40万美元，电汇欺诈罪成，其余四项指控无罪。</div>
+                <p class="brief-detail">一名被控利用其掌握的绑架委内瑞拉时任总统尼古拉斯·马杜罗的秘密计划信息，在Polymarket上赢得超过40万美元的美国士兵，在其内幕交易审判中被判电汇欺诈罪成，但其余四项指控获判无罪。</p><p class="brief-detail">曼哈顿联邦法院的陪审团周五裁定，38岁的甘农·肯·范戴克盗窃非公开政府信息、非法利用机密政府信息谋取私利、商品欺诈以及从事源自非法活动的财产货币交易四项罪名不成立。</p><p class="brief-detail">美国地区法官玛格丽特·加内特将宣判日期定于6月25日。电汇欺诈最高可判处20年监禁，但加内特在量刑上拥有广泛的自由裁量权。</p><p class="brief-detail">此案是近年来蓬勃发展的预测市场上涉嫌内幕交易的最受关注事件之一。Polymarket自称是全球最大的预测市场。提供用户对地缘政治事件下注机会的市场的激增，引发了人们的担忧：美国政府或军方内部人士的交易可能无意中向对手泄露即将采取的行动。</p><p class="brief-detail">“今天的陪审团裁决明确表明，滥用敏感和机密信息谋取私利的政府雇员将被追究刑事责任，”美国副检察官肖恩·巴克利在裁决后的一份声明中表示。</p><p class="brief-detail">范戴克对所有指控均作无罪抗辩。辩护律师马克·杰拉戈斯在一份声明中表示：“我们非常欣慰陪审团裁定甘农五项罪名中的四项不成立。”</p><p class="brief-detail">与调查合作的Polymarket在裁决后发表声明称，其规则遭到违反，并将继续向司法部举报可疑交易。</p><p class="brief-detail">范戴克是美国陆军特种部队的一名军士长，他在马杜罗被捕前几天下了13笔总计3.2万美元的赌注，主要是押注马杜罗将在1月底前被赶下台。</p><p class="brief-detail">这些赌注是他于2025年12月27日至2026年1月2日期间下的，在他及其部队于1月3日在加拉加斯的一次夜间突袭中绑架马杜罗后获得了巨额回报。</p><p class="brief-detail">范戴克押注马杜罗的未来赚了太多钱，以至于在绑架成功后数小时内，他的账户就被媒体引用报道。</p><p class="brief-detail">曼哈顿美国检察官办公室的检察官表示，他的行为构成内幕交易，因为范戴克在下注前曾收到有关该行动的机密简报。当时预测市场对马杜罗被赶下台的概率评估很低，检察官称这表明范戴克接触政府机密使他在信息上比普通公众更具优势。</p><p class="brief-detail">“被告整个职业生涯都在保护我们国家的机密，”检察官尼古拉斯·丘基奥洛在结案陈词中说。“被告知道本案所涉信息属于机密，并且知道除执行任务外不得将机密信息用于任何其他目的。”</p><p class="brief-detail">范戴克在为自己辩护作证时表示，他将这些赌注视为在踏上危险任务前对自己生命的押注，并不认为自己做错了什么。</p><p class="brief-detail">他的律师辩称，他的赌注依据的是公开新闻报道而非军事机密，而且在特朗普总统下达最终命令之前，该行动是否会真正实施从未确定。</p><p class="brief-detail">他们还辩称，他当时不可能知道自己的赌注是被禁止的，因为美国陆军和五角大楼是在他下注之后才实施对预测市场使用的限制。</p><p class="brief-detail">“在为国家服役18年半之后，此人被指控犯有联邦罪行，而这些罪行要求他事先知道自己正在违法，”辩护律师扎克·因特拉特在结案陈词中说。</p><p class="brief-detail">美国助理检察官瑞安·芬克尔告诉陪审员，政府“不否认”范戴克曾为国效力。</p><p class="brief-detail">“他受审不是因为他是谁，”芬克尔说。“他受审是因为他做了什么。”</p><p class="brief-detail">“公共服务不是致富的捷径，”他补充道。</p><p class="brief-detail">马杜罗被司法部指控犯有贩毒和酷刑罪，对他的绑架是特朗普第二任期最重要的外交政策行动之一。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss" target="_blank" rel="noopener noreferrer">查看 Al Jazeera 半岛电视台 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-18 19:11 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">中美贸易休战后洛杉矶集装箱港将破纪录</div>
+                <div class="brief-orig">Los Angeles container port set to break volume record after US-China trade truce</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>中美贸易休战推动洛杉矶港货运量创新高，供应链压力缓解。</div>
+                <p class="brief-detail">路透社报道，中美贸易休战后，洛杉矶集装箱港口预计将打破吞吐量纪录。报道指出，贸易紧张局势缓和带动货运量回升，该港口作为美国主要门户正迎来创纪录的集装箱处理量。文章将这一趋势与中美贸易休战直接关联，反映双边贸易关系变化对供应链和港口运营的即时影响。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">BBC World</span>
+                  <span class="brief-time">12-18 19:55 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">纽约地铁遇袭身亡的华人厨师梁杰才在纽约追悼会上被缅怀</div>
+                <div class="brief-orig">Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>纽约为地铁遇袭身亡的华人厨师梁杰才举行追悼会，家属与官员呼吁加强公共安全，两名少年被控谋杀。</div>
+                <p class="brief-detail">马姆达尼：“杰基本该得到更好的对待”</p><p class="brief-detail">周五，数百人聚集在一起，参加纪念梁“杰基”杰才的追悼会。梁杰才是上个月在纽约地铁一起残忍袭击中遇害的厨师，参加者包括他的家人、公职人员、同为移民的人士，以及许多从未见过他的人。</p><p class="brief-detail">在布鲁克林举行的追悼会上，42岁的梁杰才被追忆为一名勤奋工作、致力于供养中国家人的劳动者。许多发言者呼吁采取行动，包括加强地铁安全。</p><p class="brief-detail">11月25日，梁杰才在通勤回家途中，据称在列车上一场冲突之后，于地铁站台遭到两名男孩袭击。他于12月4日因伤势过重去世。</p><p class="brief-detail">这起杀人事件在美国和中国都引发了愤怒与悲痛。</p><p class="brief-detail">梁杰才的表亲吉米·吴在追悼会上主要用普通话发言，但改用英语说道：“我们站在这里，不是因为仇恨，而是因为爱。”</p><p class="brief-detail">吴此前曾形容梁杰才是“勤奋的厨师、慈爱的父亲、忠诚的丈夫和负责任的儿子”，并说梁杰才于2022年来到美国。</p><p class="brief-detail">纽约市长佐赫兰·马姆达尼讲述了梁杰才在这座城市的生活，谈到他尽管每周工作六天，仍为朋友们做十道菜的饭菜，以及他多么喜欢唱卡拉OK。</p><p class="brief-detail">“我将永远深感悲痛，因为他在纽约岁月里所充满的爱，在他生命的最后时刻却遭遇了残忍，”市长说。“要是他能知道他对这座城市产生了怎样的影响就好了。要是我们能让他知道我们有多爱他就好了。”</p><p class="brief-detail">纽约民众在厨师因地铁暴力袭击身亡后举行抗议</p><p class="brief-detail">梁杰才的一些家人，包括他11岁的儿子，从中国赶来参加周五的追悼会。</p><p class="brief-detail">许多在追悼会上发言的人呼吁加强纽约的公共安全。</p><p class="brief-detail">“我们不会要求复仇，”代表梁杰才家人的律师休·莫说。“但我们会要求改变。”</p><p class="brief-detail">纽约州州长凯西·霍楚尔将这起杀人事件称为悲剧，并表示该州民众“理应享有安全”。</p><p class="brief-detail">“在每一个踏上我们地铁系统的人都有安全感之前，我们不会停止工作，”霍楚尔说。“他们现在没有。”</p><p class="brief-detail">纽约州总检察长莱蒂蒂亚·詹姆斯和康涅狄格州总检察长威廉·童也发了言。</p><p class="brief-detail">观看：关于纽约地铁受害者梁杰才我们所知道的情况</p><p class="brief-detail">两名男孩——一名17岁，另一名13岁（袭击发生时12岁）——因梁杰才之死被控谋杀。</p><p class="brief-detail">一名据称参与列车冲突的15岁女孩也面临包括企图袭击在内的指控。</p><p class="brief-detail">一名法官本周裁定，17岁的奈扎亚·加迪斯特将作为成年人受审。加迪斯特已作无罪抗辩。</p><p class="brief-detail">另外两人作为未成年人受审。他们的案件将在家庭法院处理，那里的处罚通常比成人刑事法院轻。</p><p class="brief-detail">这起袭击引发了公众和地方领导人的广泛谴责，一些人推动将其作为仇恨犯罪进行调查。然而，当局表示没有证据表明这起袭击是出于种族仇恨。</p><p class="brief-detail">青少年就纽约地铁袭击中梁杰才之死作无罪抗辩</p><p class="brief-detail">关于纽约地铁厨师梁杰才被杀案我们所知道的情况</p><p class="brief-detail">法官下令释放纽约地铁致命袭击后被捕的15岁女孩</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">查看 BBC World 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-19 05:28 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普峰会施压韩国谈贸易逆差与军费</div>
+                <div class="brief-orig">Trump presses South Korea on trade gap, troop costs at summit</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普以贸易逆差和军费分摊施压韩国，美韩盟友关系再添张力。</div>
+                <p class="brief-detail">路透社报道，特朗普在峰会上就贸易逆差和驻韩美军费用问题向韩国施压。报道称，特朗普在双边会晤中敦促韩国缩小对美贸易顺差，并承担更多驻军费用。这一举动延续其要求盟友分担安全成本的立场，使美韩经贸与防务关系面临新的谈判压力。文章聚焦峰会中贸易与军费两大议题的交锋。</p>
+                <div class="brief-actions">
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item">
+              <summary class="brief-summary">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg</span>
                   <span class="brief-time">12-18 23:46 UTC</span>
                   <span class="brief-chevron" aria-hidden="true">▾</span>
                 </div>
-                <div class="brief-title">特朗普会见内斗内阁成员卢特尼克与贝森特</div>
-                <div class="brief-orig">Trump holds meeting with feuding cabinet members Lutnick and Bessent</div>
+                <div class="brief-title">英伟达黄仁勋之女以魅力重塑家族地位</div>
+                <div class="brief-orig">Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status</div>
               </summary>
               <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>英伟达丑闻致美商务与财政部长矛盾公开，特朗普出面会晤。</div>
-                <p class="brief-detail">金融时报报道，特朗普与内阁中关系不和的商务部长卢特尼克和财政部长贝森特举行会议。两人之间的紧张关系因英伟达丑闻而公开化。报道称，这场会面旨在处理两位部长之间的分歧，凸显特朗普政府内部在相关事件上的矛盾。</p>
+                <div class="brief-kp"><strong>核心看点：</strong>黄仁勋之女以亲和力重塑家族形象，科技巨头二代走向台前。</div>
+                <p class="brief-detail">彭博社报道，英伟达的Madison Huang正以魅力攻势重塑其父亲的地位。报道聚焦这位英伟达创始人之女在公共与商业场合的角色，描述她如何通过亲和力与沟通能力为家族及公司形象助力。文章将个人魅力与家族地位重建相联系，呈现科技巨头二代在公众视野中的形象塑造与影响力经营。</p>
                 <div class="brief-actions">
-                  <a class="ref-link" href="https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">查看 FT China 金融时报 原文 ↗</a>
+                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlueDBEajVqNXpFdkJ3d0dJVHpmWXlZMm4wSnJSOVpRYVpPX2ZyanNUTFJBUFgydnpBSmxPTUp6UENKWGpnc1FtaE9vMVN3bG9oUzExODFRNXpvZHpndkRuTlRjMU8tZWdQdEphU1pmTW5qZ19QZXNzaGUycldkZmVTcDhQazA4cnliOGhVRERvQnQ1dWpBMndwR25sNENMNUFFbm11YjBpRU5DMy1kZENxMWVXQQ?oc=5" target="_blank" rel="noopener noreferrer">查看 Bloomberg 原文 ↗</a>
                 </div>
               </div>
             </details>
@@ -1036,130 +1198,20 @@
             <details class="brief-item">
               <summary class="brief-summary">
                 <div class="brief-top">
-                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="mini-badge badge-politics">政局</span>
                   <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">SCMP 南华早报(中国)</span>
-                  <span class="brief-time">12-18 12:00 UTC</span>
+                  <span class="brief-src">South China Morning Post</span>
+                  <span class="brief-time">12-18 12:30 UTC</span>
                   <span class="brief-chevron" aria-hidden="true">▾</span>
                 </div>
-                <div class="brief-title">王毅G20慢跑视频走红中国社交媒体</div>
-                <div class="brief-orig">‘Male idol’: Chinese Foreign Minister Wang Yi’s G20 jog races up social media charts</div>
+                <div class="brief-title">中式英语“人山人海”入选牛津词典</div>
+                <div class="brief-orig">Chinese idiom ‘people mountain people sea’ enters Oxford dictionary</div>
               </summary>
               <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>王毅G20期间慢跑视频在中国社交媒体意外走红。</div>
-                <p class="brief-detail">中国外交部长王毅在迈阿密慢跑的画面，以及他与特朗普、习近平的讨论，成为中国社交媒体上G20峰会的热门话题。视频中，73岁的王毅身穿灰色T恤和黑色短裤，在助手陪同下沿林荫道慢跑。相关片段被网友称为“男偶像”，迅速登上社交媒体热搜。</p>
+                <div class="brief-kp"><strong>核心看点：</strong>“人山人海”直译入牛津词典，文化影响力与语言争议并存。</div>
+                <p class="brief-detail">南华早报报道，中式英语短语“people mountain people sea”——中文成语“人山人海”的直译——已进入英语最权威词典之一。官方媒体将其视为中国文化影响力上升的标志，网络反应则既有自豪也有轻微质疑。中共党报《光明日报》对此进行了报道。该词条的收录引发关于语言借用与文化传播的讨论。</p>
                 <div class="brief-actions">
-                  <a class="ref-link" href="https://www.scmp.com/news/china/diplomacy/article/3378589/male-idol-chinese-foreign-minister-wang-yis-g20-jog-races-social-media-charts" target="_blank" rel="noopener noreferrer">查看 SCMP 南华早报(中国) 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-global">全球</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">Reuters</span>
-                  <span class="brief-time">12-18 15:06 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">美国暂停央行转账，利比亚面临进口融资压力</div>
-                <div class="brief-orig">Libya faces import-financing squeeze after US suspends central bank transfers</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>美国暂停央行转账，利比亚进口融资承压。</div>
-                <p class="brief-detail">路透社报道，美国暂停向利比亚央行提供转账后，利比亚面临进口融资紧缩。此举可能影响该国的进口支付能力，加剧其经济压力。报道未说明美国暂停转账的具体原因，但指出利比亚的进口融资渠道因此受到挤压。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5" target="_blank" rel="noopener noreferrer">查看 Reuters 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-global">全球</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">AP News</span>
-                  <span class="brief-time">12-18 07:43 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">日本央行将基准利率上调至约1.5%</div>
-                <div class="brief-orig">Japan’s central bank raises its benchmark interest rate to around 1.5%</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>日本央行加息至约1.5%，货币政策继续正常化。</div>
-                <p class="brief-detail">美联社报道，日本央行将基准利率上调至约1.5%。这是日本货币政策正常化的最新举措，反映出央行对经济与通胀形势的判断。报道未提供更多政策细节，但此次加息意味着日本借贷成本进一步上升，可能对全球金融市场产生影响。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5" target="_blank" rel="noopener noreferrer">查看 AP News 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-global">全球</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">New York Times World</span>
-                  <span class="brief-time">12-18 19:21 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">墨西哥记者获正义：前州长因下令酷刑获刑</div>
-                <div class="brief-orig">Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>墨西哥记者卡乔历经数十年追诉，前州长因下令酷刑获刑。</div>
-                <p class="brief-detail">墨西哥记者莉迪亚·卡乔数十年来坚持追诉，终于看到一名前州长因下令对她实施酷刑而被定罪并判刑。报道称，这是墨西哥打击有罪不罚现象中罕见的胜利。卡乔长期为案件奔走，此次判决标志着她在漫长司法抗争中取得重要成果。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html" target="_blank" rel="noopener noreferrer">查看 New York Times World 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-global">全球</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">New York Times World</span>
-                  <span class="brief-time">12-18 22:33 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">苏格兰Irn-Bru嘉年华游乐设施致3人受伤</div>
-                <div class="brief-orig">3 Are Injured on a Ride at Irn-Bru Carnival in Scotland</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>苏格兰嘉年华游乐设施事故致3人受伤，一女子重伤。</div>
-                <p class="brief-detail">警方称，在格拉斯哥举办多年的Irn-Bru嘉年华上，一名女子在游乐设施中受重伤，情况危急。另有两人受伤，其中包括一名9岁女孩。报道未说明事故具体原因，但事件发生在这一长期举办的嘉年华活动中，引发对游乐设施安全的关注。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html" target="_blank" rel="noopener noreferrer">查看 New York Times World 原文 ↗</a>
-                </div>
-              </div>
-            </details>
-            
-
-            <details class="brief-item">
-              <summary class="brief-summary">
-                <div class="brief-top">
-                  <span class="mini-badge badge-global">全球</span>
-                  <span class="brief-mode mode-digest">权威摘要编译</span>
-                  <span class="brief-src">New York Times Asia</span>
-                  <span class="brief-time">12-19 01:48 UTC</span>
-                  <span class="brief-chevron" aria-hidden="true">▾</span>
-                </div>
-                <div class="brief-title">特朗普称计划明年与金正恩会面</div>
-                <div class="brief-orig">Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’</div>
-              </summary>
-              <div class="brief-expand">
-                <div class="brief-kp"><strong>核心看点：</strong>特朗普称明年将会金正恩，并威胁若韩不增军费则撤军。</div>
-                <p class="brief-detail">特朗普表示，他计划在“明年某个时候”与朝鲜领导人金正恩会面。在与韩国总统会晤期间，特朗普还威胁称，如果韩国不增加国防开支，美国将撤走驻韩美军。报道称，这一表态凸显特朗普对盟友防务分担的施压，以及其与朝鲜接触的意向。</p>
-                <div class="brief-actions">
-                  <a class="ref-link" href="https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html" target="_blank" rel="noopener noreferrer">查看 New York Times Asia 原文 ↗</a>
+                  <a class="ref-link" href="https://www.scmp.com/news/china/article/3378570/chinese-idiom-people-mountain-people-sea-enters-oxford-dictionary" target="_blank" rel="noopener noreferrer">查看 South China Morning Post 原文 ↗</a>
                 </div>
               </div>
             </details>
@@ -1168,7 +1220,7 @@
     </section>
 
     <footer>
-      信源覆盖：Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge · Light Reading · RCR Wireless · Fierce Network<br/>
+      信源覆盖：Reuters 中国政局 · FT/彭博/经济学人 中国政局 · NYT/WSJ 中国政局 · 南华早报/联合早报 中国政情 · 智库观察 (CSIS/Brookings/MERICS) · FT China 金融时报 · The Economist 经济学人(中国) · SCMP 南华早报(中国) · BBC News (中国) · Reuters 路透社 · AP News 美联社 · Bloomberg 彭博社 · Financial Times 涉华补盲 · New York Times 纽约时报 · Wall Street Journal 华尔街日报 · Nikkei Asia 日经亚洲 · 联合早报 · Al Jazeera 半岛电视台(涉华) · New York Times World · New York Times Asia · The Economist International · BBC World · Al Jazeera 半岛电视台 · FT / Bloomberg 财经 · Wall Street Journal 全球 · MIT Technology Review · TechCrunch AI · The Verge AI · New York Times Tech · Light Reading 通信顶刊 · IEEE Spectrum 前沿工程 · Reuters/Bloomberg/FT AI · 中国 AI 海外关注 · OpenAI 官方博客 · Hugging Face 开源博客 · Hacker News AI/硬核热榜 · RCR Wireless 通信直连 · 主流外媒 6G/通信动态<br/>
       内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
     </footer>
   </div>
@@ -1206,16 +1258,63 @@
         });
       } catch (e) {}
 
-      // 2. 切换页签时平滑回到顶部（页签本身已由纯 CSS 驱动，无 JS 也能点）
+      // 2. 页签与 URL Hash 同步（支持推送链接直达 #politics / #china / #global / #ai / #briefs）
       try {
+        const hashToId = {
+          '#all': 'tab-all',
+          '#politics': 'tab-politics',
+          '#china': 'tab-china',
+          '#global': 'tab-global',
+          '#ai': 'tab-ai',
+          '#briefs': 'tab-briefs',
+        };
+        const idToHash = {
+          'tab-all': '#all',
+          'tab-politics': '#politics',
+          'tab-china': '#china',
+          'tab-global': '#global',
+          'tab-ai': '#ai',
+          'tab-briefs': '#briefs',
+        };
+        function applyHash() {
+          const tid = hashToId[window.location.hash];
+          if (tid) {
+            const el = document.getElementById(tid);
+            if (el) el.checked = true;
+          }
+        }
+        applyHash();
+        window.addEventListener('hashchange', applyHash);
         document.querySelectorAll('.tab-radio').forEach((radio) => {
           radio.addEventListener('change', () => {
+            const h = idToHash[radio.id];
+            if (h && window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', h);
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
           });
         });
       } catch (e) {}
 
-      // 3. 往期日期切换
+      // 3. 站内实时关键词过滤
+      try {
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+          searchInput.addEventListener('input', () => {
+            const q = searchInput.value.trim().toLowerCase();
+            document.querySelectorAll('.news-card, .brief-item').forEach((el) => {
+              if (!q) {
+                el.style.display = '';
+              } else {
+                const text = (el.textContent || '').toLowerCase();
+                el.style.display = text.includes(q) ? '' : 'none';
+              }
+            });
+          });
+        }
+      } catch (e) {}
+
+      // 4. 往期日期切换
       try {
         const sel = document.getElementById('archiveSelect');
         sel.addEventListener('change', (e) => {

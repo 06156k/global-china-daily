@@ -14,7 +14,7 @@ from src.fetcher import (
 )
 from src.history import load_prior_history, save_today_history
 from src.notifier import _build_notification_payload
-from src.renderer import render_html_report, update_archive_index
+from src.renderer import render_html_report, select_quick_briefs, update_archive_index
 
 
 class TestPipeline(unittest.TestCase):
@@ -35,8 +35,8 @@ class TestPipeline(unittest.TestCase):
 
     def test_cross_source_resonance_detection(self) -> None:
         items = [
-            {"title": "Ericsson and Nvidia unveil new 6G AI-RAN testbed", "summary": "", "source": "Light Reading"},
-            {"title": "Nvidia partners with Ericsson on 6G AI-RAN architecture", "summary": "", "source": "Reuters"},
+            {"title": "Ericsson and Nvidia unveil new 6G AI-RAN testbed architecture", "summary": "", "source": "Light Reading"},
+            {"title": "Nvidia partners with Ericsson on 6G AI-RAN architecture testbed", "summary": "", "source": "Reuters"},
             {"title": "Unrelated coffee harvest in Brazil rises", "summary": "", "source": "Bloomberg"},
         ]
         _annotate_cross_source_resonance(items)
@@ -131,13 +131,37 @@ class TestPipeline(unittest.TestCase):
             self.assertIn("外媒关注中国产业升级", html_out)
             self.assertIn("2026-12-12.html", html_out)
 
+    def test_incremental_quick_briefs_excludes_used(self) -> None:
+        bundle = {
+            "china_politics": [],
+            "china": [
+                {"title": "Used story", "url": "https://example.com/1", "score": 20},
+                {"title": "Fresh story", "url": "https://example.com/2", "score": 15},
+            ],
+            "global": [],
+            "ai": [],
+        }
+        briefs = select_quick_briefs(bundle, limit=10, exclude_urls={"https://example.com/1"})
+        self.assertEqual(len(briefs), 1)
+        self.assertEqual(briefs[0]["url"], "https://example.com/2")
+
     def test_notification_payload(self) -> None:
         payload = _build_notification_payload(
-            "2026-12-13",
-            {"top_highlights": ["要点1", "要点2", "要点3"]},
+            "2026-12-20",
+            {
+                "daily_overview": "总览测试",
+                "top_highlights": ["要点1", "要点2", "要点3"],
+                "china_politics": [{"title": "政局新闻", "watchlist_hits": ["政治局"]}],
+                "china_focus": [],
+                "global_headlines": [],
+                "ai_frontier": [{"title": "6G新进展", "watchlist_hits": ["6G"]}],
+            },
+            {"meta": {"ok_feeds": 35, "total_feeds": 38}},
         )
-        self.assertIn("2026-12-13", payload["title"])
+        self.assertIn("2026-12-20", payload["title"])
         self.assertIn("要点1", payload["body"])
+        self.assertIn("关注命中 2", payload["subtitle"])
+        self.assertEqual(len(payload["watchlist_items"]), 2)
 
 
 if __name__ == "__main__":

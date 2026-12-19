@@ -5,12 +5,31 @@ project:
   max_archive_days: 30
   history_memory_days: 7
 
-# 三级情报漏斗配额：第1级宽进保留全量高质量去噪候选（约 130-150 条），交由第2级 AI 选题会统一语义聚类与精选
+# 个性化读者画像与关注雷达（同时注入 AI 选题会、主笔撰写与手机推送）
+personalization:
+  reader_role: "关注中国政局与宏观治理、中美经贸与科技博弈、全球地缘与央行周期，以及 AI 大模型与 6G/通信前沿的资深从业者"
+  watchlist_keywords:
+    - "6G"
+    - "AI-RAN"
+    - "5G-A"
+    - "3GPP"
+    - "DeepSeek"
+    - "OpenAI"
+    - "Anthropic"
+    - "华为"
+    - "英伟达"
+    - "出口管制"
+    - "关税"
+    - "政治局"
+    - "美联储"
+  anti_hype: "过滤无实质数据或无技术/政策落地的公关软文、纯情绪化口水评论与标题党"
+
+# 三级情报漏斗配额：第1级宽进保留全量高质量去噪候选，交由第2级 AI 选题会统一语义聚类与精选
 limits:
-  china_politics_candidates: 26
+  china_politics_candidates: 28
   china_candidates: 55
-  global_candidates: 46
-  ai_candidates: 46
+  global_candidates: 48
+  ai_candidates: 52
   max_per_feed: 9
   quick_brief_count: 15
 
@@ -21,7 +40,7 @@ feeds:
       tier: "T1 通讯社"
       region: "欧美中立"
       weight: 10
-      url: "https://news.google.com/rss/search?q=site:reuters.com+China+(%22Communist+Party%22+OR+Politburo+OR+governance+OR+anti-corruption+OR+purge+OR+loneliness+OR+leadership+OR+%22Xi%27s+China%22)+when:5d&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=site:reuters.com+China+(%22Communist+Party%22+OR+Politburo+OR+governance+OR+anti-corruption+OR+purge+OR+leadership+OR+%22Xi%27s+China%22)+when:5d&hl=en-US&gl=US&ceid=US:en"
     - name: "FT/彭博/经济学人 中国政局"
       tier: "T1 财经深度"
       region: "欧美精英"
@@ -36,7 +55,12 @@ feeds:
       tier: "T2 亚太华语"
       region: "港新视角"
       weight: 9
-      url: "https://news.google.com/rss/search?q=(site:scmp.com+OR+site:zaobao.com.sg)+(China+AND+(Politburo+OR+%22Communist+Party%22+OR+governance+OR+anti-corruption+OR+cadre))&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=(site:scmp.com+OR+site:zaobao.com.sg)+(China+AND+(Politburo+OR+%22Communist+Party%22+OR+governance+OR+anti-corruption+OR+cadre))+when:5d&hl=en-US&gl=US&ceid=US:en"
+    - name: "智库观察 (CSIS/Brookings/MERICS)"
+      tier: "T1 顶级智库"
+      region: "欧美战略"
+      weight: 9
+      url: "https://news.google.com/rss/search?q=(site:csis.org+OR+site:brookings.edu+OR+site:merics.org)+China+(politics+OR+governance+OR+economy+OR+tech+OR+policy)+when:7d&hl=en-US&gl=US&ceid=US:en"
 
   china:
     # --- 官方一手直连 RSS（自带编辑完整英文导语 Summary） ---
@@ -208,11 +232,27 @@ feeds:
       region: "全球"
       weight: 9
       url: "https://news.google.com/rss/search?q=(site:reuters.com+OR+site:ft.com+OR+site:asia.nikkei.com+OR+site:scmp.com)+(China+AND+(AI+OR+DeepSeek+OR+Huawei+OR+chip+OR+Qwen+OR+robot))+when:3d&hl=en-US&gl=US&ceid=US:en"
-    - name: "通信专业媒体 (RCR/Fierce/6G)"
+    - name: "OpenAI 官方博客"
+      tier: "T1 AI实验室"
+      region: "美国一手"
+      weight: 10
+      url: "https://openai.com/news/rss.xml"
+    - name: "Hugging Face 开源博客"
+      tier: "T1 AI开源社区"
+      region: "全球一手"
+      weight: 9
+      url: "https://huggingface.co/blog/feed.xml"
+    - name: "Hacker News AI/硬核热榜"
+      tier: "T2 极客信号"
+      region: "全球开发者"
+      weight: 9
+      url: "https://hnrss.org/frontpage?points=150"
+      must_match_any: ["ai", "llm", "gpt", "claude", "gemini", "deepseek", "qwen", "chip", "nvidia", "6g", "5g", "wireless", "satellite", "telecom", "open source", "agent", "reasoning", "cuda", "semiconductor", "china"]
+    - name: "RCR Wireless 通信直连"
       tier: "通信前沿专刊"
       region: "全球通信"
       weight: 10
-      url: "https://news.google.com/rss/search?q=(site:lightreading.com+OR+site:rcrwireless.com+OR+site:fierce-network.com)+(6G+OR+5G+OR+RAN+OR+3GPP+OR+NTN+OR+satellite+OR+optical+OR+spectrum)+when:5d&hl=en-US&gl=US&ceid=US:en"
+      url: "https://www.rcrwireless.com/feed"
     - name: "主流外媒 6G/通信动态"
       tier: "主流科技财经"
       region: "全球通信"
@@ -252,7 +292,6 @@ noise_keywords:
 # 软性排序参考词（仅用于同源内部的轻度优先排序与无 AI 时的降级兜底，不再用于一刀切淘汰黑天鹅新闻）
 boost_keywords:
   china_politics:
-    - ["loneliness", 5]
     - ["politburo", 5]
     - ["communist party", 5]
     - ["anti-corruption", 4]

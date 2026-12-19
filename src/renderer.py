@@ -47,6 +47,12 @@ def _render_article_cards(
         title = _esc(art.get("title", "未命名报道"))
         tag = _esc(art.get("tag", ""))
         sources_html = _render_source_pills(art.get("sources") or [])
+        wl_hits = art.get("watchlist_hits") or []
+        wl_html = (
+            f'<span class="wl-badge">★ 关注: {_esc(" / ".join(wl_hits[:2]))}</span>'
+            if wl_hits
+            else ""
+        )
         fact = _esc(art.get("fact_detail", ""))
         refs_html = _render_ref_links(art.get("references") or [])
 
@@ -86,6 +92,7 @@ def _render_article_cards(
               <div class="card-meta">
                 <span class="card-num">{idx:02d}</span>
                 {f'<span class="topic-tag tag-{section_type}">{tag}</span>' if tag else ''}
+                {wl_html}
                 <div class="src-group">{sources_html}</div>
               </div>
               <h3 class="card-title">{title}</h3>
@@ -123,8 +130,13 @@ def _render_fallback_cards(items: List[Dict[str, Any]], section_type: str) -> st
     return "\n".join(cards)
 
 
-def select_quick_briefs(news_bundle: Dict[str, Any], limit: int = 15) -> List[Dict[str, Any]]:
-    """从各大板块挑选最具代表性的外媒原报道用于「原文速览」列表。"""
+def select_quick_briefs(
+    news_bundle: Dict[str, Any],
+    limit: int = 15,
+    exclude_urls: Optional[set[str]] = None,
+) -> List[Dict[str, Any]]:
+    """从各大板块挑选尚未入选深度精读的增量外媒原报道，用于「原文速览」列表。"""
+    excluded = exclude_urls or set()
     combined: List[Dict[str, Any]] = []
     label_map = {
         "china_politics": ("政局", "politics"),
@@ -133,10 +145,16 @@ def select_quick_briefs(news_bundle: Dict[str, Any], limit: int = 15) -> List[Di
         "ai": ("AI", "ai"),
     }
     for cat in ("china_politics", "china", "global", "ai"):
-        for it in news_bundle.get(cat, [])[:5]:
+        added = 0
+        for it in news_bundle.get(cat, []):
+            if it.get("url") and it["url"] in excluded:
+                continue
             copy_it = dict(it)
             copy_it["_cat_label"], copy_it["_cat_cls"] = label_map[cat]
             combined.append(copy_it)
+            added += 1
+            if added >= 6:
+                break
     combined.sort(key=lambda x: x.get("score", 0), reverse=True)
     return combined[:limit]
 
@@ -275,7 +293,14 @@ def render_html_report(
         archive_options.append(f'<option value="{_esc(item["file"])}"{selected}>{_esc(d)}</option>')
     archive_select_html = "\n".join(archive_options)
 
-    mode_badge = "DeepSeek 深度精读版" if is_ai_mode else "原始快讯降级版"
+    mode_badge = "DeepSeek 个性化精读版" if is_ai_mode else "原始快讯降级版"
+    feed_names: List[str] = []
+    for cat_feeds in (config.get("feeds") or {}).values():
+        for fcfg in cat_feeds or []:
+            fn = fcfg.get("name", "")
+            if fn and fn not in feed_names:
+                feed_names.append(fn)
+    footer_sources = " · ".join(feed_names) if feed_names else "Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge · Light Reading · RCR Wireless"
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -598,7 +623,35 @@ def render_html_report(
       font-size: 15.5px;
       color: var(--text-secondary);
       margin-bottom: 12px;
-      text-align: justify;
+      text-align: left;
+    }}
+    .wl-badge {{
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #FEF3C7;
+      color: #92400E;
+    }}
+    [data-theme="dark"] .wl-badge {{
+      background: rgba(251, 191, 36, 0.16);
+      color: #FCD34D;
+    }}
+    .search-row {{
+      margin-top: 8px;
+    }}
+    .search-input {{
+      width: 100%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 13px;
+      outline: none;
+    }}
+    .search-input:focus {{
+      border-color: var(--text);
     }}
     .insight-box {{
       border-radius: 10px;
@@ -726,7 +779,7 @@ def render_html_report(
       font-size: 14.5px;
       line-height: 1.7;
       color: var(--text-secondary);
-      text-align: justify;
+      text-align: left;
       margin-bottom: 10px;
     }}
     .brief-kp {{
@@ -802,6 +855,9 @@ def render_html_report(
         <label class="tab-btn" for="tab-ai">AI / 通信前沿 ({ai_count})</label>
         <label class="tab-btn" for="tab-briefs">原文速览</label>
       </div>
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="站内搜索关键词（如：6G、DeepSeek、关税、政治局）..." aria-label="站内搜索" />
+      </div>
     </nav>
 
     <section class="overview-card" id="sec-overview">
@@ -856,7 +912,7 @@ def render_html_report(
     </section>
 
     <footer>
-      信源覆盖：Reuters · AP · FT · Bloomberg · NYT · WSJ · BBC · The Economist · Nikkei Asia · SCMP · 联合早报 · Al Jazeera · MIT Tech Review · TechCrunch · The Verge · Light Reading · RCR Wireless · Fierce Network<br/>
+      信源覆盖：{_esc(footer_sources)}<br/>
       内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
     </footer>
   </div>
@@ -894,16 +950,63 @@ def render_html_report(
         }});
       }} catch (e) {{}}
 
-      // 2. 切换页签时平滑回到顶部（页签本身已由纯 CSS 驱动，无 JS 也能点）
+      // 2. 页签与 URL Hash 同步（支持推送链接直达 #politics / #china / #global / #ai / #briefs）
       try {{
+        const hashToId = {{
+          '#all': 'tab-all',
+          '#politics': 'tab-politics',
+          '#china': 'tab-china',
+          '#global': 'tab-global',
+          '#ai': 'tab-ai',
+          '#briefs': 'tab-briefs',
+        }};
+        const idToHash = {{
+          'tab-all': '#all',
+          'tab-politics': '#politics',
+          'tab-china': '#china',
+          'tab-global': '#global',
+          'tab-ai': '#ai',
+          'tab-briefs': '#briefs',
+        }};
+        function applyHash() {{
+          const tid = hashToId[window.location.hash];
+          if (tid) {{
+            const el = document.getElementById(tid);
+            if (el) el.checked = true;
+          }}
+        }}
+        applyHash();
+        window.addEventListener('hashchange', applyHash);
         document.querySelectorAll('.tab-radio').forEach((radio) => {{
           radio.addEventListener('change', () => {{
+            const h = idToHash[radio.id];
+            if (h && window.history && window.history.replaceState) {{
+              window.history.replaceState(null, '', h);
+            }}
             window.scrollTo({{ top: 0, behavior: 'smooth' }});
           }});
         }});
       }} catch (e) {{}}
 
-      // 3. 往期日期切换
+      // 3. 站内实时关键词过滤
+      try {{
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {{
+          searchInput.addEventListener('input', () => {{
+            const q = searchInput.value.trim().toLowerCase();
+            document.querySelectorAll('.news-card, .brief-item').forEach((el) => {{
+              if (!q) {{
+                el.style.display = '';
+              }} else {{
+                const text = (el.textContent || '').toLowerCase();
+                el.style.display = text.includes(q) ? '' : 'none';
+              }}
+            }});
+          }});
+        }}
+      }} catch (e) {{}}
+
+      // 4. 往期日期切换
       try {{
         const sel = document.getElementById('archiveSelect');
         sel.addEventListener('change', (e) => {{

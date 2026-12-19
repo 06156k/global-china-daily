@@ -67,12 +67,21 @@ def main() -> None:
         f"带官方导语 {meta['with_summary_count']} 条 | 跨日过滤旧文 {meta['skipped_by_history']} 条"
     )
 
-    print("[2/4] 第2+3级精编：执行 AI 选题会聚类 -> 事实锚定深度撰稿 -> 原文速览编译...")
+    failed_feeds = [s for s in meta.get("feed_stats", []) if not s.get("ok") or s.get("count", 0) == 0]
+    if failed_feeds:
+        print("      [信源告警] 以下信源本次未返回数据：" + ", ".join(f"{s['name']}({s['error'] or '0条'})" for s in failed_feeds[:6]))
+
+    print("[2/4] 第2+3级精编：执行 AI 选题会聚类 -> 并发双批主笔撰稿 -> 增量原文速览编译...")
     digest = generate_daily_digest(
         news_bundle=news_bundle,
         report_date=report_date,
         recent_events=prior_history.get("recent_events", []),
+        personalization=config.get("personalization"),
     )
+    runtime_ctx = digest.pop("_runtime", {}) if isinstance(digest, dict) else {}
+    used_urls = runtime_ctx.get("used_urls", set())
+    cached_fulltext = runtime_ctx.get("cached_fulltext", {})
+
     if digest:
         print(
             f"      AI 主笔定稿：中国政局 {len(digest.get('china_politics', []))} 篇 / "
@@ -90,7 +99,10 @@ def main() -> None:
         print("      将使用原始筛选新闻降级生成日报。")
 
     brief_limit = int(config.get("limits", {}).get("quick_brief_count", 15))
-    raw_briefs = select_quick_briefs(news_bundle, limit=brief_limit)
+    raw_briefs = select_quick_briefs(news_bundle, limit=brief_limit, exclude_urls=used_urls)
+    for it in raw_briefs:
+        if it.get("url") in cached_fulltext:
+            it["raw_full_text"] = cached_fulltext[it["url"]]
     raw_briefs = enrich_items_with_fulltext(raw_briefs, max_articles=6)
     fulltext_fetched = sum(1 for x in raw_briefs if x.get("raw_full_text"))
     print(f"      原文速览公开全文直连抓取：{fulltext_fetched} 篇（其余付费墙权威信源基于官方导语编译）")
