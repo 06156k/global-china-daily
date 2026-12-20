@@ -8,12 +8,19 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 
 def _esc(text: Any) -> str:
     return html.escape(str(text or ""), quote=True)
+
+
+def _format_rich_text(text: Any) -> str:
+    """先做 HTML 转义防止 XSS，再将 **关键词** 渲染为清晰的醒目加粗。"""
+    escaped = _esc(text)
+    return re.sub(r"\*\*(.+?)\*\*", r'<strong class="fact-hl">\1</strong>', escaped)
 
 
 def _render_source_pills(sources: List[str]) -> str:
@@ -47,6 +54,91 @@ def _render_ref_accordion(refs: List[Dict[str, str]]) -> str:
     )
 
 
+def _render_cross_threads(threads: List[Dict[str, Any]]) -> str:
+    if not threads:
+        return ""
+    cards: List[str] = []
+    for idx, th in enumerate(threads, start=1):
+        title = _esc(th.get("title", ""))
+        tag = _esc(th.get("signal_tag", "局势暗线"))
+        linked = th.get("linked_events") or []
+        linked_html = "".join(f'<span class="thread-link-pill">↳ {_esc(ev)}</span>' for ev in linked[:3])
+        analysis = _format_rich_text(th.get("analysis", ""))
+        cards.append(
+            f"""
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">0{idx}</span>
+                  <span class="topic-tag tag-thread">{tag}</span>
+                </div>
+              </div>
+              <h3 class="card-title">{title}</h3>
+              {f'<div class="thread-links">{linked_html}</div>' if linked_html else ''}
+              <p class="card-body">{analysis}</p>
+            </article>
+            """
+        )
+    return "\n".join(cards)
+
+
+def _render_deep_reads(reads: List[Dict[str, Any]]) -> str:
+    if not reads:
+        return '<div class="empty-tip">今日暂无新增重磅专栏精译。</div>'
+    cards: List[str] = []
+    for idx, rd in enumerate(reads, start=1):
+        title = _esc(rd.get("title", ""))
+        tag = _esc(rd.get("tag", "深度专栏"))
+        sources_html = _render_source_pills(rd.get("sources") or [])
+        thesis = _format_rich_text(rd.get("core_thesis", ""))
+        args = _format_rich_text(rd.get("key_arguments", ""))
+        stance = _format_rich_text(rd.get("implicit_stance", ""))
+        refs_html = _render_ref_accordion(rd.get("references") or [])
+        card_id = f"deep-{idx}"
+        cards.append(
+            f"""
+            <article class="news-card" data-card-id="{card_id}" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">{idx:02d}</span>
+                  <span class="topic-tag tag-deep">{tag}</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="{card_id}" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">{title}</h3>
+              {f'<div class="src-row">{sources_html}</div>' if sources_html else ''}
+              {f'<div class="insight-box insight-deep"><div class="insight-label">核心论点</div><p>{thesis}</p></div>' if thesis else ''}
+              <p class="card-body">{args}</p>
+              {f'<div class="impact-line"><span class="impact-tag">立场与盲区</span>{stance}</div>' if stance else ''}
+              {refs_html}
+            </article>
+            """
+        )
+    return "\n".join(cards)
+
+
+def _render_upcoming_calendar(events: List[Dict[str, Any]]) -> str:
+    if not events:
+        return ""
+    rows: List[str] = []
+    for ev in events:
+        dt = _esc(ev.get("date_hint", "近期"))
+        title = _esc(ev.get("event", ""))
+        why = _esc(ev.get("why_watch", ""))
+        rows.append(
+            f"""
+            <div class="cal-row">
+              <span class="cal-date">{dt}</span>
+              <div class="cal-body">
+                <div class="cal-title">{title}</div>
+                {f'<div class="cal-why">{why}</div>' if why else ''}
+              </div>
+            </div>
+            """
+        )
+    return f'<div class="cal-list">{"".join(rows)}</div>'
+
+
 def _render_article_cards(
     articles: List[Dict[str, Any]],
     section_type: str,
@@ -66,13 +158,13 @@ def _render_article_cards(
             if wl_hits
             else ""
         )
-        fact = _esc(art.get("fact_detail", ""))
+        fact = _format_rich_text(art.get("fact_detail", ""))
         refs_html = _render_ref_accordion(art.get("references") or [])
         card_id = f"{section_type}-{idx}"
 
         if section_type in ("china", "politics"):
-            angle = _esc(art.get("media_angle", ""))
-            impact = _esc(art.get("impact", ""))
+            angle = _format_rich_text(art.get("media_angle", ""))
+            impact = _format_rich_text(art.get("impact", ""))
             insight_block = ""
             if angle:
                 insight_block += (
@@ -86,19 +178,31 @@ def _render_article_cards(
                     f'<span class="impact-tag">后续观察</span>{impact}</div>'
                 )
         elif section_type == "global":
-            why = _esc(art.get("why_it_matters") or art.get("impact") or "")
+            why = _format_rich_text(art.get("why_it_matters") or "")
+            impact = _format_rich_text(art.get("impact") or "")
             insight_block = (
                 '<div class="insight-box insight-global">'
                 '<div class="insight-label">为何重要 · 外溢影响</div>'
                 f"<p>{why}</p></div>"
             ) if why else ""
+            if impact:
+                insight_block += (
+                    '<div class="impact-line">'
+                    f'<span class="impact-tag">关键观察</span>{impact}</div>'
+                )
         else:  # ai
-            takeaway = _esc(art.get("tech_takeaway") or art.get("impact") or "")
+            takeaway = _format_rich_text(art.get("tech_takeaway") or "")
+            impact = _format_rich_text(art.get("impact") or "")
             insight_block = (
                 '<div class="insight-box insight-ai">'
                 '<div class="insight-label">技术与产业信号</div>'
                 f"<p>{takeaway}</p></div>"
             ) if takeaway else ""
+            if impact:
+                insight_block += (
+                    '<div class="impact-line">'
+                    f'<span class="impact-tag">边界与风险</span>{impact}</div>'
+                )
 
         cards_html.append(
             f"""
@@ -280,10 +384,12 @@ def _compute_prev_next(
 def _estimate_reading_minutes(digest: Optional[Dict[str, Any]], fallback_count: int) -> int:
     if not digest:
         return max(3, fallback_count // 3)
-    chars = len(digest.get("daily_overview", ""))
-    for key in ("china_politics", "china_focus", "global_headlines", "ai_frontier"):
+    chars = 0
+    for th in digest.get("cross_threads") or []:
+        chars += len(th.get("title", "")) + len(th.get("analysis", ""))
+    for key in ("china_politics", "china_focus", "global_headlines", "ai_frontier", "deep_reads"):
         for art in digest.get(key) or []:
-            chars += len(art.get("title", "")) + len(art.get("fact_detail", ""))
+            chars += len(art.get("title", "")) + len(art.get("fact_detail", "")) + len(art.get("key_arguments", ""))
             chars += len(art.get("media_angle", "")) + len(art.get("why_it_matters", "")) + len(art.get("tech_takeaway", ""))
     return max(3, round(chars / 420))
 
@@ -306,16 +412,22 @@ def render_html_report(
 
     is_ai_mode = digest is not None
     if is_ai_mode:
-        overview = _esc(digest.get("daily_overview", ""))
-        highlights = digest.get("top_highlights") or []
+        threads_list = digest.get("cross_threads") or []
+        threads_html = _render_cross_threads(threads_list)
         politics_html = _render_article_cards(digest.get("china_politics") or [], "politics")
         china_html = _render_article_cards(digest.get("china_focus") or [], "china")
         global_html = _render_article_cards(digest.get("global_headlines") or [], "global")
         ai_html = _render_article_cards(digest.get("ai_frontier") or [], "ai")
+        deep_list = digest.get("deep_reads") or []
+        deep_html = _render_deep_reads(deep_list)
+        cal_list = digest.get("upcoming_calendar") or []
+        cal_html = _render_upcoming_calendar(cal_list)
+        threads_count = len(threads_list)
         politics_count = len(digest.get("china_politics") or [])
         china_count = len(digest.get("china_focus") or [])
         global_count = len(digest.get("global_headlines") or [])
         ai_count = len(digest.get("ai_frontier") or [])
+        deep_count = len(deep_list)
         radar_count = sum(
             1
             for sec in ("china_politics", "china_focus", "global_headlines", "ai_frontier")
@@ -323,21 +435,23 @@ def render_html_report(
             if art.get("watchlist_hits")
         )
     else:
-        overview = "当前未启用 AI 编译（未配置 DEEPSEEK_API_KEY 或接口暂时不可用），以下展示已按权威度与时效筛选的原始海外主流媒体报道。"
-        highlights = [it["title"] for it in news_bundle.get("china", [])[:3]]
+        threads_html = ""
         politics_html = _render_fallback_cards(news_bundle.get("china_politics", []), "politics")
         china_html = _render_fallback_cards(news_bundle.get("china", []), "china")
         global_html = _render_fallback_cards(news_bundle.get("global", []), "global")
         ai_html = _render_fallback_cards(news_bundle.get("ai", []), "ai")
+        deep_html = ""
+        cal_html = ""
+        threads_count = 0
         politics_count = min(8, len(news_bundle.get("china_politics", [])))
         china_count = min(8, len(news_bundle.get("china", [])))
         global_count = min(8, len(news_bundle.get("global", [])))
         ai_count = min(8, len(news_bundle.get("ai", [])))
+        deep_count = 0
         radar_count = 0
 
-    total_deep = politics_count + china_count + global_count + ai_count
+    total_deep = politics_count + china_count + global_count + ai_count + deep_count
     est_mins = _estimate_reading_minutes(digest, total_deep)
-    highlights_html = "".join(f"<li>{_esc(h)}</li>" for h in highlights[:4])
     quick_briefs_html = _render_quick_briefs(
         news_bundle,
         limit=int(config.get("limits", {}).get("quick_brief_count", 15)),
@@ -429,6 +543,10 @@ def render_html_report(
       --global-bg: rgba(30, 58, 138, 0.08);
       --ai: #4338CA;
       --ai-bg: rgba(67, 56, 202, 0.08);
+      --thread: #0F766E;
+      --thread-bg: rgba(15, 118, 110, 0.08);
+      --deep: #6D28D9;
+      --deep-bg: rgba(109, 40, 217, 0.08);
       --mode-full-bg: #E7F6EC;
       --mode-full-fg: #166534;
     }}
@@ -453,6 +571,10 @@ def render_html_report(
       --global-bg: rgba(30, 58, 95, 0.09);
       --ai: #4C1D95;
       --ai-bg: rgba(76, 29, 149, 0.09);
+      --thread: #115E59;
+      --thread-bg: rgba(17, 94, 89, 0.09);
+      --deep: #5B21B6;
+      --deep-bg: rgba(91, 33, 182, 0.09);
       --mode-full-bg: rgba(22, 101, 52, 0.12);
       --mode-full-fg: #166534;
     }}
@@ -477,6 +599,10 @@ def render_html_report(
       --global-bg: rgba(59, 130, 246, 0.16);
       --ai: #A5B4FC;
       --ai-bg: rgba(99, 102, 241, 0.16);
+      --thread: #5EEAD4;
+      --thread-bg: rgba(20, 184, 166, 0.16);
+      --deep: #C4B5FD;
+      --deep-bg: rgba(139, 92, 246, 0.16);
       --mode-full-bg: rgba(34, 197, 94, 0.16);
       --mode-full-fg: #86EFAC;
     }}
@@ -674,27 +800,24 @@ def render_html_report(
       user-select: none;
     }}
     #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-threads:checked ~ .nav-bar label[for="tab-threads"],
     #tab-politics:checked ~ .nav-bar label[for="tab-politics"],
     #tab-china:checked ~ .nav-bar label[for="tab-china"],
     #tab-global:checked ~ .nav-bar label[for="tab-global"],
     #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
+    #tab-deep:checked ~ .nav-bar label[for="tab-deep"],
     #tab-briefs:checked ~ .nav-bar label[for="tab-briefs"] {{
       background: var(--text-primary);
       color: var(--bg-canvas);
       border-color: var(--text-primary);
     }}
+    #tab-threads:checked ~ .section-block:not([data-section="threads"]),
     #tab-politics:checked ~ .section-block:not([data-section="politics"]),
     #tab-china:checked ~ .section-block:not([data-section="china"]),
     #tab-global:checked ~ .section-block:not([data-section="global"]),
     #tab-ai:checked ~ .section-block:not([data-section="ai"]),
+    #tab-deep:checked ~ .section-block:not([data-section="deep"]),
     #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {{
-      display: none;
-    }}
-    #tab-politics:checked ~ #sec-overview,
-    #tab-china:checked ~ #sec-overview,
-    #tab-global:checked ~ #sec-overview,
-    #tab-ai:checked ~ #sec-overview,
-    #tab-briefs:checked ~ #sec-overview {{
       display: none;
     }}
 
@@ -793,19 +916,82 @@ def render_html_report(
       padding-bottom: 6px;
       border-bottom: 1.5px solid var(--border-hairline);
     }}
+    .section-header.sec-threads {{ border-bottom-color: var(--thread); }}
     .section-header.sec-politics {{ border-bottom-color: var(--politics); }}
     .section-header.sec-china {{ border-bottom-color: var(--china); }}
     .section-header.sec-global {{ border-bottom-color: var(--global); }}
     .section-header.sec-ai {{ border-bottom-color: var(--ai); }}
+    .section-header.sec-deep {{ border-bottom-color: var(--deep); }}
     .section-title {{
       font-size: 16.5px;
       font-weight: 750;
       letter-spacing: -0.01em;
     }}
+    .sec-threads .section-title {{ color: var(--thread); }}
     .sec-politics .section-title {{ color: var(--politics); }}
     .sec-china .section-title {{ color: var(--china); }}
     .sec-global .section-title {{ color: var(--global); }}
     .sec-ai .section-title {{ color: var(--ai); }}
+    .sec-deep .section-title {{ color: var(--deep); }}
+    .tag-thread {{ background: var(--thread-bg); color: var(--thread); }}
+    .tag-deep {{ background: var(--deep-bg); color: var(--deep); }}
+    .insight-deep {{ background: var(--deep-bg); border-left: 3px solid var(--deep); }}
+    .insight-deep .insight-label {{ color: var(--deep); }}
+    .thread-card {{ border-left: 3px solid var(--thread); }}
+    .thread-links {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }}
+    .thread-link-pill {{
+      font-size: 11.5px;
+      color: var(--thread);
+      background: var(--thread-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }}
+    .cal-list {{
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }}
+    .cal-row {{
+      display: flex;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: flex-start;
+    }}
+    .cal-row:last-child {{ border-bottom: none; }}
+    .cal-date {{
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      min-width: 72px;
+      text-align: center;
+    }}
+    .cal-title {{
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text-primary);
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }}
+    .cal-why {{
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }}
     .section-count {{
       font-size: 12px;
       color: var(--text-muted);
@@ -905,6 +1091,10 @@ def render_html_report(
       line-height: 1.75;
       text-align: left;
       margin-bottom: 12px;
+    }}
+    .fact-hl {{
+      font-weight: 700;
+      color: var(--text-primary);
     }}
     .insight-box {{
       border-radius: 10px;
@@ -1268,19 +1458,23 @@ def render_html_report(
     </header>
 
     <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-threads" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-politics" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-deep" />
     <input class="tab-radio" type="radio" name="view-tab" id="tab-briefs" />
 
     <nav class="nav-bar">
       <div class="tabs">
         <label class="tab-btn interactive-tap" for="tab-all">全部</label>
+        {f'<label class="tab-btn interactive-tap" for="tab-threads">局势 ({threads_count})</label>' if threads_count else ''}
         <label class="tab-btn interactive-tap" for="tab-politics">政局 ({politics_count})</label>
         <label class="tab-btn interactive-tap" for="tab-china">涉华 ({china_count})</label>
         <label class="tab-btn interactive-tap" for="tab-global">全球 ({global_count})</label>
         <label class="tab-btn interactive-tap" for="tab-ai">AI/6G ({ai_count})</label>
+        {f'<label class="tab-btn interactive-tap" for="tab-deep">专栏 ({deep_count})</label>' if deep_count else ''}
         <label class="tab-btn interactive-tap" for="tab-briefs">速览</label>
       </div>
       <div class="filter-row">
@@ -1289,14 +1483,13 @@ def render_html_report(
       </div>
     </nav>
 
-    <section class="overview-card" id="sec-overview">
-      <div class="overview-kicker">TODAY'S BRIEFING · 1 分钟全局导读</div>
-      <p class="overview-text">{overview}</p>
-      <div class="highlights-box">
-        <div class="highlights-title">今日核心必看</div>
-        <ul class="highlights-list">{highlights_html}</ul>
+    {f'''<section class="section-block" data-section="threads">
+      <div class="section-header sec-threads">
+        <h2 class="section-title">今日局势暗线 · 跨事件关联研判</h2>
+        <span class="section-count">{threads_count} 条主线</span>
       </div>
-    </section>
+      {threads_html}
+    </section>''' if threads_html else ''}
 
     <section class="section-block" data-section="politics">
       <div class="section-header sec-politics">
@@ -1329,6 +1522,22 @@ def render_html_report(
       </div>
       {ai_html}
     </section>
+
+    {f'''<section class="section-block" data-section="deep">
+      <div class="section-header sec-deep">
+        <h2 class="section-title">外媒重磅专栏与长文精译</h2>
+        <span class="section-count">{deep_count} 篇</span>
+      </div>
+      {deep_html}
+    </section>''' if deep_html else ''}
+
+    {f'''<section class="section-block" data-section="threads">
+      <div class="section-header">
+        <h2 class="section-title">未来重要日程与风向标</h2>
+        <span class="section-count">未来关注节点</span>
+      </div>
+      {cal_html}
+    </section>''' if cal_html else ''}
 
     <section class="section-block" data-section="briefs">
       <div class="section-header">
@@ -1448,18 +1657,22 @@ def render_html_report(
       try {{
         var hashToId = {{
           '#all': 'tab-all',
+          '#threads': 'tab-threads',
           '#politics': 'tab-politics',
           '#china': 'tab-china',
           '#global': 'tab-global',
           '#ai': 'tab-ai',
+          '#deep': 'tab-deep',
           '#briefs': 'tab-briefs'
         }};
         var idToHash = {{
           'tab-all': '#all',
+          'tab-threads': '#threads',
           'tab-politics': '#politics',
           'tab-china': '#china',
           'tab-global': '#global',
           'tab-ai': '#ai',
+          'tab-deep': '#deep',
           'tab-briefs': '#briefs'
         }};
         function applyHash() {{
@@ -1594,6 +1807,13 @@ def render_markdown_report(
         lines.append(f"- {h}")
     lines.append("")
 
+    if digest.get("cross_threads"):
+        lines.append("## 今日局势暗线 · 跨事件研判\n")
+        for idx, th in enumerate(digest["cross_threads"], start=1):
+            lines.append(f"### {idx}. {th.get('title', '')} `[{th.get('signal_tag', '')}]`\n")
+            lines.append(th.get("analysis", ""))
+            lines.append("")
+
     def _append_section(title: str, items: List[Dict[str, Any]], extra_key: str, extra_label: str) -> None:
         lines.append(f"## {title}\n")
         for idx, art in enumerate(items, start=1):
@@ -1610,4 +1830,16 @@ def render_markdown_report(
     _append_section("一、海外主流媒体看中国（经贸与外交）", digest.get("china_focus", []), "media_angle", "外媒视角")
     _append_section("二、全球重要新闻", digest.get("global_headlines", []), "why_it_matters", "为何重要")
     _append_section("三、AI 与前沿科技动态", digest.get("ai_frontier", []), "tech_takeaway", "技术与产业信号")
+    if digest.get("deep_reads"):
+        lines.append("## 四、外媒重磅专栏精译\n")
+        for idx, rd in enumerate(digest["deep_reads"], start=1):
+            lines.append(f"### {idx}. {rd.get('title', '')}\n")
+            lines.append(f"**核心论点**：{rd.get('core_thesis', '')}\n")
+            lines.append(rd.get("key_arguments", ""))
+            lines.append(f"\n**立场与盲区**：{rd.get('implicit_stance', '')}\n")
+    if digest.get("upcoming_calendar"):
+        lines.append("## 未来日程风向标\n")
+        for ev in digest["upcoming_calendar"]:
+            lines.append(f"- **{ev.get('date_hint', '')}** {ev.get('event', '')}（{ev.get('why_watch', '')}）")
+        lines.append("")
     return "\n".join(lines)
