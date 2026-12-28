@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-size="sm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="海外视野日报" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta id="metaThemeColor" name="theme-color" content="#F5F4F0" />
+  <title>海外视野 · 每日全球与涉华精读 · 2026-12-28</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('gcd_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark' || t === 'sepia' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+          var mc = document.getElementById('metaThemeColor');
+          if (mc) mc.setAttribute('content', t === 'dark' ? '#000000' : (t === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+        }
+        var s = localStorage.getItem('gcd_size');
+        if (s === 'sm' || s === 'md' || s === 'lg') {
+          document.documentElement.setAttribute('data-size', s);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root, [data-theme="light"] {
+      --bg-canvas: #F5F4F0;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F9F8F5;
+      --bg-glass: rgba(245, 244, 240, 0.86);
+      --text-primary: #18181B;
+      --text-body: #27272A;
+      --text-muted: #6B7280;
+      --border-hairline: rgba(24, 24, 27, 0.09);
+      --shadow-card: 0 1px 3px rgba(24, 24, 27, 0.05), 0 1px 2px rgba(24, 24, 27, 0.02);
+      --accent-primary: #C81E1E;
+      --accent-radar: #B45309;
+      --accent-radar-bg: #FEF3C7;
+      --politics: #92400E;
+      --politics-bg: rgba(146, 64, 14, 0.08);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.08);
+      --global: #1E3A8A;
+      --global-bg: rgba(30, 58, 138, 0.08);
+      --ai: #4338CA;
+      --ai-bg: rgba(67, 56, 202, 0.08);
+      --thread: #0F766E;
+      --thread-bg: rgba(15, 118, 110, 0.08);
+      --deep: #6D28D9;
+      --deep-bg: rgba(109, 40, 217, 0.08);
+      --mode-full-bg: #E7F6EC;
+      --mode-full-fg: #166534;
+    }
+    [data-theme="sepia"] {
+      --bg-canvas: #EDE5D4;
+      --bg-card: #FBF8F0;
+      --bg-subtle: #F3ECE0;
+      --bg-glass: rgba(237, 229, 212, 0.88);
+      --text-primary: #2C241E;
+      --text-body: #3D332B;
+      --text-muted: #75685A;
+      --border-hairline: rgba(61, 51, 43, 0.11);
+      --shadow-card: 0 1px 3px rgba(44, 36, 30, 0.06);
+      --accent-primary: #A83226;
+      --accent-radar: #9A5B13;
+      --accent-radar-bg: rgba(154, 91, 19, 0.13);
+      --politics: #854D0E;
+      --politics-bg: rgba(133, 77, 14, 0.10);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.09);
+      --global: #1E3A5F;
+      --global-bg: rgba(30, 58, 95, 0.09);
+      --ai: #4C1D95;
+      --ai-bg: rgba(76, 29, 149, 0.09);
+      --thread: #115E59;
+      --thread-bg: rgba(17, 94, 89, 0.09);
+      --deep: #5B21B6;
+      --deep-bg: rgba(91, 33, 182, 0.09);
+      --mode-full-bg: rgba(22, 101, 52, 0.12);
+      --mode-full-fg: #166534;
+    }
+    [data-theme="dark"] {
+      --bg-canvas: #000000;
+      --bg-card: #121316;
+      --bg-subtle: #1A1C21;
+      --bg-glass: rgba(0, 0, 0, 0.84);
+      --text-primary: #E4E4E7;
+      --text-body: #D4D4D8;
+      --text-muted: #8E8E93;
+      --border-hairline: rgba(255, 255, 255, 0.10);
+      --shadow-card: none;
+      --accent-primary: #EF5350;
+      --accent-radar: #F59E0B;
+      --accent-radar-bg: rgba(245, 158, 11, 0.16);
+      --politics: #FCD34D;
+      --politics-bg: rgba(245, 158, 11, 0.16);
+      --china: #FDA4AF;
+      --china-bg: rgba(244, 63, 94, 0.16);
+      --global: #93C5FD;
+      --global-bg: rgba(59, 130, 246, 0.16);
+      --ai: #A5B4FC;
+      --ai-bg: rgba(99, 102, 241, 0.16);
+      --thread: #5EEAD4;
+      --thread-bg: rgba(20, 184, 166, 0.16);
+      --deep: #C4B5FD;
+      --deep-bg: rgba(139, 92, 246, 0.16);
+      --mode-full-bg: rgba(34, 197, 94, 0.16);
+      --mode-full-fg: #86EFAC;
+    }
+
+    :root, [data-size="sm"] {
+      --fs-body: 16px;
+      --fs-headline: 18.5px;
+    }
+    [data-size="md"] {
+      --fs-body: 17.5px;
+      --fs-headline: 20px;
+    }
+    [data-size="lg"] {
+      --fs-body: 19px;
+      --fs-headline: 21.5px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "HarmonyOS Sans SC", Roboto, "Helvetica Neue", sans-serif;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+    .interactive-tap {
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 120ms ease, opacity 120ms ease;
+    }
+    .interactive-tap:active { transform: scale(0.98); }
+
+    /* Top Reading Progress Bar */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      background: var(--accent-primary);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    /* Compact Editorial Masthead */
+    .masthead {
+      padding: 16px 0 12px;
+      border-bottom: 1.5px solid var(--text-primary);
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .issue-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-primary);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .masthead-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ctrl-btn {
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .masthead h1 {
+      font-family: "New York", "Songti SC", "Noto Serif SC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 750;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin-bottom: 3px;
+    }
+    .masthead-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Reading Settings Popover */
+    .settings-panel {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .settings-panel.is-open { display: block; }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .setting-row + .setting-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-hairline); }
+    .setting-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .seg-group {
+      display: flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      min-height: 32px;
+      padding: 0 11px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+
+    /* Pure CSS Tabs + Sticky Frosted Glass Nav */
+    .tab-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      margin: 0 -14px 14px;
+      padding: 8px 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      align-items: center;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+    }
+    #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-threads:checked ~ .nav-bar label[for="tab-threads"],
+    #tab-politics:checked ~ .nav-bar label[for="tab-politics"],
+    #tab-china:checked ~ .nav-bar label[for="tab-china"],
+    #tab-global:checked ~ .nav-bar label[for="tab-global"],
+    #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
+    #tab-deep:checked ~ .nav-bar label[for="tab-deep"],
+    #tab-briefs:checked ~ .nav-bar label[for="tab-briefs"] {
+      background: var(--text-primary);
+      color: var(--bg-canvas);
+      border-color: var(--text-primary);
+    }
+    #tab-threads:checked ~ .section-block:not([data-section="threads"]),
+    #tab-politics:checked ~ .section-block:not([data-section="politics"]),
+    #tab-china:checked ~ .section-block:not([data-section="china"]),
+    #tab-global:checked ~ .section-block:not([data-section="global"]),
+    #tab-ai:checked ~ .section-block:not([data-section="ai"]),
+    #tab-deep:checked ~ .section-block:not([data-section="deep"]),
+    #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {
+      display: none;
+    }
+
+    /* Search & Radar Filter Row */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 auto;
+      min-height: 36px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0 12px;
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--text-primary); }
+    .radar-filter-btn {
+      flex: 0 0 auto;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--accent-radar);
+      font-size: 12.5px;
+      font-weight: 650;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .radar-filter-btn.is-active {
+      background: var(--accent-radar-bg);
+      border-color: var(--accent-radar);
+    }
+    main[data-filter="radar"] .news-card:not([data-radar="true"]),
+    main[data-filter="radar"] .brief-item:not([data-radar="true"]),
+    main[data-filter="radar"] .section-block[data-section="briefs"] {
+      display: none;
+    }
+
+    /* Overview Card */
+    .overview-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 20px;
+    }
+    .overview-kicker {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+    .overview-text {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.72;
+      margin-bottom: 12px;
+    }
+    .highlights-box {
+      background: var(--bg-subtle);
+      border-radius: 10px;
+      padding: 11px 13px;
+      border-left: 3px solid var(--accent-primary);
+    }
+    .highlights-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .highlights-list {
+      padding-left: 17px;
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.62;
+      color: var(--text-body);
+    }
+    .highlights-list li { margin-bottom: 4px; }
+    .highlights-list li:last-child { margin-bottom: 0; }
+
+    /* Section Headers */
+    .section-block { margin-bottom: 24px; scroll-margin-top: 98px; }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--border-hairline);
+    }
+    .section-header.sec-threads { border-bottom-color: var(--thread); }
+    .section-header.sec-politics { border-bottom-color: var(--politics); }
+    .section-header.sec-china { border-bottom-color: var(--china); }
+    .section-header.sec-global { border-bottom-color: var(--global); }
+    .section-header.sec-ai { border-bottom-color: var(--ai); }
+    .section-header.sec-deep { border-bottom-color: var(--deep); }
+    .section-title {
+      font-size: 16.5px;
+      font-weight: 750;
+      letter-spacing: -0.01em;
+    }
+    .sec-threads .section-title { color: var(--thread); }
+    .sec-politics .section-title { color: var(--politics); }
+    .sec-china .section-title { color: var(--china); }
+    .sec-global .section-title { color: var(--global); }
+    .sec-ai .section-title { color: var(--ai); }
+    .sec-deep .section-title { color: var(--deep); }
+    .tag-thread { background: var(--thread-bg); color: var(--thread); }
+    .tag-deep { background: var(--deep-bg); color: var(--deep); }
+    .insight-deep { background: var(--deep-bg); border-left: 3px solid var(--deep); }
+    .insight-deep .insight-label { color: var(--deep); }
+    .thread-card { border-left: 3px solid var(--thread); }
+    .thread-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .thread-link-pill {
+      font-size: 11.5px;
+      color: var(--thread);
+      background: var(--thread-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .cal-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .cal-row {
+      display: flex;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: flex-start;
+    }
+    .cal-row:last-child { border-bottom: none; }
+    .cal-date {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      min-width: 72px;
+      text-align: center;
+    }
+    .cal-title {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text-primary);
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }
+    .cal-why {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .section-count {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* News Cards */
+    .news-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+      transition: opacity 180ms ease;
+    }
+    .news-card.is-read { opacity: 0.62; }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .card-num {
+      font-size: 12px;
+      font-weight: 750;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .topic-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-politics { background: var(--politics-bg); color: var(--politics); }
+    .tag-china { background: var(--china-bg); color: var(--china); }
+    .tag-global { background: var(--global-bg); color: var(--global); }
+    .tag-ai { background: var(--ai-bg); color: var(--ai); }
+    .wl-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--accent-radar-bg);
+      color: var(--accent-radar);
+    }
+    .read-toggle {
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .news-card.is-read .read-toggle {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border-color: var(--text-muted);
+    }
+    .card-title {
+      font-size: var(--fs-headline);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+    .src-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .src-pill {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .card-body {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.75;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .fact-hl {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .insight-box {
+      border-radius: 10px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      font-size: calc(var(--fs-body) - 1px);
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+    .insight-politics { background: var(--politics-bg); border-left: 3px solid var(--politics); }
+    .insight-china { background: var(--china-bg); border-left: 3px solid var(--china); }
+    .insight-global { background: var(--global-bg); border-left: 3px solid var(--global); }
+    .insight-ai { background: var(--ai-bg); border-left: 3px solid var(--ai); }
+    .insight-label {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+    .insight-politics .insight-label { color: var(--politics); }
+    .insight-china .insight-label { color: var(--china); }
+    .insight-global .insight-label { color: var(--global); }
+    .insight-ai .insight-label { color: var(--ai); }
+    .impact-line {
+      font-size: calc(var(--fs-body) - 1.5px);
+      color: var(--text-body);
+      padding: 9px 12px;
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    .impact-tag {
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-right: 6px;
+    }
+
+    /* Collapsible Reference Accordion */
+    .ref-accordion {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+    .ref-trigger {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .ref-trigger::-webkit-details-marker { display: none; }
+    .ref-accordion[open] .ref-chev { transform: rotate(180deg); }
+    .ref-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 4px;
+    }
+    .ref-link {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+    .ref-link:hover { color: var(--text-primary); }
+    .ref-arrow { flex: 0 0 auto; font-size: 12px; }
+    .ref-single {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+
+    /* Quick Briefs */
+    .brief-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .brief-item {
+      border-bottom: 1px solid var(--border-hairline);
+      transition: background 150ms ease;
+    }
+    .brief-item:last-child { border-bottom: none; }
+    .brief-item[open] { background: var(--bg-subtle); }
+    .brief-summary {
+      display: block;
+      padding: 15px 16px;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .brief-summary::-webkit-details-marker { display: none; }
+    .brief-top {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .mini-badge {
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .badge-politics { background: var(--politics-bg); color: var(--politics); }
+    .badge-china { background: var(--china-bg); color: var(--china); }
+    .badge-global { background: var(--global-bg); color: var(--global); }
+    .badge-ai { background: var(--ai-bg); color: var(--ai); }
+    .brief-mode {
+      font-size: 10.5px;
+      font-weight: 650;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .mode-full { background: var(--mode-full-bg); color: var(--mode-full-fg); }
+    .mode-digest { background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border-hairline); }
+    .brief-time { margin-left: auto; font-variant-numeric: tabular-nums; }
+    .brief-chevron {
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: transform 200ms ease;
+      margin-left: 2px;
+    }
+    .brief-item[open] .brief-chevron { transform: rotate(180deg); color: var(--text-primary); }
+    .brief-title {
+      font-size: calc(var(--fs-body) - 0.5px);
+      font-weight: 650;
+      line-height: 1.46;
+      color: var(--text-primary);
+    }
+    .brief-orig {
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .brief-expand {
+      padding: 12px 16px 14px;
+      border-top: 1px dashed var(--border-hairline);
+    }
+    .brief-detail {
+      font-size: calc(var(--fs-body) - 0.5px);
+      line-height: 1.72;
+      color: var(--text-body);
+      text-align: left;
+      margin-bottom: 10px;
+    }
+    .brief-kp {
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.58;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--global);
+      border-radius: 8px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+    }
+    .brief-actions { display: flex; justify-content: flex-end; }
+
+    /* Bottom Pagination & Archive Drawer */
+    .bottom-nav {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      margin: 24px 0 18px;
+    }
+    .page-nav-btn {
+      min-height: 46px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      font-variant-numeric: tabular-nums;
+    }
+    .page-nav-btn.is-disabled {
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    dialog.archive-drawer {
+      margin: auto auto 0;
+      width: 100%;
+      max-width: 680px;
+      max-height: 72dvh;
+      border: none;
+      border-radius: 20px 20px 0 0;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      padding: 0;
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.22);
+      overscroll-behavior: contain;
+    }
+    dialog.archive-drawer::backdrop {
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(3px);
+    }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      position: sticky;
+      top: 0;
+      background: var(--bg-card);
+    }
+    .drawer-title { font-size: 15.5px; font-weight: 700; }
+    .drawer-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .drawer-body {
+      padding: 8px 14px calc(20px + env(safe-area-inset-bottom));
+      overflow-y: auto;
+      max-height: calc(72dvh - 64px);
+    }
+    .archive-row {
+      min-height: 48px;
+      padding: 0 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .archive-row:last-child { border-bottom: none; }
+    .archive-row.is-current {
+      color: var(--accent-primary);
+      font-weight: 700;
+      background: var(--bg-subtle);
+    }
+    .archive-cur-tag {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-primary);
+      color: #FFFFFF;
+    }
+
+    /* Back to Top FAB */
+    .fab-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 50;
+    }
+    .fab-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .empty-tip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    footer {
+      padding: 14px 0 6px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.75;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+
+  <main id="mainContainer" class="container" data-filter="all">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="issue-badge">2026-12-28 · 每日早报</span>
+        <div class="masthead-actions">
+          <button id="archiveOpenBtn" class="ctrl-btn interactive-tap" type="button">往期</button>
+          <button id="settingsBtn" class="ctrl-btn interactive-tap" type="button" aria-expanded="false">Aa · 主题</button>
+        </div>
+      </div>
+      <h1>海外视野 · 每日全球与涉华精读</h1>
+      <div class="masthead-sub">DeepSeek 个性化精读 · 25 篇精读 · 约 24 分钟 · 抓通 37/41 源 · 2026-12-28 10:50</div>
+
+      <div id="settingsPanel" class="settings-panel">
+        <div class="setting-row">
+          <span class="setting-label">阅读主题</span>
+          <div class="seg-group" role="group" aria-label="主题切换">
+            <button class="seg-btn" type="button" data-set-theme="light">日间</button>
+            <button class="seg-btn" type="button" data-set-theme="sepia">护眼</button>
+            <button class="seg-btn" type="button" data-set-theme="dark">深色</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">正文字号</span>
+          <div class="seg-group" role="group" aria-label="字号切换">
+            <button class="seg-btn" type="button" data-set-size="sm">标准</button>
+            <button class="seg-btn" type="button" data-set-size="md">偏大</button>
+            <button class="seg-btn" type="button" data-set-size="lg">极大</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-threads" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-politics" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-deep" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-briefs" />
+
+    <nav class="nav-bar">
+      <div class="tabs">
+        <label class="tab-btn interactive-tap" for="tab-all">全部</label>
+        <label class="tab-btn interactive-tap" for="tab-threads">局势 (3)</label>
+        <label class="tab-btn interactive-tap" for="tab-politics">政局 (5)</label>
+        <label class="tab-btn interactive-tap" for="tab-china">涉华 (6)</label>
+        <label class="tab-btn interactive-tap" for="tab-global">全球 (6)</label>
+        <label class="tab-btn interactive-tap" for="tab-ai">AI/6G (6)</label>
+        <label class="tab-btn interactive-tap" for="tab-deep">专栏 (2)</label>
+        <label class="tab-btn interactive-tap" for="tab-briefs">速览</label>
+      </div>
+      <div class="filter-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索关键词（如：6G、DeepSeek、关税）..." aria-label="站内搜索" />
+        <button id="radarFilterBtn" class="radar-filter-btn interactive-tap" type="button" aria-pressed="false">★ 仅看关注 (7)</button>
+      </div>
+    </nav>
+
+    <section class="section-block" data-section="threads">
+      <div class="section-header sec-threads">
+        <h2 class="section-title">今日局势暗线 · 跨事件关联研判</h2>
+        <span class="section-count">3 条主线</span>
+      </div>
+      
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-thread">大国科技链条</span>
+                </div>
+              </div>
+              <h3 class="card-title">算力主权与管制博弈双线加速</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ 特朗普拒签《2026年出口管制现代化法案》但放行成法</span><span class="thread-link-pill">↳ DeepSeek与月之暗面转用华为芯片降低对英伟达依赖</span><span class="thread-link-pill">↳ 英伟达AI芯片占全球EUV产能6-9%</span></div>
+              <p class="card-body">特朗普以“不必要且危险”为由拒签却放行成法，说明<strong class="fact-hl">对华AI芯片管制已成美国两党共识的制度惯性</strong>，总统个人姿态无法逆转立法轨道。与此同时，DeepSeek与月之暗面转向华为芯片，标志中国头部大模型厂商从“备选”进入<strong class="fact-hl">主动切换国产算力的实质阶段</strong>。英伟达独占全球6-9%的EUV产能，则暴露先进算力供给高度集中。三线交汇指向同一深层转向：<strong class="fact-hl">算力主权正从商业选择上升为国家安全议题</strong>，中美在芯片—模型—设备链条上的脱钩将从政策层下沉到产业执行层。</p>
+            </article>
+            
+
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-thread">产业与规则重构</span>
+                </div>
+              </div>
+              <h3 class="card-title">AI风险从模型层外溢至金融与安全</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ AI辅助网络攻击袭击中国50多家第三方支付机构</span><span class="thread-link-pill">↳ 蚂蚁AI团队加入全球抵制Anthropic使用其模型</span><span class="thread-link-pill">↳ 谷歌为Gemini加装护栏防止削弱密码学安全</span></div>
+              <p class="card-body">圣诞周AI辅助攻击击中中国50多家支付机构、至少一家损失数十万美元，与谷歌为Gemini加装防“破解密码方案”护栏、NSA等机构暗示威胁升级形成呼应：<strong class="fact-hl">AI的攻防能力已同步跨越到金融基础设施与密码学底层</strong>。蚂蚁加入全球抵制Anthropic，则显示模型滥用正催生<strong class="fact-hl">跨国企业间的模型使用规则博弈</strong>。叠加AI债务CDS成本创历史纪录，市场已开始为AI信用风险定价。四件事共同说明：AI治理正从“模型能力竞赛”转向<strong class="fact-hl">安全、版权与金融稳定的多重约束期</strong>。</p>
+            </article>
+            
+
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-thread">全球货币与地缘</span>
+                </div>
+              </div>
+              <h3 class="card-title">中美博弈进入“暂缓与试探”窗口</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ 中国完成对美贸易壁垒调查但暂缓公布结论</span><span class="thread-link-pill">↳ 特朗普拒签芯片管制法案但放行成法</span><span class="thread-link-pill">↳ 中国11月工业利润增速放缓至三个月低点</span></div>
+              <p class="card-body">中方完成两项对美贸易壁垒调查却选择“适时发布”，与特朗普拒签却放行芯片法案形成<strong class="fact-hl">对称的“留牌不发”姿态</strong>：双方都在为下一轮谈判保留筹码，而非立即升级。但11月工业利润增速降至4.9%的三个月低点、需求疲弱与价格战拖累盈利，说明<strong class="fact-hl">国内经济承压正在压缩博弈的耐受空间</strong>。香港财金官员同步强调“底线思维”，则是对外部冲击的预防性布防。合起来看，当前处于<strong class="fact-hl">“战术暂缓、战略备战”的窗口期</strong>，任何一方误判都可能触发快速反制。</p>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="politics">
+      <div class="section-header sec-politics">
+        <h2 class="section-title">外媒看中国政局与治理</h2>
+        <span class="section-count">5 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="politics-1" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-politics">中美科技博弈</span>
+                  <span class="wl-badge">★ 关注 · 出口管制</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">特朗普拒签对华AI芯片管制法案但放行成法</h3>
+              <div class="src-row"><span class="src-pill">路透社</span><span class="src-pill">华尔街日报</span><span class="src-pill">美联社</span><span class="src-pill">日经亚洲</span></div>
+              <p class="card-body">美国总统特朗普12月27日表示，他不会签署国会通过的<strong class="fact-hl">《2026年出口管制现代化法案》</strong>，但将允许该法案在无其签名的情况下自动成为法律。特朗普在社交媒体发布长达<strong class="fact-hl">495词</strong>的声明，称该立法“不必要”且将“严重损害”美国，并称其为“错误且危险”的立法，但决定不阻止其生效。该法案在<strong class="fact-hl">第119届国会</strong>末期获得罕见的两党支持：12月20日参议院通过快速通道程序“一致同意”通过，无参议员提出异议；次日众议院跟进。特朗普同时警告，该芯片出口管制法案可能导致对台湾的攻击“不可避免”，并在一份致国会共和党人的信息中称新管制“可能最终导致第三次世界大战”。半岛电视台指出，尚不清楚特朗普是否原本拥有阻止该法案的权力。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>欧美主流媒体聚焦特朗普“不签但放行”的政治缓冲策略，认为其试图在共和党内对华强硬派与商界之间维持平衡，同时以涉台警告强化“芯片法案危及美国安全”的叙事。亚太媒体如日经亚洲、南华早报则更关注法案实际生效后对中美科技供应链的实质冲击，以及特朗普表态中“台湾牌”与芯片管制的联动信号。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>法案自动成法意味着对华AI芯片出口管制将制度化升级，特朗普的拒签姿态更多是政治姿态而非实质豁免。其涉台“不可避免”警告将芯片管制与地缘安全直接挂钩，可能加剧台海紧张预期，并迫使中国加速国产算力替代。后续需观察商务部执行细则及中方反制节奏。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Trump will not sign China AI chip bi…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera：Trump refuses to sign US Congress’s …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：In U-turn, Trump says he won’t sign …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener noreferrer"><span>TechCrunch AI：Trump warns Republicans that chip ex…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-politics">中美经贸</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">中国完成对美贸易壁垒调查但暂缓公布结论</h3>
+              <div class="src-row"><span class="src-pill">路透社</span><span class="src-pill">彭博社</span><span class="src-pill">联合早报</span></div>
+              <p class="card-body">中国已完成两项针对美国贸易壁垒的调查，但暂缓公布调查结论。路透社、彭博社与新加坡《联合早报》12月27日至28日同步报道了这一消息。报道未披露调查的具体指向与结论内容，但明确中方选择在完成调查后“适时发布”结果。此举发生在特朗普拒签对华AI芯片管制法案但放行成法的同一时间窗口，被外界视为中方保留反制筹码、与美方芯片立法形成对冲的策略性安排。调查涉及美方贸易壁垒的具体领域与法律依据尚未公开，中方也未说明延迟公布的原因。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>欧美媒体将中方“完成调查但暂缓公布”解读为谈判筹码的保留，认为北京在芯片法案落地前不愿过早亮牌，以维持对美博弈的弹性。新加坡《联合早报》则更关注公布时机与WTO争端解决机制的联动，认为中方可能在评估美方执行力度后再决定是否将调查结论转化为正式反制措施。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>暂缓公布结论使中方在中美经贸博弈中保留后手，既避免在芯片法案生效前激化矛盾，也为后续反制预留法律依据。后续需观察中方是否将调查结论提交WTO或转化为关税、出口管制等实质措施，以及美方是否在法案执行中留出谈判空间。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：China completes US trade barrier pro…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGdDRS1kUXpPSEJWeDBaNzRJc19WTmpxX2pUVmtoUDNydm9JOTRWR053eW9hXzVDd196VFBhTUs2cExNVU5scTJNc1NnbVhVSGxUd2tjQkk5UGZxRkkxWkRjc3p6QUdnNXM1U2FaUnNhY21veUtXSGEtQkl4Z1NaMDlmX0NubTUyQWw0aVdWV29VU244R1ZCUzNTS1cwTkxic3hvMEtqcUtLclhkTm9kZy0zQWo?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：China Completes Its US Trade-Barrier…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTZKdGtLajl4em9DWEpQUkstR1B6ck9Fb0pkdjM2c01fTnZnOXJyZWp5MEZSd1FxUUNmLXA4ZEt1c3J5Z3BJNnMxeno1M0FhR1BrS3VFdGR2LTVVaDNtUkx6VXNWS05sUDlwaFQxVmVPQUNVNDFMa2ljODJJVDBoVGhMblJxMUdaUDkyRUhvWExBcDFBdUE1YzVEdEVrcEVTX0lQVGRSUHJNYUZqS1BCRFRn?oc=5" target="_blank" rel="noopener noreferrer"><span>联合早报：China completes two probes into US t…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-politics">宏观经济</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">中国11月工业利润增速放缓至三个月低点</h3>
+              <div class="src-row"><span class="src-pill">路透社</span><span class="src-pill">华尔街日报</span><span class="src-pill">联合早报</span></div>
+              <p class="card-body">中国11月规模以上工业企业利润增速放缓至三个月低点。据新加坡《联合早报》报道，11月主要工业企业利润同比增长<strong class="fact-hl">4.9%</strong>，增速较前期明显回落。路透社与《华尔街日报》均指出，需求持续疲弱是利润增速放缓的主因，价格战拖累企业盈利。报道未披露具体行业分化数据，但明确工业利润增长动能减弱。这一数据发布之际，正值市场关注2027年财政政策是否需要加码以对冲内需不足。工业企业利润是观察制造业景气与投资意愿的关键指标，增速回落可能强化政策层面对需求侧支持的紧迫感。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>路透社与《华尔街日报》侧重需求疲弱与价格战对企业盈利的挤压，认为数据印证内需不足仍是经济核心矛盾，并指向2027年财政加码的必要性。新加坡《联合早报》则更关注增速回落的幅度与结构性因素，强调工业利润放缓对就业与投资信心的传导效应。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>工业利润增速放缓至三个月低点，强化了市场对2027年财政政策加码的预期。若需求端持续疲弱，企业盈利压力可能传导至投资与就业，进而影响宏观政策节奏。后续需观察12月及全年工业利润数据、PPI走势以及中央经济工作会议后的财政部署。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：China&#x27;s industrial profit growth slo…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5" target="_blank" rel="noopener noreferrer"><span>WSJ：China Industrial Profit Growth Slows…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmt1clZfSnBCS2hXNjVHU3pVRzVjYmpWODZOYVBtVE9YSXlnYTRhNEV0T1FDdG0xNXRrcVE4d2ZBRktTTVhjYVQxSG13Tk1uQUtTYndrbnJTOW5odGZxb0hJSm4yWWI3QjctUGtpRDJtd1RJbTNpOXVBVEticnVMeVUzdUFld3F0Y2VIUGE3cXpnUjhpb1R1dndCRnhHd2NSUFczZVlnQUYtUTVqbHQ0?oc=5" target="_blank" rel="noopener noreferrer"><span>联合早报：Profit growth at China’s major indus…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-politics">金融治理</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">香港财金官员呼吁“底线思维”应对全球风险</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">香港财政司司长陈茂波呼吁香港必须采取“底线思维”以应对全球风险。南华早报12月27日报道了这一表态。同期，南华早报12月25日报道称，香港强劲的IPO市场正推动投资银行掀起招聘潮。两则报道共同勾勒出香港金融治理的双重取向：一方面在外部冲击下强调风险防范与底线思维，另一方面借助IPO市场回暖与投行扩招巩固国际金融中心功能。陈茂波的具体表述细节与风险指向未在标题中展开，但“底线思维”这一措辞通常指向对系统性金融风险、资本流动冲击与外部地缘不确定性的审慎应对。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报从港新视角出发，将陈茂波的“底线思维”表态与IPO市场回暖、投行扩招并置，呈现香港在外部风险与市场机遇之间的平衡策略。报道未引入欧美媒体常见的“金融中心地位受挑战”叙事，而是聚焦特区政府主动的风险治理取向与市场活力。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>“底线思维”表态反映香港在外部冲击下强化金融风险防范的政策取向，而IPO回暖与投行扩招则显示市场功能仍在修复。后续需观察香港在资本流动、联系汇率制度与跨境监管协调上的具体举措，以及IPO热潮能否持续支撑金融业就业与收入。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWTU4eHNnOUxHLWw5TUJRX0FZVFFZTU9ETEYxSEZWb2tLVmxZZ0VyYkxZY0JOWndOM1dZRC1ld0pGZFVpbFBwSWRVX2tJUWFQQnhVQ3F6UjVXNEl5LVg1cDYwOTJpY2xTRFU3cy1WOWdEX0Z0WFBaMVQ3anFxNTBkRjBwMlRuVmVEWUFRQmtyQ3N3YjgyOTdzN1Q2V29SeGw4b05fVkhIZHBtZExobkVtbHZKMzc0cnlBaDc4MFpfV1l2Tm9LeTkwODdhcHpRcE5lZ3lCaDRQVlJyQdIB2gFBVV95cUxOdW5tLTRFTFVOc0s4YjJYV255WTJlcjhqMzFzSzc4VVBLNUcxRmxDZkpZdFhrWGVXYmV4dzZRWFBwRVc2RjhMWlU3a2F1aHVzT3BnU2VRZVFhR1ZGUS1CLUt4QWhrdVBLRmFyVkxMSEluTTRwTUtDQkx1VTZJekdsLWtVekpCdVpvT3V4V2pwYjRqZVRqOXJFOXkydnNTaTY4ZjBTYUxTWWw1Z1Mxc014YzVER0JDSTdoX1N4aXltbUd3ZWpVSXZwMGdTVmQ2NjdaOE5wLWNYbzMtdw?oc=5" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：Hong Kong must adopt ‘bottom-line th…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzJPWHlwdVFtWHdXdUVZZ3k4OGlGYWtjR1lROTVkUkhLWTV5bC1mdjlEb3dNM1EtU2tQQ3JmQ0pncnVSTUdUY1JJZXg3c0tDU3RxbGRFUFJ5OXJaYTE2UzhyMGprZ1lUQnhSajRGUF9CTjN0SHdtS1AzOFJwUXJ6V1NaNFpmbVpUcTd2bFR4dE5YRkJEMDQ5NGhVRTJoQUw0djZjbXZheU5BRFdTc0RpZ3BwT1I5R21JdHhxZFJoSE1obFN5OURkc2p0YnVTZTVtcEt6UmtYUFgzZ9IB2gFBVV95cUxORGdFQVEyZXYtRDdLeHRIOEZVTG1wcFVYakc0MW10MmhpeUxEVVlNZ0IyMml1QU1ULU0xRGc4RE1LRXQ2TzdYOGtEOGN6Mk1DV0liMzFWQ1dEaFprU1FpYmRhOFdPWVBqaUpsaG9Nb0FkbHR6RWV4TVRlbGp1S2NmZ0o0dGVFM0tWcXg1MllVVmVmTHJ0UFJfejFVSi0tQktqcW9iQ2drOFNTdllmSkZaVEh1Q3FXX3BSTWlKV0xqN2ZTX3hDQnJMVldrOVBhQl9jVldoWno4dmswZw?oc=5" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：Hong Kong’s strong IPO market drivin…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-politics">软实力外交</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-5" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">中国在非洲软实力布局：内罗毕中国图书中心</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">中国在肯尼亚国家图书馆服务总部内罗毕设立新的“中国中心”，作为在非洲软实力布局的新载体。据南华早报12月27日报道，该中心藏书约<strong class="fact-hl">6000册</strong>，内容包括解释中国如何治理、减贫努力以及官员选拔方式的书籍，同时设有中国世界遗产摄影展和虚拟导览。报道将这一举措定位为中非话语权建设的新载体，以治理叙事与减贫经验输出为切口。该中心设在肯尼亚国家图书馆服务总部，面向当地公众开放，是中国在非洲推进文化传播与治理经验分享的机构化尝试。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报从港新视角切入，将内罗毕中国图书中心视为中国在非洲软实力建设的新章节，重点关注治理叙事与减贫经验输出的载体功能。报道未采用西方媒体常见的“债务陷阱”或“影响力扩张”框架，而是聚焦图书中心的具体内容与机构化布局。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>内罗毕中国图书中心以治理与减贫叙事为切口，标志着中国在非洲软实力建设从项目合作向话语权机构化延伸。后续需观察该模式是否在非洲其他国家复制，以及当地舆论与西方媒体对其治理叙事输出的反应。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3379432/chinas-new-kenyan-book-hub-opens-new-chapter-soft-power-drive-africa" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：China’s new Kenyan book hub opens ne…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="china">
+      <div class="section-header sec-china">
+        <h2 class="section-title">海外看中国（经贸与外交）</h2>
+        <span class="section-count">6 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="china-1" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-china">科技博弈</span>
+                  <span class="wl-badge">★ 关注 · DeepSeek/华为</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">DeepSeek与月之暗面转用华为芯片降低对英伟达依赖</h3>
+              <div class="src-row"><span class="src-pill">日经亚洲</span></div>
+              <p class="card-body">日经亚洲12月27日独家报道，中国头部大模型厂商DeepSeek与月之暗面（Moonshot AI）已采用华为芯片，以降低对英伟达的依赖。报道未披露具体芯片型号、采购规模或切换时间表，但明确这是中国AI企业主动切换国产算力的关键信号。此举发生在特朗普拒签对华AI芯片管制法案但放行成法的同一时间窗口，显示美国出口管制倒逼下中国AI产业链加速国产替代。DeepSeek与月之暗面均为中国代表性大模型公司，其算力选择对国产AI芯片生态具有示范效应。华为芯片在AI训练与推理中的实际性能与生态适配度仍是外界关注焦点。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>日经亚洲以独家报道形式聚焦中国头部大模型厂商的算力切换，将其定位为芯片管制倒逼下产业链替代的关键信号。报道未引入欧美媒体常见的“性能差距”质疑框架，而是强调中国AI企业主动降低对英伟达依赖的战略选择，反映亚洲媒体对供应链自主化进程的敏感度。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>DeepSeek与月之暗面转用华为芯片，标志着中国AI算力国产替代从政策倡导进入头部企业实际部署阶段。若国产芯片在训练与推理中表现稳定，将加速形成独立于英伟达的AI算力生态。后续需观察华为芯片的产能、性能反馈及更多大模型厂商的跟进情况。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5" target="_blank" rel="noopener noreferrer"><span>Nikkei Asia：China&#x27;s DeepSeek, Moonshot AI adopt …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-china">金融安全</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">AI驱动黑客攻击超50家中国支付机构</h3>
+              <div class="src-row"><span class="src-pill">路透社</span><span class="src-pill">联合早报</span><span class="src-pill">南华早报</span><span class="src-pill">TechCrunch</span></div>
+              <p class="card-body">据财新报道，AI辅助的网络攻击在圣诞周袭击了中国<strong class="fact-hl">50多家</strong>第三方支付机构，至少一家企业损失数十万美元。TechCrunch援引财新报道称，这是自9月底全球针对金融系统的AI相关网络攻击上升以来，中国首次报告的此类案例。受影响企业多使用金蝶、用友等供应商的ERP软件，以及将企业系统直连银行的服务。攻击者被认为入侵了企业内部业务系统，并利用银行连接发起未经授权的交易。目前尚不清楚软件本身漏洞是否在攻击中起作用。路透社、联合早报、南华早报与TechCrunch均跟进报道，金融基础设施安全与AI攻防成为新焦点。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>路透社与TechCrunch侧重攻击的技术路径与ERP软件供应链风险，强调AI辅助攻击对企业支付系统的现实威胁。新加坡《联合早报》与南华早报则更关注中国金融基础设施的安全漏洞与监管应对，将事件置于全球AI网络攻击上升的背景下审视。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>AI驱动攻击直指支付机构与ERP软件供应链，暴露企业系统直连银行模式的安全短板。事件可能推动中国监管层加强对第三方支付机构与ERP供应商的安全审查，并加速AI攻防技术在金融基础设施中的部署。后续需观察损失规模、攻击溯源及监管新规。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：AI-powered hack hits over 50 Chinese…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQamtKdm12d1hmaFkxQ3A3NHdfYmFDQ180V0hMd3Bsb1NySUJoVHh0bXluaEVUekN4UVdyS1RzZmlWMXhlWHZEX3NzVnJZR2hmSnd6dEtRSF96anlIT085Ry1RN1IwRzgyelRMWDhLaElRcFQwcVFtby1ob0wybXdBeV80Z1B0QTh0a0ZsRWNKVG1HYUVsWkFVclBLQUY?oc=5" target="_blank" rel="noopener noreferrer"><span>联合早报：Hackers use AI to target more than 5…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcWdyUFF3N05waksybkRXVmtrMlA1SlQ0YndIbkloNnJaNU5RSEJCaHh2Q0k1RC0xSWY0cFF1OTlxWW5mZlpnOVpncnhuUlBDakhjajBnT1psaGZDYlliZmRHTmpLTzdwMWZNd2xJWXhKX2VvdmZkampVMXJZdncybEZvamgyNkJjZEV4NjBjcmRsamxjcE1YQTFVNEZ5VVhaUlB5aVFBcERUOWFqOGs3dDBVQldMaUpZR0E1TUVUU2ZUM01wX0dfYWZhNG1id1NKZWI1StIB1AFBVV95cUxNSW9jelByZU4tU2xFR0NTalU2Q3ZiU3lTVzhwYk96ekpVWFlXWHBfRFVLY2RHTWxBWGFmVGVTRnNtMl9LLU00UTBhNFhDeTBXMUZ2WG1TRUxEZUZTSVdrTmZIN2VGa1oxTEF3TTVER2NqU1NlZ0FaWFR6dWhyRktOdEcxUUQ0RVoxV3FrU20zTFZfcy13U3d0TXdiRlZQZkNKV0Vtc1Z0VndkeUY0TXNzakdRR19XNzdTT2ZtVThvcGJBX01UUHRieUtWZU9MTUtWQ1Z6WA?oc=5" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：AI-powered hackers hit Chinese enter…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer"><span>TechCrunch AI：Asia-Pacific ends 2026 on high cyber…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-3" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-china">AI治理</span>
+                  <span class="wl-badge">★ 关注 · Anthropic</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">蚂蚁AI团队加入全球抵制Anthropic使用其模型</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">蚂蚁集团AI团队加入全球抵制行动，阻止Anthropic使用其模型。南华早报12月27日报道了这一消息。报道未披露蚂蚁AI团队的具体模型名称、抵制方式或Anthropic使用其模型的具体场景，但明确这是中国AI企业首次以集体行动回应模型滥用。此举折射大模型版权与使用边界之争的国际化：中国AI企业开始主动主张模型使用边界，并以集体行动形式参与全球AI治理博弈。Anthropic作为美国头部AI公司，其模型使用行为引发中国AI团队抵制，显示大模型训练数据与模型互用中的版权与授权争议正跨越国界。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报从全球视角报道蚂蚁AI团队的抵制行动，将其定位为中国AI企业首次以集体行动回应模型滥用，强调大模型版权与使用边界之争的国际化。报道未采用中美对抗框架，而是聚焦AI治理规则与模型使用边界的全球性争议。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>蚂蚁AI团队加入全球抵制Anthropic，标志着中国AI企业从被动应对转向主动主张模型使用边界。此举可能推动大模型版权与授权规则的国际化讨论，并影响中美AI企业在模型互用与数据训练上的合作空间。后续需观察抵制范围是否扩大及Anthropic的回应。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：Ant Group AI team joins global backl…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-china">地缘军事</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">中国海军在太平洋推进态势</h3>
+              <div class="src-row"><span class="src-pill">华尔街日报</span></div>
+              <p class="card-body">《华尔街日报》12月27日发布可视化报道，题为“看中国海军如何在太平洋推进”，聚焦中国海军远洋能力的进展。报道未在标题中披露具体舰艇数量、部署位置或时间节点，但以可视化形式呈现中国海军在太平洋的活动态势。该报道与特朗普警告芯片法案可能导致对台攻击“不可避免”的表态形成军事—科技联动叙事：一方面美国以芯片管制施压中国，另一方面中国海军远洋能力持续提升，两者共同构成中美在台海与太平洋的博弈图景。报道的具体数据与可视化内容未在卷宗中展开。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>《华尔街日报》以可视化报道呈现中国海军在太平洋的推进态势，延续美国舆论对中国军事现代化的关注框架。报道与特朗普涉台警告形成呼应，将芯片管制与军事安全议题联动，强化“中国海军扩张”的叙事。亚太媒体未在同题报道中跟进。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>中国海军在太平洋的远洋能力推进，与芯片法案涉台警告形成军事—科技联动叙事，可能加剧台海与太平洋的安全预期。后续需观察中国海军远洋部署的频次与范围，以及美方在芯片管制与军事威慑之间的政策协调。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5" target="_blank" rel="noopener noreferrer"><span>WSJ：See How China’s Navy Is Advancing in…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-china">地缘外交</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-5" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">欧洲2027选举或重塑对莫斯科与北京关系</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">南华早报12月27日发布前瞻报道，分析欧洲2027年选举可能如何重塑其与莫斯科和北京的关系。报道以G20迈阿密峰会合影为切入点：中国国家主席习近平站在东道主美国总统特朗普旁边，而德国总理默茨与日本首相高市早苗——美国两个最亲密盟友的领导人——不得不站在更靠后的位置。报道据此指出，欧洲政治周期变化将影响中欧经贸与对俄制裁协调。2027年欧洲多国将举行选举，选举结果可能改变欧洲对华与对俄政策取向，进而影响中欧经贸关系与西方对俄制裁的协调一致性。报道未披露具体选举国家与时间表。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报以G20合影的外交礼仪细节切入，前瞻欧洲2027年选举对中欧与对俄关系的重塑效应。报道强调欧洲政治周期变化可能改变其对华与对俄政策取向，关注中欧经贸与对俄制裁协调的联动，反映亚太媒体对欧洲政治变局的提前跟踪。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>欧洲2027年选举可能改变中欧经贸与对俄制裁协调的政策基础，若欧洲政治版图右转或对华立场分化，中欧经贸谈判与西方对俄制裁一致性将面临变数。后续需观察主要欧洲国家选举日程、候选人政策主张及中欧高层互动节奏。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：How Europe’s 2027 elections could re…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-china">文化主权</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-6" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">中国追回流失美国80年的子弹库帛书全卷</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span><span class="src-pill">联合早报</span></div>
+              <p class="card-body">中国国家文物局12月26日宣布，流失美国<strong class="fact-hl">80年</strong>的<strong class="fact-hl">子弹库帛书</strong>最后一卷、也是最完整的一卷已从美国回归。南华早报与新加坡《联合早报》12月27日同步报道，至此该<strong class="fact-hl">2300年</strong>历史的帛书三卷全部回归中国。南华早报称，这是中国最早存世文字珍宝之一回归的80年努力终告完成。子弹库帛书是中国现存最早的帛书，其回归兼具文化主权与软实力叙事。国家文物局未在公告中披露回归的具体方式与美方持有方信息。报道将文物回归置于文化安全与治理叙事交叉议题下审视。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报与新加坡《联合早报》均聚焦子弹库帛书全卷回归的完成，强调80年追索努力与2300年文物的历史价值。报道将文物回归定位为文化主权与软实力叙事，未引入西方媒体常见的文物返还争议框架，而是突出中国国家文物局的官方宣布与追索成果。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>子弹库帛书全卷回归强化中国文化主权叙事，并为流失文物追索提供案例。后续需观察中国是否以此推动更多流失文物回归谈判，以及文物回归在文化安全与软实力布局中的制度化安排。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：China recovers final volume of 2,300…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE83Nk5BRGMwT3JOSm5sWVVFVS1Gd0dRMjhCQkVtVk0ybHVrQ0g0V0dxNGczSFpnZWxxTTVXLXFlaTlpSWFiZHJ3VEhPTXBWeHNtNzFJdHp6VTJPT19XQ3JwRWhyazhUR19yYXFhRE1HTU5yOENyYWlFSEw4eERsNUpjZzJIU1pmb2RvQ2dDeFQtYkhPaFlYc0lSLWlMUnRFU0doNUc4Z0Vma1ZCa0hwOXNqX09EQXhSMDU1SWU0TDNwQ05UT0VHbA?oc=5" target="_blank" rel="noopener noreferrer"><span>联合早报：All three volumes of China’s oldest …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="global">
+      <div class="section-header sec-global">
+        <h2 class="section-title">全球重要新闻</h2>
+        <span class="section-count">6 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="global-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-global">欧美政局</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">塞尔维亚学生运动候选人以83.7%得票胜选总统</h3>
+              <div class="src-row"><span class="src-pill">BBC</span><span class="src-pill">AP</span><span class="src-pill">FT</span><span class="src-pill">NYT</span></div>
+              <p class="card-body">塞尔维亚学生运动候选人、65岁化学教授拉多米尔·萨伊契奇在总统选举中宣布胜选。据民调机构CRTA数据，其得票率为<strong class="fact-hl">83.7%</strong>，学生名单组织自称得票<strong class="fact-hl">86.6%</strong>，投票率仅<strong class="fact-hl">33.2%</strong>，远低于10月议会选举。此次选举旨在接替长期执政的民族主义领导人武契奇——他此前辞去总统职务参加10月议会选举，被学生名单击败。萨伊契奇表示，所有投票者都希望一个更美好的塞尔维亚。竞选活动被本月早些时候塞尔维亚普尔瓦工业区的大爆炸所笼罩。纽约时报指出，莫斯科轰炸塞尔维亚工厂的指控将成为新政府首批考验之一，而萨伊契奇在选前表示爆炸原因未知、归咎俄罗斯为时尚早。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>学生抗议运动完成从街头到政权的转型，标志着巴尔干地缘格局出现新变量。新政府是否对俄强硬将直接影响塞尔维亚在欧盟与俄罗斯之间的平衡，进而牵动欧洲能源供应链与科索沃问题走向。对中国而言，塞尔维亚是中东欧“一带一路”关键节点，政权更迭可能影响中资项目稳定性。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>重点关注新政府组阁后对俄制裁立场、普尔瓦工厂爆炸调查结论，以及欧盟入盟谈判是否重启。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span>BBC World：Serbia&#x27;s student-led movement declar…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：Serbia’s Saicic set to win president…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：Serbia’s student-backed Saicic decla…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：Will Serbia’s New Government Take On…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-global">地缘政治</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">美军舰逼近古巴，两党议员罕见警告勿动武</h3>
+              <div class="src-row"><span class="src-pill">NYT</span><span class="src-pill">FT</span><span class="src-pill">AP</span><span class="src-pill">Reuters</span></div>
+              <p class="card-body">美国在古巴周边军事存在持续升级。美国驻联合国大使迈克·沃尔兹称古巴政权“不稳”且“正在失去立足点”，并称古巴处于“外交上最孤立的状态”。美军表示正在加勒比地区进行“海上与两栖训练活动”，包括关塔那摩湾附近。路透社核实画面显示，美军舰“赫谢尔·伍迪·威廉姆斯”号出现在古巴东端海岸约<strong class="fact-hl">7.5英里（12公里）</strong>处。古巴总统迪亚斯-卡内尔表示，面对“潜在的侵略危险”，古巴不会投降。民主党及部分共和党议员联合警告特朗普不要对古巴采取军事行动。多米尼加共和国扣押了一艘驶往古巴的船只上的<strong class="fact-hl">7万加仑柴油</strong>。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>加勒比局势正成为潜在引爆点。若美国对古巴动武，将分散其在印太与欧洲的战略资源，并可能引发拉美左翼国家连锁反应。对全球能源市场而言，古巴石油供应中断风险与委内瑞拉局势联动，可能推高加勒比地区航运保险成本。两党议员罕见联合警告，显示美国国内对军事冒险存在制衡。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>紧盯美军加勒比部署规模变化、国会是否启动战争权力决议表决，以及古巴是否寻求俄罗斯或中国军事支持。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span>BBC World：US ambassador says Cuba&#x27;s regime is …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1pbVNaRGVMbGZKWVpYWDJma2FicWV5X3BwTlFseHZlaVdzVndZajdGa0NsYkdfdDhIU3ZkY2ZsanNLUGI3S21WakQ4VUZ0YVZuYlVIbVVuM2ZuajZGU0xCWGpBbWZPdEpzOXMyMVZCdVZCM29RVGhzVw?oc=5" target="_blank" rel="noopener noreferrer"><span>The New York Times：Lawmakers Warn Trump Against Militar…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQa1NOTVRNVEhFaGswWWN0LU1MMEdhbjdjSm9zZWFQS0lMUVpUWjYya3hDeW8wNGhEUVhKMm1JNUcteHgwNEM1Z29lc0xpaUR0cnJRWHRJWGl0d0R5UzJVS1ZnNXA2eDNSWGRGcE8xQm11VTEyS05YNDg1cEZGU0YwcmdGUDQ?oc=5" target="_blank" rel="noopener noreferrer"><span>Financial Times：US builds up military presence near …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：US warship spotted off Cuba as fears…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-global">亚太中东</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">以色列新政府遭内塔尼亚胡支持者街头冲击</h3>
+              <div class="src-row"><span class="src-pill">BBC</span><span class="src-pill">Reuters</span><span class="src-pill">NYT</span><span class="src-pill">AP</span></div>
+              <p class="card-body">以色列特拉维夫爆发反政府暴力冲突。数百名右翼示威者突破安全围栏，冲上阿亚隆高速公路，警方使用<strong class="fact-hl">震爆弹和水炮</strong>驱散人群。以色列急救组织“红色大卫盾”称共救治<strong class="fact-hl">123人</strong>，其中包括<strong class="fact-hl">37名警察</strong>；警方称已逮捕<strong class="fact-hl">29名“骚乱者”</strong>。示威活动已持续数个周末，旨在支持被罢免的总理内塔尼亚胡。内塔尼亚胡指责新任总理加迪·艾森科特依靠“以色列的敌人”支持上台——新政府任命得到阿拉伯政党支持。艾森科特两周前上任，承诺在多年战争后带来稳定，并在暴力抗议后誓言采取“强硬手段”。内塔尼亚胡作为反对派领导人表示将在每个回合进行斗争。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>以色列国内政治撕裂与黎巴嫩军事行动叠加，中东风险外溢概率上升。艾森科特政府依赖阿拉伯政党支持，任何对黎巴嫩真主党的军事升级都可能引发执政联盟内部裂痕。对全球市场而言，以色列政局不稳可能影响天然气田开发与东地中海能源合作，并牵动美国中东战略部署。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>关注艾森科特政府是否对黎巴嫩采取军事行动、阿拉伯政党是否退出联盟，以及内塔尼亚胡支持者抗议是否演变为更大规模社会动荡。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span>BBC World：Police use stun grenades and water c…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Pro-Netanyahu protesters clash with …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：Netanyahu-Led Unrest Poses Early Tes…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5" target="_blank" rel="noopener noreferrer"><span>AP News：Israel&#x27;s Eisenkot vows a &#x27;firm hand&#x27;…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-global">亚太中东</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">胡塞导弹残骸致利雅得两名女性死亡</h3>
+              <div class="src-row"><span class="src-pill">AP</span><span class="src-pill">WSJ</span><span class="src-pill">Reuters</span><span class="src-pill">BBC</span></div>
+              <p class="card-body">沙特首都利雅得两名女性被拦截的胡塞武装导弹残骸击中身亡。这是自10月胡塞武装袭击利雅得国际机场造成<strong class="fact-hl">12人死亡、300多人受伤</strong>以来，沙特首都首次因与伊朗支持的胡塞武装交战出现平民死亡。多方报道均将袭击归咎于胡塞武装。事件发生在周六，导弹被拦截后残骸坠落造成伤亡。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>红海—伊朗代理冲突升级信号明确。胡塞武装具备打击沙特首都的远程导弹能力，意味着红海航运安全风险持续高企，可能推高全球航运保险费率与油价风险溢价。沙特在与中国斡旋伊朗关系后仍遭袭击，显示代理冲突的复杂性。对全球能源供应链而言，沙特首都遇袭可能促使利雅得调整对也门政策。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>关注沙特是否对也门胡塞控制区发动报复性空袭、红海航运保险费率变化，以及伊朗是否被指认为直接责任方。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Two women killed in Riyadh by shrapn…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span>BBC World：Two women killed by intercepted Hout…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：Two Killed in Houthi Attack on Saudi…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5" target="_blank" rel="noopener noreferrer"><span>AP News：Debris from intercepted missile kill…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-global">地缘政治</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-5" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">乌克兰首次以国产弹道导弹打击俄境内目标</h3>
+              <div class="src-row"><span class="src-pill">NYT</span><span class="src-pill">BBC</span><span class="src-pill">AP</span></div>
+              <p class="card-body">乌克兰总统泽连斯基宣布，乌军使用<strong class="fact-hl">仅由乌克兰国产的弹道导弹和巡航导弹</strong>对俄罗斯境内一处工厂实施打击，称这是里程碑式成就。泽连斯基表示，乌克兰已实现在年底前将国产弹道导弹投入实战的目标。纽约时报指出，此次袭击正值乌克兰大力推动自主研发弹道导弹、缩小与俄罗斯差距之际。与此同时，俄罗斯对乌克兰的袭击造成<strong class="fact-hl">12人死亡</strong>，多个欧洲国家报告无人机坠毁和领空入侵事件。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>俄乌远程打击能力对比出现结构性变化。乌克兰国产弹道导弹投入实战，意味着其打击范围不再受西方武器使用限制约束，可能改变战场纵深博弈逻辑。对欧洲安全而言，无人机坠毁和领空入侵事件频发，显示冲突外溢风险上升。对全球军贸而言，乌克兰国产导弹实战验证可能催生新的出口需求。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>关注乌克兰国产弹道导弹的射程与产能、俄罗斯是否升级对乌后方打击，以及北约东翼国家领空防御部署调整。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：Ukraine Calls Strike Using Homegrown…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer"><span>BBC World：Zelensky hails strike on Russia usin…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5" target="_blank" rel="noopener noreferrer"><span>AP News：Russian attacks kill 12 in Ukraine a…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-global">亚太中东</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-6" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">孟加拉前总理哈西娜拟返国引发致命骚乱</h3>
+              <div class="src-row"><span class="src-pill">Al Jazeera</span><span class="src-pill">Reuters</span></div>
+              <p class="card-body">孟加拉国在流亡前总理谢赫·哈西娜可能从印度返回前夕爆发致命骚乱。一名警察在冲突中死亡，另一人受伤。孟加拉国政府承诺，若哈西娜返回将立即逮捕她——她面临死刑判决。印度西孟加拉邦承诺为哈西娜提供安全保护，而孟加拉国则誓言逮捕她。半岛电视台报道称，孟加拉国处于紧张状态，当局表示被罢免的总理若返回将立即被拘押。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>南亚政治过渡期安全风险陡增。哈西娜返国问题牵动印度与孟加拉国双边关系，印度西孟加拉邦的庇护承诺可能引发外交摩擦。对区域经济而言，孟加拉国政局不稳可能影响成衣出口供应链与外资信心。中国在孟加拉国的基础设施投资也面临政治过渡期的不确定性。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>关注哈西娜是否实际返国、孟印外交交涉进展，以及孟加拉国临时政府能否维持秩序。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：Deadly riots rock Bangladesh ahead o…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：LIVE: Bangladesh on edge before Shei…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：India&#x27;s West Bengal promises securit…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="ai">
+      <div class="section-header sec-ai">
+        <h2 class="section-title">AI 与通信行业前沿</h2>
+        <span class="section-count">6 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="ai-1" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-ai">芯片算力</span>
+                  <span class="wl-badge">★ 关注 · 英伟达</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">英伟达AI芯片占全球EUV产能6-9%，较2023年激增</h3>
+              <div class="src-row"><span class="src-pill">Epoch AI</span><span class="src-pill">Hacker News</span></div>
+              <p class="card-body">据Epoch AI估算，英伟达AI芯片在2026年使用了全球<strong class="fact-hl">6-9%的EUV光刻产能</strong>，较2023年的约<strong class="fact-hl">1%</strong>大幅上升。EUV光刻机仅由荷兰ASML制造，是先进芯片大规模量产的关键设备。Epoch将单次EUV曝光定义为硅晶圆通过EUV机台印刷一层电路。基于AI芯片销售数据与每颗芯片所需曝光次数估算，制造英伟达AI芯片的曝光次数从2023年的约<strong class="fact-hl">70万次</strong>增至2026年的<strong class="fact-hl">1300万次</strong>。约<strong class="fact-hl">60%</strong>的增量来自高带宽内存（HBM），原因包括新一代芯片搭载更多HBM，且HBM越来越多地采用EUV制造。同期全球EUV产能大约翻倍。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>AI算力对先进制程的吞噬效应正在重塑半导体产能分配。HBM成为EUV产能消耗的主要增量来源，意味着存储与逻辑芯片对光刻资源的竞争将加剧。这一指标是评估芯片出口管制效果与全球产能瓶颈的硬核参照——若AI芯片占比持续攀升，非AI芯片的先进制程供给将被进一步挤压，可能推高消费电子与汽车芯片成本。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注ASML EUV产能扩张节奏、HBM厂商EUV采用率，以及美国出口管制是否针对HBM制造设备加码。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" target="_blank" rel="noopener noreferrer"><span>Hacker News AI/硬核热榜：Nvidia&#x27;s AI chips use 6–9% of world …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-2" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-ai">资本与监管</span>
+                  <span class="wl-badge">★ 关注 · OpenAI/Anthropic</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">谷歌为Gemini加装护栏防止削弱密码学安全</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span><span class="src-pill">TechCrunch</span></div>
+              <p class="card-body">谷歌宣布采取措施，防止其最新Gemini AI模型被用于“破解广泛使用的密码方案”。此举被视为对在线加密与密码学潜在威胁持续担忧的最新回应。本月早些时候，美国国家安全局及其他政府机构发布措辞含糊的声明，暗示不断演变的威胁要求科技公司与政府合作，“迅速升级数字基础设施和网络安全能力”。随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和甲骨文发布联合声明，表示正在“加速过渡”到后量子密码学。关于威胁严重性的困惑与猜测曾引发比特币及其他加密货币的大规模抛售。担忧源头似乎是Anthropic和OpenAI的研究。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>大模型能力边界与安全治理进入实操阶段。谷歌主动为Gemini加装密码学护栏，反映前沿实验室对“能力抑制”的谨慎态度——在模型能力快速提升的背景下，防止AI被用于攻击加密基础设施已成为行业共识。联合声明推动后量子密码学过渡加速，意味着通信与金融基础设施的加密升级时间表可能提前。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注NSA后续是否发布具体威胁评估、后量子密码学标准迁移进度，以及AI模型在密码分析任务上的能力评测结果。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Google rolls out Gemini safeguards t…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer"><span>TechCrunch AI：Google says it’s adding guardrails t…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-ai">资本与监管</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">AI债务保险成本飙升至历史纪录</h3>
+              <div class="src-row"><span class="src-pill">FT</span><span class="src-pill">Hacker News</span></div>
+              <p class="card-body">据英国《金融时报》报道，AI相关债务的保险成本（信用违约互换定价）已飙升至历史纪录水平。该报道在Hacker News引发189点、130条评论的热议。报道未披露具体数值，但明确指出AI相关信用风险定价创下新高。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>算力投资热潮背后的金融脆弱性正在被信用市场定价。AI债务保险成本创新高，意味着债券市场对AI基础设施投资回报的担忧加剧——大规模数据中心资本开支依赖债务融资，若算力需求不及预期或利率维持高位，违约风险将被重新定价。这对AI芯片与云厂商的融资成本构成潜在压力。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注AI相关债券发行利差变化、主要云厂商资本开支指引，以及美联储利率路径对高杠杆AI基础设施投资的冲击。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener noreferrer"><span>Hacker News AI/硬核热榜：AI debt insurance cost surges to rec…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-ai">芯片算力</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">模拟芯片2027年进军数据中心，Mythic推Vanguard</h3>
+              <div class="src-row"><span class="src-pill">IEEE Spectrum</span></div>
+              <p class="card-body">芯片制造商Mythic AI将于2027年推出Vanguard，一款专为大语言模型繁重工作负载设计的数据处理设备。与大多数AI加速器不同，Vanguard执行<strong class="fact-hl">模拟计算</strong>。模拟AI并非新概念——它直接在计算机内存上运算，消除数据在内存与逻辑芯片之间移动的时间和能耗。研究人员此前已在可穿戴设备和自动驾驶汽车等边缘设备上探索模拟AI，用于快速低功耗推理。低精度一直阻碍模拟芯片处理重型LLM，但Mythic、EnCharge AI等芯片设计者正探索将模拟计算用于此前属于GPU的任务，因为数据中心对电力的无尽渴求使低功耗模拟方案显得极具吸引力。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>模拟计算针对大模型负载，可能成为高能耗数据中心的新架构路径。存内计算消除内存墙，若精度问题得到缓解，模拟芯片有望在推理环节替代部分GPU负载，改变数据中心能效比格局。这对6G边缘算力与AI-RAN的功耗约束也有启示——低功耗推理架构是边缘AI部署的关键。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注Mythic Vanguard的精度指标与量产时间表、EnCharge AI等竞品进展，以及数据中心运营商对模拟推理芯片的采纳意愿。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://spectrum.ieee.org/analog-ai-chips" target="_blank" rel="noopener noreferrer"><span>IEEE Spectrum 前沿工程：Power-Hungry Data Centers Welcome An…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-5" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-ai">6G与通信</span>
+                  <span class="wl-badge">★ 关注 · 6G</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-5" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">通信测试测量市场Q4八大趋势：AI驱动半导体与系统测试</h3>
+              <div class="src-row"><span class="src-pill">RCR Wireless</span></div>
+              <p class="card-body">RCR Wireless发布测试测量市场第四季度八大关键要点（第二部分）。报道指出，测试测量行业在2026年非常繁忙，由多个行业的发展驱动——最突出的是与人工智能相关的半导体测试和系统测试。该报道为系列第二部分，聚焦AI从半导体测试到系统测试对测试测量需求的拉动。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>测试测量需求随AI芯片与通信系统升级而扩张，是6G/5G-A产业链的先行指标。AI芯片复杂度提升带动半导体测试设备需求，而5G-A与6G系统测试则反映通信代际演进节奏。测试测量市场的景气度可作为判断通信设备商资本开支与6G标准落地进度的前瞻信号。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注测试测量龙头（如是德科技、安立）的订单指引，以及3GPP 6G标准研究进展对测试设备需求的时间窗口。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2" target="_blank" rel="noopener noreferrer"><span>RCR Wireless 通信直连：Eight key takeaways from the T&amp;M mar…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-6" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-ai">6G与通信</span>
+                  <span class="wl-badge">★ 关注 · 6G</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-6" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">IEEE纪念电话发明150年，通信技术演进回顾</h3>
+              <div class="src-row"><span class="src-pill">IEEE Spectrum</span></div>
+              <p class="card-body">IEEE纪念电话发明150周年。1876年亚历山大·格拉汉姆·贝尔使用电话进行了首次通话。在此之前，想要与远方亲友分享消息的人不得不寄信，可能需要数周或数月才能送达。IEEE Spectrum回顾了这一通信技术里程碑，从贝尔的首次通话到当代通信代际跃迁。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>从贝尔到AI-RAN，通信代际跃迁的历史视角为6G前沿报道提供背景锚点。150年间通信技术从模拟语音到数字蜂窝再到AI原生网络，每一次代际跃迁都伴随测试测量、芯片与标准体系的系统性重构。当前6G与AI-RAN的融合，本质上是通信与计算两大基础设施的深度耦合，其复杂度远超以往代际。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注3GPP 6G标准时间表、AI-RAN联盟进展，以及运营商在5G-A向6G过渡期的资本开支节奏。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://spectrum.ieee.org/ieee-150-years-telephone" target="_blank" rel="noopener noreferrer"><span>IEEE Spectrum 前沿工程：IEEE Commemorates 150 Years of the T…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="deep">
+      <div class="section-header sec-deep">
+        <h2 class="section-title">外媒重磅专栏与长文精译</h2>
+        <span class="section-count">2 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="deep-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-deep">深度评论</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="deep-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">欧洲防务企业在中美之间的昂贵抉择</h3>
+              <div class="src-row"><span class="src-pill">Bloomberg.com</span></div>
+              <div class="insight-box insight-deep"><div class="insight-label">核心论点</div><p>文章聚焦欧洲防务供应链在中美技术脱钩背景下的两难处境，核心判断是欧洲防务企业被迫在美中之间做出代价高昂的选择，这一选择直接牵动欧洲战略自主与对华政策走向。</p></div>
+              <p class="card-body">卷宗仅提供标题《Europe’s Defense Firms Face a Costly Choice Between US and China》，无正文导语，因此可还原的论据极为有限。从标题与总编提示可确认的逻辑框架是：<strong class="fact-hl">欧洲防务供应链正被置于中美技术脱钩的结构性压力之下</strong>，企业面临“昂贵选择”——即无论倾向哪一方都需付出显著成本。总编提示进一步指出，这一两难<strong class="fact-hl">关乎欧洲战略自主与对华政策走向</strong>，意味着防务采购与技术依赖的选择并非单纯商业决策，而是被嵌入地缘政治博弈。标题中的“Costly”暗示两条路径均有代价：依附美国体系可能削弱自主性，维持对华技术联系则可能触发跨大西洋盟友的压力。<strong class="fact-hl">卷宗未提供任何具体企业案例、金额数据、引语或政策细节</strong>，上述推演仅基于标题措辞与总编提示的方向性描述，不构成对原文论据的补充。</p>
+              <div class="impact-line"><span class="impact-tag">立场与盲区</span>该文代表彭博式欧美精英叙事：以“战略自主”与“技术脱钩”为框架，将欧洲防务企业视为在大国博弈中被动权衡的行为体。其盲区在于容易把欧洲简化为美中之间的选择者，忽略欧洲内部成员国立场分裂、产业利益差异，以及防务采购中既有的路径依赖与制度惯性。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxONUUzMGtHU0xwSFV4SnNsaGlhMzRVREhsaklLM2MzUWVHcDVtMTN4ZGlFeGZmS3dlZGlfeEVOVXo3Q29wTkU4ZmxyLTRkay1lam9zU1lJdlZ6WnBWSGViY0VlRW5iY3ZPMnZFZE5lQkFqNzFPRzNibWFtalNNR3kxMFhOWEczS1NJck9FWUFBZjhsUHZPRWZCZURDX3RKa3dtNy1LeW9BN3dETHV4em5rVjBtRFd2Zw?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：Europe’s Defense Firms Face a Costly…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="deep-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-deep">全球思潮</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="deep-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">AI正在科学界制造存在性危机</h3>
+              <div class="src-row"><span class="src-pill">MIT Technology Review</span></div>
+              <div class="insight-box insight-deep"><div class="insight-label">核心论点</div><p>文章主张AI已全面渗透科研，在加速发现的同时动摇科研范式与可信度，提出“科学之后”的存在性追问：当机器能自主发现，人类科研的意义、青年科学家的位置与期刊的守门机制都需重新定义。</p></div>
+              <p class="card-body">原文前段显示，AI已“席卷科学界”，既带来发现，也在部分研究者中引发忧虑。其进展预示着一个<strong class="fact-hl">机器先进到连最聪明的人类也无法跟上</strong>的时代。社会学家<strong class="fact-hl">James Evans</strong>与哲学家<strong class="fact-hl">Eamon Duede</strong>将这一时代称为<strong class="fact-hl">“Science After Science”（科学之后）</strong>。文章由此提出一组存在性问题：如果AI能自行做出发现，<strong class="fact-hl">人类的作用是什么</strong>？AI是否正在让<strong class="fact-hl">初级科学家变得过时</strong>？它是否在<strong class="fact-hl">倾斜科研竞争场域</strong>？期刊如何防范<strong class="fact-hl">“AI slop”（AI垃圾内容）</strong>？以及<strong class="fact-hl">科学如今的目的究竟是什么</strong>？编辑部就此询问了多位顶尖科学家并汇总其回答。该文属于《MIT Technology Review》<strong class="fact-hl">下一期印刷杂志</strong>的专题内容，杂志主题为最新技术突破及其潜在影响，<strong class="fact-hl">将于1月12日出版</strong>。卷宗未提供科学家的具体回答内容，因此论据停留在问题框架层面。</p>
+              <div class="impact-line"><span class="impact-tag">立场与盲区</span>该文体现美国科技媒体与学院精英的反思框架：以“存在性危机”与科研可信度为切入点，关注范式与制度而非产业竞争。其盲区在于问题设定偏重西方科研体系内部，对全球南方科研能力差距、AI工具获取不平等，以及“AI slop”背后的出版激励结构着墨有限。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/" target="_blank" rel="noopener noreferrer"><span>MIT Technology Review：The Download: Science’s existential …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="threads">
+      <div class="section-header">
+        <h2 class="section-title">未来重要日程与风向标</h2>
+        <span class="section-count">未来关注节点</span>
+      </div>
+      <div class="cal-list">
+            <div class="cal-row">
+              <span class="cal-date">2027年</span>
+              <div class="cal-body">
+                <div class="cal-title">Mythic AI模拟计算设备Vanguard推出</div>
+                <div class="cal-why">模拟计算绕开内存墙，若落地将冲击现有AI加速器架构与英伟达生态。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">2027年</span>
+              <div class="cal-body">
+                <div class="cal-title">欧洲多国选举或重塑对华对俄关系</div>
+                <div class="cal-why">选举结果将决定欧洲在中美技术脱钩中的站队与防务供应链取向。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">年底前</span>
+              <div class="cal-body">
+                <div class="cal-title">乌克兰国产弹道导弹投入实战目标已达成</div>
+                <div class="cal-why">乌方自主远程打击能力成型，将改变俄乌战场纵深博弈与谈判筹码。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">适时</span>
+              <div class="cal-body">
+                <div class="cal-title">中方公布对美贸易壁垒调查结论</div>
+                <div class="cal-why">结论发布时点与内容将直接决定中美下一轮关税与反制节奏。</div>
+              </div>
+            </div>
+            </div>
+    </section>
+
+    <section class="section-block" data-section="briefs">
+      <div class="section-header">
+        <h2 class="section-title">外媒原文增量速览</h2>
+        <span class="section-count">点击展开译文</span>
+      </div>
+      <div class="brief-list">
+        
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-27 23:19 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称不会签署芯片出口管制法案，但将自动成法</div>
+                <div class="brief-orig">Trump says he won’t sign chips export control bill but it will become law without him</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普拒签但放行，对华芯片出口管制法案将自动生效。</div>
+                <p class="brief-detail">美联社报道，美国总统特朗普表示他不会签署一项限制对华芯片出口的法案，但该法案将在没有他签字的情况下成为法律。这一表态意味着他放弃亲自签署该立法，转而允许其自动生效。相关法案涉及美国对华芯片出口管制，此前在国会推进过程中受到关注。特朗普未说明不签署的具体原因，报道也未提供法案生效时间等细节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Nikkei Asia</span>
+                  <span class="brief-time">12-27 22:09 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称将让对华芯片限制法案不经签署成法</div>
+                <div class="brief-orig">Trump says he will let China chip curb bill become law without signing it</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普选择不签字放行，对华芯片限制立法将自动生效。</div>
+                <p class="brief-detail">日经亚洲报道，特朗普表示他将允许一项限制对华芯片出口的法案在不经他签署的情况下成为法律。报道称，这意味着该法案将绕过总统签字程序自动生效。该立法涉及美国对中国获取芯片的限制，是当前美中科技竞争背景下的重要议题。报道未披露法案的具体条款、生效日期或特朗普作出这一决定的原因。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFNxT1ZFTEc1UnNUT21aNnF2T1gwcER3QjZLVjhIUlB5bWdnNlAxQXBIYzE5YnlGLXlJdURnOVJBVENlN3VremZhaU5NeWZnVWVQb2VKX0hsWUotRjVWUDRiaTVGdkJtNFZ1YWszVkJuMGtqMlJmX1NZY0JVREM4N1ZNY2FMTVpYSE81TERsLTRxSjl2MVpUZXBkWGlxZFU3bjg4WUVyaFBGU2hUT244S24tOUcwajlPVkE2cGh3LVVldGN2T05hZVRJMjd2MmdrektHdExLeVVpWjI4U2d1aUVB?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Nikkei Asia 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">12-28 00:49 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称不会签署人工智能芯片法案</div>
+                <div class="brief-orig">Trump Says He Will Not Sign A.I. Chip Bill</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普明确拒签人工智能芯片法案，后续生效路径待观察。</div>
+                <p class="brief-detail">《纽约时报》报道，特朗普表示他不会签署一项人工智能芯片相关法案。报道标题将该法案称为“A.I. Chip Bill”，即人工智能芯片法案。特朗普的表态意味着他拒绝亲自签署该立法。报道未在标题中说明法案是否仍会生效，也未提供法案具体内容、涉及国家或生效时间等细节。该消息出现在美国围绕芯片出口管制展开政策讨论的背景下。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">FT China 金融时报</span>
+                  <span class="brief-time">12-27 23:35 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称对华出口管制法案将不经其签署成法</div>
+                <div class="brief-orig">Trump says China export controls bill will become law without his signature</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普推翻签署承诺，称法案对美“糟糕且危险”但仍将成法。</div>
+                <p class="brief-detail">《金融时报》中国版报道，特朗普表示一项对华出口管制法案将在没有他签署的情况下成为法律。官方导语称，总统推翻了此前签署该立法的承诺，理由是这项立法对美国“糟糕且危险”。报道显示，特朗普此前曾承诺签署该法案，如今改变立场，但仍允许其自动成为法律。法案涉及美国对华出口管制，具体条款和生效时间未在导语中披露。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">
+                    <span>查看 FT China 金融时报 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Financial Times</span>
+                  <span class="brief-time">12-27 22:18 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称对华出口管制法案将不经签署成法</div>
+                <div class="brief-orig">Donald Trump says China export controls bill will become law without his signature</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普放行对华出口管制法案，允许其不经签署自动成法。</div>
+                <p class="brief-detail">《金融时报》报道，唐纳德·特朗普表示，一项对华出口管制法案将在没有他签署的情况下成为法律。报道标题直接呈现了这一表态，未在标题中说明特朗普改变立场的理由。该法案涉及美国对华出口管制，属于美中科技与贸易摩擦背景下的立法议题。报道未提供法案具体内容、生效日期或特朗普是否曾承诺签署等细节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Financial Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-27 23:33 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普暗示将允许对华芯片限制措施成法</div>
+                <div class="brief-orig">Trump Signals He’ll Allow China Chip Curbs to Become Law</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普暗示放行对华芯片限制立法，政策走向趋于明确。</div>
+                <p class="brief-detail">彭博社报道，特朗普释放信号，表示他将允许一项对华芯片限制法案成为法律。报道使用“暗示”一词，显示特朗普并未以完全明确的措辞宣布决定，但其表态指向放行该立法。该法案涉及美国对中国芯片获取的限制，是美中科技竞争中的敏感议题。报道未披露法案具体条款、生效时间以及特朗普作出这一表态的背景细节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Bloomberg.com 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Financial Times</span>
+                  <span class="brief-time">12-27 11:44 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">塞尔维亚学生运动将赢得总统职位，开启新时代</div>
+                <div class="brief-orig">Student movement set to win presidency in Serbia’s new era</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>塞尔维亚学生运动赢得总统职位，该国政治进入新阶段。</div>
+                <p class="brief-detail">《金融时报》报道，塞尔维亚学生运动将在该国新时代赢得总统职位。报道标题显示，学生运动及其候选人正走向总统选举胜利，标志着塞尔维亚政治格局出现变化。报道未在标题中提供候选人姓名、得票率或选举具体时间等细节。该消息反映塞尔维亚学生运动在选举中取得重要政治成果，但报道未说明其政策主张或组阁安排。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOYVoyNnJLY1JGWGktdmxxOTl5UnhYZWdnVVVncTRkZDNyb3VLZENBSHg1ZmF4WmpIMnhHOV9EcFlzdjV6MXdTd095Ynh2TVQ2WldOclltcXc2alRObExuVTRSX01pS0NmaEZBb1RkUHFJYkNEMmpoZXV0Z1ZvZ3c5QkYwMnc?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Financial Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-28 00:53 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">塞尔维亚学生运动称候选人萨伊契奇赢得总统选举</div>
+                <div class="brief-orig">Serbia’s student movement says its candidate Radomir Saicic won the presidential election</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>学生运动宣布萨伊契奇胜选，塞尔维亚总统选举结果出炉。</div>
+                <p class="brief-detail">美联社报道，塞尔维亚学生运动表示其候选人拉多米尔·萨伊契奇（Radomir Saicic）赢得了总统选举。报道称，这一结果是学生运动方面宣布的，标题未提供官方选举机构确认、得票率或投票率等细节。该消息显示学生运动在塞尔维亚总统选举中取得胜利，但报道未说明其他候选人的情况或选举后的政治安排。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">BBC World</span>
+                  <span class="brief-time">12-27 22:57 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称将不会签署严格限制AI芯片出口的法案</div>
+                <div class="brief-orig">Trump says he will not sign bill that puts tight limits on AI chip exports</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普表示不会签署严格限制AI芯片出口的法案，称其不必要且会损害美中关系，但允许法案在无其签名下推进。</div>
+                <p class="brief-detail">美国总统唐纳德·特朗普表示，他将不会签署一项会收紧AI芯片出口限制的法案，称该法案“没有必要”，并认为它会对美中关系造成“严重损害”。</p><p class="brief-detail">他还表示，他将允许这项立法在没有他签名的情况下继续推进。</p><p class="brief-detail">特朗普周日的宣布标志着他本周早些时候立场的逆转，当时他表示会签署国会于12月通过的法案。</p><p class="brief-detail">《出口管制现代化法案》在国会获得一致通过，议员们表示该法案将有助于保护国家安全和美国科技行业。</p><p class="brief-detail">该立法将五项独立法案合并为一项，旨在限制向中国及其他被视为美国对手的国家出售半导体芯片制造设备。</p><p class="brief-detail">该法案还要求盟友配合美国的行动，限制其自身的出口。</p><p class="brief-detail">该立法遭到中国批评，称其“性质恶劣”，北京警告称这将导致“国际供应链的大规模中断和混乱”。</p><p class="brief-detail">中国还表示将“坚决采取反制措施”以保护自身利益。</p><p class="brief-detail">在周日的Truth Social帖子中，总统将该法案描述为对中国的“敌意和侮辱”。</p><p class="brief-detail">他辩称，这将促使中国加速发展自身的芯片制造能力，从而损害美国利益，并会伤害美国工人。</p><p class="brief-detail">特朗普写道：“我将允许这项错误的立法继续推进，但不会签署它，因为它对我们的国家及其国家安全是如此糟糕和危险。”</p><p class="brief-detail">总统还表示，该法律可能引发与中国的更广泛贸易战，并以北京终止购买大豆和玉米等美国农产品承诺为例。</p><p class="brief-detail">他写道：“农民和其他所有人都将被迫付出非常巨大的代价。”</p><p class="brief-detail">欧盟和日本也批评了该法律。</p><p class="brief-detail">欧洲理事会主席安东尼奥·科斯塔表示，这将干涉“关于出口管制和国家安全的自主决策”。</p><p class="brief-detail">中国欧盟商会表示，该立法可能使其成员因不遵守而面临美国处罚，因遵守而面临中国报复。</p><p class="brief-detail">该立法将对ASML产生特别影响，ASML是欧洲市值最高的公司，也是全球最先进芯片制造设备的制造商。</p><p class="brief-detail">ASML表示，这可能“进一步扰乱”全球芯片供应链，加剧短缺，并对美国、欧洲和其他经济体产生负面影响。</p><p class="brief-detail">其最先进的机器从未出售给中国，但该法律将对较旧的机器及其维护服务施加限制。</p><p class="brief-detail">中国警告美国芯片法将引发全球经济混乱</p><p class="brief-detail">为何美国新的芯片管制几乎不可能执行</p><p class="brief-detail">与此同时，东京担心该立法可能“破坏各国在行使自身主权的同时实施出口管制的前提”，日本贸易大臣赤泽亮正表示。</p><p class="brief-detail">除限制AI芯片出口外，该立法还要求企业追踪产品，以阻止芯片被走私到受限制国家。</p><p class="brief-detail">该法案是在美国议员担忧芯片被非法转运至中国之后通过的，此前英伟达老板黄仁勋披露他与一名疑似中国间谍的女商人有婚外情。</p><p class="brief-detail">近几周来，议员们越来越担心美国能否在AI推广方面保持对中国的优势。</p><p class="brief-detail">众议院于12月21日以331比0的投票结果通过了该立法，此前一天参议院一致通过了该法案。这被认为是一个足以推翻否决的多数。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 BBC World 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">New York Times World</span>
+                  <span class="brief-time">12-27 21:06 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">法国说唱歌手喀麦隆演唱会前踩踏致至少21人死亡</div>
+                <div class="brief-orig">At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>雅温得演唱会前排队混乱致至少21死，现场秩序失控。</div>
+                <p class="brief-detail">《纽约时报》世界版报道，法国说唱歌手蒂亚科拉（Tiakola）在喀麦隆首都雅温得一座体育场举行演唱会前，粉丝排队等候入场时发生混乱，造成至少21人死亡。官方导语称，事发时人群正在排队观看演出，随后现场陷入混乱。报道未说明混乱的具体原因、伤者人数或救援情况。该事件发生在演唱会开始前的排队环节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html" target="_blank" rel="noopener noreferrer">
+                    <span>查看 New York Times World 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">BBC World</span>
+                  <span class="brief-time">12-28 01:13 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">喀麦隆蒂亚科拉演唱会踩踏事故致21人死亡，组织者被拘留</div>
+                <div class="brief-orig">Organisers detained after 21 die at Tiakola concert crush in Cameroon</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>喀麦隆雅温得蒂亚科拉演唱会入口发生踩踏，21人死亡31人受伤，组织者被拘留，巡演取消。</div>
+                <p class="brief-detail">紧急救援人员周六晚间在踩踏现场展开应对</p><p class="brief-detail">当局表示，喀麦隆首都一场演唱会发生人群踩踏事故，造成21人死亡，演唱会组织者已被拘留。</p><p class="brief-detail">周六晚间，观众们正准备在首都雅温得的恩戈阿-埃凯莱军事体育场观看法国说唱歌手蒂亚科拉的演出，目击者称踩踏发生在场馆入口处。</p><p class="brief-detail">另有31人受伤，但所有人情况稳定。</p><p class="brief-detail">通讯部长勒内·埃马纽埃尔·萨迪对记者说：“这一情况是由一方面已部署的安保安排与另一方面大量持票、急于进入体育场的观众之间的紧张关系造成的。”</p><p class="brief-detail">他说，组织者已被拘押，“以便进行调查，旨在彻底查明这场悲剧的确切情况，并在适用情况下确定各相关方的责任。”</p><p class="brief-detail">萨迪说，“非官方售票系统”很可能导致想要参加活动的人数过多，并补充说体育场5000人的容量被大幅超出。</p><p class="brief-detail">他说：“体育场入口处观察到的大量人群导致了一系列跌倒、踩踏和不同程度的伤害。”</p><p class="brief-detail">总统保罗·比亚向受影响家庭致以“诚挚哀悼”。</p><p class="brief-detail">此前，蒂亚科拉的唱片公司M3LO World在一份声明中表示，将取消其非洲巡演的剩余场次，“以表达对遇难者及其家属的尊重”。</p><p class="brief-detail">声明写道：“蒂亚科拉和整个团队深受震动。世界各地粉丝的安全和福祉是我们的首要任务。”</p><p class="brief-detail">演唱会原定于周六晚间在恩戈阿-埃凯莱军事体育场举行</p><p class="brief-detail">雅温得演唱会是其八城售罄非洲巡演的第五站，该巡演旨在宣传他的最新专辑。</p><p class="brief-detail">据当地媒体报道，周六踩踏事故的遇难者大多是年轻女性。喀麦隆广播电视台CRTV发布的现场照片显示，衣物和鞋子散落在地上。</p><p class="brief-detail">目击者称，19时（格林尼治时间18时）左右，人们无视在场馆入口排队的指示，开始互相推挤以进入场内。</p><p class="brief-detail">一名观众描述了悲剧发生时体育场的场景。</p><p class="brief-detail">18岁的肯德拉·梅东告诉法新社：“我们晚上7点左右开始进入体育场时，发生了踩踏——人们互相推搡。”</p><p class="brief-detail">“患哮喘的女孩到处晕倒——有些人窒息了。”</p><p class="brief-detail">一些家长赶往场馆寻找孩子，另一些人则前往医院停尸房辨认遗体。</p><p class="brief-detail">一名失踪观众的母親阿琳·法迪马图告诉法新社，她在接到电话得知有人死亡后，便前往场馆寻找女儿。</p><p class="brief-detail">她说：“我甚至不知道她在哪里——她的电话打不通。”</p><p class="brief-detail">一名被踩踏致死的19岁女子的父亲说，他们对所发生的一切都感到“震惊”。</p><p class="brief-detail">蒂亚科拉真名威廉·蒙达拉，是一名27岁的法国说唱歌手和歌手，曾是说唱组合4Keus的成员。</p><p class="brief-detail">他在法国发行了多张非常成功的唱片，国际粉丝群也在不断壮大。</p><p class="brief-detail">你当时在演唱会现场吗？如果安全，你可以通过此链接或下方表格与我们联系。</p><p class="brief-detail">你当时在附近吗？你目击了这起事件吗？如果安全，请与我们联系。</p><p class="brief-detail">喀麦隆体育场蒂亚科拉演唱会前发生踩踏，20多人死亡</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 BBC World 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">BBC World</span>
+                  <span class="brief-time">12-27 16:40 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">“这是一场反抗的展示”：人群聚集参加真主党指挥官葬礼游行</div>
+                <div class="brief-orig">&#x27;This is a show of defiance&#x27;: Crowds gather for Hezbollah commander&#x27;s funeral procession</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>以色列空袭刺杀真主党高级军事指挥官比拉勒·阿布·伊萨，黎巴嫩民众举行葬礼游行表达支持，黎总统谴责袭击违反停火协议。</div>
+                <p class="brief-detail">周日，人群加入穿过黎巴嫩首都街道的葬礼游行，以支持被以色列军方刺杀的真主党最高军事指挥官比拉勒·阿布·伊萨。</p><p class="brief-detail">以色列国防军（IDF）在社交媒体发帖称，一次空袭在“黎巴嫩山地区的一处藏身处”击中了这个受伊朗支持的什叶派伊斯兰组织的一号军事指挥官，以“消除迫在眉睫的威胁”。</p><p class="brief-detail">此次打击标志着自本月加迪·艾森科特接替本雅明·内塔尼亚胡出任总理以来，以色列对黎巴嫩武装组织发动的最大规模袭击。真主党将其称为“以色列的背信弃义袭击”。</p><p class="brief-detail">黎巴嫩总统约瑟夫·奥恩谴责此次导致阿布·伊萨丧生的打击“不可接受”，称其“加剧了以色列”对美国斡旋达成的停火协议的“一系列违反行为”。</p><p class="brief-detail">BBC中东记者莉娜·辛贾布一直在贝鲁特街头的游行现场进行报道。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 BBC World 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Al Jazeera 半岛电视台</span>
+                  <span class="brief-time">12-28 00:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">伊朗战争直播：贝鲁特哈伊马迪发生爆炸，真主党抗议持续</div>
+                <div class="brief-orig">Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>贝鲁特爆炸发生在以军暗杀真主党指挥官次日，局势紧张。</div>
+                <p class="brief-detail">半岛电视台报道，在真主党抗议活动期间，贝鲁特哈伊马迪地区发生爆炸。官方导语称，爆炸发生前一天，以色列军队在贝鲁特以南暗杀了一名真主党指挥官。报道将爆炸置于真主党抗议和以军行动的背景下，但未说明爆炸的具体原因、伤亡人数或责任方。该消息属于伊朗战争相关直播报道的一部分。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Al Jazeera 半岛电视台 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">WSJ</span>
+                  <span class="brief-time">12-24 23:03 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普将签署限制对华芯片出口法案，尽管存在担忧</div>
+                <div class="brief-orig">Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>《华尔街日报》称特朗普将签署对华芯片限制法案，存在担忧。</div>
+                <p class="brief-detail">《华尔街日报》报道，特朗普将签署一项限制对华芯片出口的法案，尽管存在担忧。报道标题显示，特朗普计划签署该立法，而非仅允许其自动生效。法案涉及美国对中国芯片出口的限制，报道提到相关担忧但未在标题中说明担忧的具体内容。该报道与部分媒体关于特朗普不签署法案的报道形成不同表述，具体以官方后续信息为准。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0ZfWGFwZ1NsUzhubHN3WlFDOE96bVpJOWxDZlg2V2hzTzJCdXZJSlpWdDN1Q3ljaGtQMlZUOXNVTE56RjdKVDBoM0h2UnBSZHMzVGJITnItS3FINVNmVEZ2ZG1kN3hGWU5LYVl3S0RaVTY4aGlnVlg0cUMtOTl0ZTU5anNsYzhYQWt0RkcyTjQ2UkFxN3c2VjVYbW1pU0pmUjRpWk1MMGxHdlVSZkFqSUd0ZEdSc0Jwc3dFR2l3?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 WSJ 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-28 01:09 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美国对华芯片限制法案阴影下，股市表现犹豫</div>
+                <div class="brief-orig">Stocks hesitant as US bill to curb China&#x27;s chip access casts shadow</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>对华芯片限制法案令市场承压，股市走势犹豫。</div>
+                <p class="brief-detail">路透社报道，在美国一项限制中国获取芯片的法案投下阴影之际，股市表现犹豫。报道标题显示，市场情绪受到该立法进展的影响，投资者态度趋于谨慎。该法案涉及美国对中国芯片获取的限制，是美中科技竞争背景下的政策议题。报道未提供具体股指涨跌幅、受影响板块或市场人士评论等细节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+      <a class="page-nav-btn interactive-tap" href="2026-12-27.html">← 上一期 (12-27)</a>
+      <button id="bottomArchiveBtn" class="page-nav-btn interactive-tap" type="button">往期归档</button>
+      <a class="page-nav-btn is-disabled" href="index.html">已是最新 →</a>
+    </div>
+
+    <footer>
+      信源覆盖：Reuters 中国政局 · FT/彭博/经济学人 中国政局 · NYT/WSJ 中国政局 · 南华早报/联合早报 中国政情 · 智库观察 (CSIS/Brookings/MERICS) · FT China 金融时报 · The Economist 经济学人(中国) · SCMP 南华早报(中国) · BBC News (中国) · Reuters 路透社 · AP News 美联社 · Bloomberg 彭博社 · Financial Times 涉华补盲 · New York Times 纽约时报 · Wall Street Journal 华尔街日报 · Nikkei Asia 日经亚洲 · 联合早报 · Al Jazeera 半岛电视台(涉华) · New York Times World · New York Times Asia · The Economist International · BBC World · Al Jazeera 半岛电视台 · FT / Bloomberg 财经 · Wall Street Journal 全球 · MIT Technology Review · TechCrunch AI · The Verge AI · New York Times Tech · Light Reading 通信顶刊 · IEEE Spectrum 前沿工程 · Reuters/Bloomberg/FT AI · 中国 AI 海外关注 · OpenAI 官方博客 · Hugging Face 开源博客 · Hacker News AI/硬核热榜 · RCR Wireless 通信直连 · 主流外媒 6G/通信动态<br/>
+      内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
+    </footer>
+  </main>
+
+  <button id="fabTop" class="fab-top interactive-tap" type="button" aria-label="返回顶部">↑</button>
+
+  <dialog id="archiveDrawer" class="archive-drawer">
+    <div class="drawer-head">
+      <span class="drawer-title">往期早报归档（近 15 期）</span>
+      <button id="drawerCloseBtn" class="drawer-close interactive-tap" type="button" aria-label="关闭">✕</button>
+    </div>
+    <div class="drawer-body">
+      <a class="archive-row interactive-tap is-current" href="2026-12-28.html"><span>2026-12-28</span><span class="archive-cur-tag">当前</span></a>
+<a class="archive-row interactive-tap" href="2026-12-27.html"><span>2026-12-27</span></a>
+<a class="archive-row interactive-tap" href="2026-12-26.html"><span>2026-12-26</span></a>
+<a class="archive-row interactive-tap" href="2026-12-25.html"><span>2026-12-25</span></a>
+<a class="archive-row interactive-tap" href="2026-12-24.html"><span>2026-12-24</span></a>
+<a class="archive-row interactive-tap" href="2026-12-23.html"><span>2026-12-23</span></a>
+<a class="archive-row interactive-tap" href="2026-12-22.html"><span>2026-12-22</span></a>
+<a class="archive-row interactive-tap" href="2026-12-21.html"><span>2026-12-21</span></a>
+<a class="archive-row interactive-tap" href="2026-12-20.html"><span>2026-12-20</span></a>
+<a class="archive-row interactive-tap" href="2026-12-19.html"><span>2026-12-19</span></a>
+<a class="archive-row interactive-tap" href="2026-12-18.html"><span>2026-12-18</span></a>
+<a class="archive-row interactive-tap" href="2026-12-17.html"><span>2026-12-17</span></a>
+<a class="archive-row interactive-tap" href="2026-12-16.html"><span>2026-12-16</span></a>
+<a class="archive-row interactive-tap" href="2026-12-14.html"><span>2026-12-14</span></a>
+<a class="archive-row interactive-tap" href="2026-12-13.html"><span>2026-12-13</span></a>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var REPORT_DATE = "2026-12-28";
+      function safeGet(k) {
+        try { return window.localStorage.getItem(k); } catch (e) { return null; }
+      }
+      function safeSet(k, v) {
+        try { window.localStorage.setItem(k, v); } catch (e) {}
+      }
+
+      // 1. 阅读主题与字号调节面板（日间 / 护眼 / 深色 + 标准 / 偏大 / 极大）
+      try {
+        var root = document.documentElement;
+        var settingsBtn = document.getElementById('settingsBtn');
+        var settingsPanel = document.getElementById('settingsPanel');
+        var metaTheme = document.getElementById('metaThemeColor');
+
+        function syncControlStates() {
+          var curTheme = root.getAttribute('data-theme') || 'light';
+          var curSize = root.getAttribute('data-size') || 'sm';
+          document.querySelectorAll('[data-set-theme]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-theme') === curTheme);
+          });
+          document.querySelectorAll('[data-set-size]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-size') === curSize);
+          });
+          if (metaTheme) {
+            metaTheme.setAttribute('content', curTheme === 'dark' ? '#000000' : (curTheme === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+          }
+        }
+        syncControlStates();
+
+        if (settingsBtn && settingsPanel) {
+          settingsBtn.addEventListener('click', function () {
+            var open = settingsPanel.classList.toggle('is-open');
+            settingsBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var t = btn.getAttribute('data-set-theme');
+            root.setAttribute('data-theme', t);
+            safeSet('gcd_theme', t);
+            syncControlStates();
+          });
+        });
+        document.querySelectorAll('[data-set-size]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var s = btn.getAttribute('data-set-size');
+            root.setAttribute('data-size', s);
+            safeSet('gcd_size', s);
+            syncControlStates();
+          });
+        });
+      } catch (e) {}
+
+      // 2. 顶部阅读进度条 & 返回顶部悬浮按钮
+      try {
+        var bar = document.getElementById('progressBar');
+        var fab = document.getElementById('fabTop');
+        var ticking = false;
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(function () {
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+            if (bar) bar.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+            if (fab) fab.classList.toggle('is-visible', window.scrollY > 360);
+            ticking = false;
+          });
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        if (fab) {
+          fab.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      } catch (e) {}
+
+      // 3. 页签与 URL Hash 同步
+      try {
+        var hashToId = {
+          '#all': 'tab-all',
+          '#threads': 'tab-threads',
+          '#politics': 'tab-politics',
+          '#china': 'tab-china',
+          '#global': 'tab-global',
+          '#ai': 'tab-ai',
+          '#deep': 'tab-deep',
+          '#briefs': 'tab-briefs'
+        };
+        var idToHash = {
+          'tab-all': '#all',
+          'tab-threads': '#threads',
+          'tab-politics': '#politics',
+          'tab-china': '#china',
+          'tab-global': '#global',
+          'tab-ai': '#ai',
+          'tab-deep': '#deep',
+          'tab-briefs': '#briefs'
+        };
+        function applyHash() {
+          var tid = hashToId[window.location.hash];
+          if (tid) {
+            var el = document.getElementById(tid);
+            if (el) el.checked = true;
+          }
+        }
+        applyHash();
+        window.addEventListener('hashchange', applyHash);
+        document.querySelectorAll('.tab-radio').forEach(function (radio) {
+          radio.addEventListener('change', function () {
+            var h = idToHash[radio.id];
+            if (h && window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', h);
+            }
+            var lbl = document.querySelector('label[for="' + radio.id + '"]');
+            if (lbl && lbl.scrollIntoView) {
+              lbl.scrollIntoView({ inline: 'center', behavior: 'smooth', block: 'nearest' });
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      } catch (e) {}
+
+      // 4. 仅看关注雷达切换 & 站内实时搜索
+      try {
+        var mainEl = document.getElementById('mainContainer');
+        var radarBtn = document.getElementById('radarFilterBtn');
+        if (radarBtn && mainEl) {
+          radarBtn.addEventListener('click', function () {
+            var active = mainEl.getAttribute('data-filter') !== 'radar';
+            mainEl.setAttribute('data-filter', active ? 'radar' : 'all');
+            radarBtn.classList.toggle('is-active', active);
+            radarBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+        }
+        var searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+          searchInput.addEventListener('input', function () {
+            var q = searchInput.value.trim().toLowerCase();
+            document.querySelectorAll('.news-card, .brief-item').forEach(function (el) {
+              if (!q) {
+                el.style.display = '';
+              } else {
+                var text = (el.textContent || '').toLowerCase();
+                el.style.display = text.includes(q) ? '' : 'none';
+              }
+            });
+          });
+        }
+      } catch (e) {}
+
+      // 5. 卡片已读状态持久化
+      try {
+        var readKey = 'gcd_read_' + REPORT_DATE;
+        var savedRead = {};
+        try { savedRead = JSON.parse(safeGet(readKey) || '{}') || {}; } catch (e) { savedRead = {}; }
+
+        function syncReadCard(cardId, isRead) {
+          var card = document.querySelector('[data-card-id="' + cardId + '"]');
+          var btn = document.querySelector('[data-read-id="' + cardId + '"]');
+          if (card) card.classList.toggle('is-read', !!isRead);
+          if (btn) btn.setAttribute('aria-pressed', isRead ? 'true' : 'false');
+        }
+        Object.keys(savedRead).forEach(function (cid) {
+          if (savedRead[cid]) syncReadCard(cid, true);
+        });
+        document.querySelectorAll('.read-toggle').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var cid = btn.getAttribute('data-read-id');
+            var next = !savedRead[cid];
+            savedRead[cid] = next;
+            syncReadCard(cid, next);
+            safeSet(readKey, JSON.stringify(savedRead));
+          });
+        });
+      } catch (e) {}
+
+      // 6. 往期归档底部抽屉（<dialog>）
+      try {
+        var drawer = document.getElementById('archiveDrawer');
+        var openBtns = [document.getElementById('archiveOpenBtn'), document.getElementById('bottomArchiveBtn')];
+        var closeBtn = document.getElementById('drawerCloseBtn');
+        openBtns.forEach(function (b) {
+          if (b && drawer && drawer.showModal) {
+            b.addEventListener('click', function () { drawer.showModal(); });
+          }
+        });
+        if (closeBtn && drawer) {
+          closeBtn.addEventListener('click', function () { drawer.close(); });
+        }
+        if (drawer) {
+          drawer.addEventListener('click', function (e) {
+            if (e.target === drawer) drawer.close();
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
