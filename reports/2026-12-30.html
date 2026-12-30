@@ -1,0 +1,2032 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-size="sm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="海外视野日报" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta id="metaThemeColor" name="theme-color" content="#F5F4F0" />
+  <title>海外视野 · 每日全球与涉华精读 · 2026-12-30</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('gcd_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark' || t === 'sepia' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+          var mc = document.getElementById('metaThemeColor');
+          if (mc) mc.setAttribute('content', t === 'dark' ? '#000000' : (t === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+        }
+        var s = localStorage.getItem('gcd_size');
+        if (s === 'sm' || s === 'md' || s === 'lg') {
+          document.documentElement.setAttribute('data-size', s);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root, [data-theme="light"] {
+      --bg-canvas: #F5F4F0;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F9F8F5;
+      --bg-glass: rgba(245, 244, 240, 0.86);
+      --text-primary: #18181B;
+      --text-body: #27272A;
+      --text-muted: #6B7280;
+      --border-hairline: rgba(24, 24, 27, 0.09);
+      --shadow-card: 0 1px 3px rgba(24, 24, 27, 0.05), 0 1px 2px rgba(24, 24, 27, 0.02);
+      --accent-primary: #C81E1E;
+      --accent-radar: #B45309;
+      --accent-radar-bg: #FEF3C7;
+      --politics: #92400E;
+      --politics-bg: rgba(146, 64, 14, 0.08);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.08);
+      --global: #1E3A8A;
+      --global-bg: rgba(30, 58, 138, 0.08);
+      --ai: #4338CA;
+      --ai-bg: rgba(67, 56, 202, 0.08);
+      --thread: #0F766E;
+      --thread-bg: rgba(15, 118, 110, 0.08);
+      --deep: #6D28D9;
+      --deep-bg: rgba(109, 40, 217, 0.08);
+      --mode-full-bg: #E7F6EC;
+      --mode-full-fg: #166534;
+    }
+    [data-theme="sepia"] {
+      --bg-canvas: #EDE5D4;
+      --bg-card: #FBF8F0;
+      --bg-subtle: #F3ECE0;
+      --bg-glass: rgba(237, 229, 212, 0.88);
+      --text-primary: #2C241E;
+      --text-body: #3D332B;
+      --text-muted: #75685A;
+      --border-hairline: rgba(61, 51, 43, 0.11);
+      --shadow-card: 0 1px 3px rgba(44, 36, 30, 0.06);
+      --accent-primary: #A83226;
+      --accent-radar: #9A5B13;
+      --accent-radar-bg: rgba(154, 91, 19, 0.13);
+      --politics: #854D0E;
+      --politics-bg: rgba(133, 77, 14, 0.10);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.09);
+      --global: #1E3A5F;
+      --global-bg: rgba(30, 58, 95, 0.09);
+      --ai: #4C1D95;
+      --ai-bg: rgba(76, 29, 149, 0.09);
+      --thread: #115E59;
+      --thread-bg: rgba(17, 94, 89, 0.09);
+      --deep: #5B21B6;
+      --deep-bg: rgba(91, 33, 182, 0.09);
+      --mode-full-bg: rgba(22, 101, 52, 0.12);
+      --mode-full-fg: #166534;
+    }
+    [data-theme="dark"] {
+      --bg-canvas: #000000;
+      --bg-card: #121316;
+      --bg-subtle: #1A1C21;
+      --bg-glass: rgba(0, 0, 0, 0.84);
+      --text-primary: #E4E4E7;
+      --text-body: #D4D4D8;
+      --text-muted: #8E8E93;
+      --border-hairline: rgba(255, 255, 255, 0.10);
+      --shadow-card: none;
+      --accent-primary: #EF5350;
+      --accent-radar: #F59E0B;
+      --accent-radar-bg: rgba(245, 158, 11, 0.16);
+      --politics: #FCD34D;
+      --politics-bg: rgba(245, 158, 11, 0.16);
+      --china: #FDA4AF;
+      --china-bg: rgba(244, 63, 94, 0.16);
+      --global: #93C5FD;
+      --global-bg: rgba(59, 130, 246, 0.16);
+      --ai: #A5B4FC;
+      --ai-bg: rgba(99, 102, 241, 0.16);
+      --thread: #5EEAD4;
+      --thread-bg: rgba(20, 184, 166, 0.16);
+      --deep: #C4B5FD;
+      --deep-bg: rgba(139, 92, 246, 0.16);
+      --mode-full-bg: rgba(34, 197, 94, 0.16);
+      --mode-full-fg: #86EFAC;
+    }
+
+    :root, [data-size="sm"] {
+      --fs-body: 16px;
+      --fs-headline: 18.5px;
+    }
+    [data-size="md"] {
+      --fs-body: 17.5px;
+      --fs-headline: 20px;
+    }
+    [data-size="lg"] {
+      --fs-body: 19px;
+      --fs-headline: 21.5px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "HarmonyOS Sans SC", Roboto, "Helvetica Neue", sans-serif;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+    .interactive-tap {
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 120ms ease, opacity 120ms ease;
+    }
+    .interactive-tap:active { transform: scale(0.98); }
+
+    /* Top Reading Progress Bar */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      background: var(--accent-primary);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    /* Compact Editorial Masthead */
+    .masthead {
+      padding: 16px 0 12px;
+      border-bottom: 1.5px solid var(--text-primary);
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .issue-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-primary);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .masthead-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ctrl-btn {
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .masthead h1 {
+      font-family: "New York", "Songti SC", "Noto Serif SC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 750;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin-bottom: 3px;
+    }
+    .masthead-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Reading Settings Popover */
+    .settings-panel {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .settings-panel.is-open { display: block; }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .setting-row + .setting-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-hairline); }
+    .setting-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .seg-group {
+      display: flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      min-height: 32px;
+      padding: 0 11px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+
+    /* Pure CSS Tabs + Sticky Frosted Glass Nav */
+    .tab-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      margin: 0 -14px 14px;
+      padding: 8px 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      align-items: center;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+    }
+    #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-threads:checked ~ .nav-bar label[for="tab-threads"],
+    #tab-politics:checked ~ .nav-bar label[for="tab-politics"],
+    #tab-china:checked ~ .nav-bar label[for="tab-china"],
+    #tab-global:checked ~ .nav-bar label[for="tab-global"],
+    #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
+    #tab-deep:checked ~ .nav-bar label[for="tab-deep"],
+    #tab-briefs:checked ~ .nav-bar label[for="tab-briefs"] {
+      background: var(--text-primary);
+      color: var(--bg-canvas);
+      border-color: var(--text-primary);
+    }
+    #tab-threads:checked ~ .section-block:not([data-section="threads"]),
+    #tab-politics:checked ~ .section-block:not([data-section="politics"]),
+    #tab-china:checked ~ .section-block:not([data-section="china"]),
+    #tab-global:checked ~ .section-block:not([data-section="global"]),
+    #tab-ai:checked ~ .section-block:not([data-section="ai"]),
+    #tab-deep:checked ~ .section-block:not([data-section="deep"]),
+    #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {
+      display: none;
+    }
+
+    /* Search & Radar Filter Row */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 auto;
+      min-height: 36px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0 12px;
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--text-primary); }
+    .radar-filter-btn {
+      flex: 0 0 auto;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--accent-radar);
+      font-size: 12.5px;
+      font-weight: 650;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .radar-filter-btn.is-active {
+      background: var(--accent-radar-bg);
+      border-color: var(--accent-radar);
+    }
+    main[data-filter="radar"] .news-card:not([data-radar="true"]),
+    main[data-filter="radar"] .brief-item:not([data-radar="true"]),
+    main[data-filter="radar"] .section-block[data-section="briefs"] {
+      display: none;
+    }
+
+    /* Overview Card */
+    .overview-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 20px;
+    }
+    .overview-kicker {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+    .overview-text {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.72;
+      margin-bottom: 12px;
+    }
+    .highlights-box {
+      background: var(--bg-subtle);
+      border-radius: 10px;
+      padding: 11px 13px;
+      border-left: 3px solid var(--accent-primary);
+    }
+    .highlights-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .highlights-list {
+      padding-left: 17px;
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.62;
+      color: var(--text-body);
+    }
+    .highlights-list li { margin-bottom: 4px; }
+    .highlights-list li:last-child { margin-bottom: 0; }
+
+    /* Section Headers */
+    .section-block { margin-bottom: 24px; scroll-margin-top: 98px; }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--border-hairline);
+    }
+    .section-header.sec-threads { border-bottom-color: var(--thread); }
+    .section-header.sec-politics { border-bottom-color: var(--politics); }
+    .section-header.sec-china { border-bottom-color: var(--china); }
+    .section-header.sec-global { border-bottom-color: var(--global); }
+    .section-header.sec-ai { border-bottom-color: var(--ai); }
+    .section-header.sec-deep { border-bottom-color: var(--deep); }
+    .section-title {
+      font-size: 16.5px;
+      font-weight: 750;
+      letter-spacing: -0.01em;
+    }
+    .sec-threads .section-title { color: var(--thread); }
+    .sec-politics .section-title { color: var(--politics); }
+    .sec-china .section-title { color: var(--china); }
+    .sec-global .section-title { color: var(--global); }
+    .sec-ai .section-title { color: var(--ai); }
+    .sec-deep .section-title { color: var(--deep); }
+    .tag-thread { background: var(--thread-bg); color: var(--thread); }
+    .tag-deep { background: var(--deep-bg); color: var(--deep); }
+    .insight-deep { background: var(--deep-bg); border-left: 3px solid var(--deep); }
+    .insight-deep .insight-label { color: var(--deep); }
+    .thread-card { border-left: 3px solid var(--thread); }
+    .thread-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .thread-link-pill {
+      font-size: 11.5px;
+      color: var(--thread);
+      background: var(--thread-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .cal-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .cal-row {
+      display: flex;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: flex-start;
+    }
+    .cal-row:last-child { border-bottom: none; }
+    .cal-date {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      min-width: 72px;
+      text-align: center;
+    }
+    .cal-title {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text-primary);
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }
+    .cal-why {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .section-count {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* News Cards */
+    .news-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+      transition: opacity 180ms ease;
+    }
+    .news-card.is-read { opacity: 0.62; }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .card-num {
+      font-size: 12px;
+      font-weight: 750;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .topic-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-politics { background: var(--politics-bg); color: var(--politics); }
+    .tag-china { background: var(--china-bg); color: var(--china); }
+    .tag-global { background: var(--global-bg); color: var(--global); }
+    .tag-ai { background: var(--ai-bg); color: var(--ai); }
+    .wl-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--accent-radar-bg);
+      color: var(--accent-radar);
+    }
+    .read-toggle {
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .news-card.is-read .read-toggle {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border-color: var(--text-muted);
+    }
+    .card-title {
+      font-size: var(--fs-headline);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+    .src-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .src-pill {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .card-body {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.75;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .fact-hl {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .insight-box {
+      border-radius: 10px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      font-size: calc(var(--fs-body) - 1px);
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+    .insight-politics { background: var(--politics-bg); border-left: 3px solid var(--politics); }
+    .insight-china { background: var(--china-bg); border-left: 3px solid var(--china); }
+    .insight-global { background: var(--global-bg); border-left: 3px solid var(--global); }
+    .insight-ai { background: var(--ai-bg); border-left: 3px solid var(--ai); }
+    .insight-label {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+    .insight-politics .insight-label { color: var(--politics); }
+    .insight-china .insight-label { color: var(--china); }
+    .insight-global .insight-label { color: var(--global); }
+    .insight-ai .insight-label { color: var(--ai); }
+    .impact-line {
+      font-size: calc(var(--fs-body) - 1.5px);
+      color: var(--text-body);
+      padding: 9px 12px;
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    .impact-tag {
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-right: 6px;
+    }
+
+    /* Collapsible Reference Accordion */
+    .ref-accordion {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+    .ref-trigger {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .ref-trigger::-webkit-details-marker { display: none; }
+    .ref-accordion[open] .ref-chev { transform: rotate(180deg); }
+    .ref-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 4px;
+    }
+    .ref-link {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+    .ref-link:hover { color: var(--text-primary); }
+    .ref-arrow { flex: 0 0 auto; font-size: 12px; }
+    .ref-single {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+
+    /* Quick Briefs */
+    .brief-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .brief-item {
+      border-bottom: 1px solid var(--border-hairline);
+      transition: background 150ms ease;
+    }
+    .brief-item:last-child { border-bottom: none; }
+    .brief-item[open] { background: var(--bg-subtle); }
+    .brief-summary {
+      display: block;
+      padding: 15px 16px;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .brief-summary::-webkit-details-marker { display: none; }
+    .brief-top {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .mini-badge {
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .badge-politics { background: var(--politics-bg); color: var(--politics); }
+    .badge-china { background: var(--china-bg); color: var(--china); }
+    .badge-global { background: var(--global-bg); color: var(--global); }
+    .badge-ai { background: var(--ai-bg); color: var(--ai); }
+    .brief-mode {
+      font-size: 10.5px;
+      font-weight: 650;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .mode-full { background: var(--mode-full-bg); color: var(--mode-full-fg); }
+    .mode-digest { background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border-hairline); }
+    .brief-time { margin-left: auto; font-variant-numeric: tabular-nums; }
+    .brief-chevron {
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: transform 200ms ease;
+      margin-left: 2px;
+    }
+    .brief-item[open] .brief-chevron { transform: rotate(180deg); color: var(--text-primary); }
+    .brief-title {
+      font-size: calc(var(--fs-body) - 0.5px);
+      font-weight: 650;
+      line-height: 1.46;
+      color: var(--text-primary);
+    }
+    .brief-orig {
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .brief-expand {
+      padding: 12px 16px 14px;
+      border-top: 1px dashed var(--border-hairline);
+    }
+    .brief-detail {
+      font-size: calc(var(--fs-body) - 0.5px);
+      line-height: 1.72;
+      color: var(--text-body);
+      text-align: left;
+      margin-bottom: 10px;
+    }
+    .brief-kp {
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.58;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--global);
+      border-radius: 8px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+    }
+    .brief-actions { display: flex; justify-content: flex-end; }
+
+    /* Bottom Pagination & Archive Drawer */
+    .bottom-nav {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      margin: 24px 0 18px;
+    }
+    .page-nav-btn {
+      min-height: 46px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      font-variant-numeric: tabular-nums;
+    }
+    .page-nav-btn.is-disabled {
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    dialog.archive-drawer {
+      margin: auto auto 0;
+      width: 100%;
+      max-width: 680px;
+      max-height: 72dvh;
+      border: none;
+      border-radius: 20px 20px 0 0;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      padding: 0;
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.22);
+      overscroll-behavior: contain;
+    }
+    dialog.archive-drawer::backdrop {
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(3px);
+    }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      position: sticky;
+      top: 0;
+      background: var(--bg-card);
+    }
+    .drawer-title { font-size: 15.5px; font-weight: 700; }
+    .drawer-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .drawer-body {
+      padding: 8px 14px calc(20px + env(safe-area-inset-bottom));
+      overflow-y: auto;
+      max-height: calc(72dvh - 64px);
+    }
+    .archive-row {
+      min-height: 48px;
+      padding: 0 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .archive-row:last-child { border-bottom: none; }
+    .archive-row.is-current {
+      color: var(--accent-primary);
+      font-weight: 700;
+      background: var(--bg-subtle);
+    }
+    .archive-cur-tag {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-primary);
+      color: #FFFFFF;
+    }
+
+    /* Back to Top FAB */
+    .fab-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 50;
+    }
+    .fab-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .empty-tip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    footer {
+      padding: 14px 0 6px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.75;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+
+  <main id="mainContainer" class="container" data-filter="all">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="issue-badge">2026-12-30 · 每日早报</span>
+        <div class="masthead-actions">
+          <button id="archiveOpenBtn" class="ctrl-btn interactive-tap" type="button">往期</button>
+          <button id="settingsBtn" class="ctrl-btn interactive-tap" type="button" aria-expanded="false">Aa · 主题</button>
+        </div>
+      </div>
+      <h1>海外视野 · 每日全球与涉华精读</h1>
+      <div class="masthead-sub">DeepSeek 个性化精读 · 18 篇精读 · 约 15 分钟 · 抓通 37/41 源 · 2026-12-30 11:29</div>
+
+      <div id="settingsPanel" class="settings-panel">
+        <div class="setting-row">
+          <span class="setting-label">阅读主题</span>
+          <div class="seg-group" role="group" aria-label="主题切换">
+            <button class="seg-btn" type="button" data-set-theme="light">日间</button>
+            <button class="seg-btn" type="button" data-set-theme="sepia">护眼</button>
+            <button class="seg-btn" type="button" data-set-theme="dark">深色</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">正文字号</span>
+          <div class="seg-group" role="group" aria-label="字号切换">
+            <button class="seg-btn" type="button" data-set-size="sm">标准</button>
+            <button class="seg-btn" type="button" data-set-size="md">偏大</button>
+            <button class="seg-btn" type="button" data-set-size="lg">极大</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-threads" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-politics" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-deep" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-briefs" />
+
+    <nav class="nav-bar">
+      <div class="tabs">
+        <label class="tab-btn interactive-tap" for="tab-all">全部</label>
+        <label class="tab-btn interactive-tap" for="tab-threads">局势 (3)</label>
+        <label class="tab-btn interactive-tap" for="tab-politics">政局 (4)</label>
+        <label class="tab-btn interactive-tap" for="tab-china">涉华 (4)</label>
+        <label class="tab-btn interactive-tap" for="tab-global">全球 (3)</label>
+        <label class="tab-btn interactive-tap" for="tab-ai">AI/6G (7)</label>
+        
+        <label class="tab-btn interactive-tap" for="tab-briefs">速览</label>
+      </div>
+      <div class="filter-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索关键词（如：6G、DeepSeek、关税）..." aria-label="站内搜索" />
+        <button id="radarFilterBtn" class="radar-filter-btn interactive-tap" type="button" aria-pressed="false">★ 仅看关注 (3)</button>
+      </div>
+    </nav>
+
+    <section class="section-block" data-section="threads">
+      <div class="section-header sec-threads">
+        <h2 class="section-title">今日局势暗线 · 跨事件关联研判</h2>
+        <span class="section-count">3 条主线</span>
+      </div>
+      
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-thread">大国科技链条</span>
+                </div>
+              </div>
+              <h3 class="card-title">古巴危机：中美双轨博弈与AI护栏暗线</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ 美国空袭古巴，安理会中美就军事设施指控交锋</span><span class="thread-link-pill">↳ 谷歌Gemini模型代码遭窃，美众议院2月AI安全听证</span><span class="thread-link-pill">↳ 国航取消哈瓦那航班，中方对古巴支持面临考验</span></div>
+              <p class="card-body">美国以“中国军事设施”为由空袭古巴，中方在安理会驳斥并维持对美关系稳定，同时国航因空域风险取消航班，显示<strong class="fact-hl">北京在军事对抗与经济支持间走钢丝</strong>。与此同时，谷歌Gemini代码被窃与美众议院2月AI安全听证，将AI安全护栏推上立法前台。两条线交汇于<strong class="fact-hl">技术主权与规则制定权</strong>：美方以安全叙事施压，中方以多边框架反制，AI安全议题或成中美下一轮博弈的新筹码。</p>
+            </article>
+            
+
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-thread">产业与规则重构</span>
+                </div>
+              </div>
+              <h3 class="card-title">AI资本狂热与安全焦虑的全球共振</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ 英伟达AI主导地位松动，黄仁勋困境持续</span><span class="thread-link-pill">↳ Meta首席AI官称人类将被AI取代</span><span class="thread-link-pill">↳ 美股因AI担忧与收益率上行收低，2026年AI在争议中疾进</span></div>
+              <p class="card-body">英伟达主导地位松动、Meta高管“人类被取代”言论曝光、美股因AI担忧与收益率上行收低，三件事共同勾勒出<strong class="fact-hl">AI产业从资本狂热转向安全与估值双重焦虑</strong>。英伟达投资100多家初创公司显示生态扩张，但市场对数据中心阻力与利率环境的敏感度上升。<strong class="fact-hl">2026年AI将在争议中疾进</strong>，监管听证与公众焦虑或加速规则落地，产业竞争从算力转向合规与信任。</p>
+            </article>
+            
+
+            <article class="news-card thread-card" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-thread">全球地缘与央行周期</span>
+                </div>
+              </div>
+              <h3 class="card-title">月球通信与地月空间规则争夺</h3>
+              <div class="thread-links"><span class="thread-link-pill">↳ SpaceX申请月球通信卫星网络Lunarlink</span><span class="thread-link-pill">↳ 谷歌Gemini代码被窃凸显AI安全护栏紧迫性</span><span class="thread-link-pill">↳ 美中在AI护栏议题上的分歧与国会听证安排</span></div>
+              <p class="card-body">SpaceX申请Lunarlink月球通信网络，将星链模式延伸至地月空间，<strong class="fact-hl">地月空间通信规则制定权</strong>成为新竞争维度。与此同时，谷歌Gemini代码被窃与美中AI护栏分歧，显示技术资产安全与规则博弈同步升温。两者共同指向<strong class="fact-hl">太空与AI交叉领域的主权与安全边界</strong>：谁先定义月球通信标准与AI安全护栏，谁就掌握下一轮技术秩序的话语权。</p>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="politics">
+      <div class="section-header sec-politics">
+        <h2 class="section-title">外媒看中国政局与治理</h2>
+        <span class="section-count">4 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="politics-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-politics">政治生态</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">人民日报警示年轻干部：勿为晋升画“路线图”</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">《人民日报》周二发表评论，警告年轻干部不得为个人晋升绘制“路线图”或“时间表”，强调必须把党和国家的利益置于个人抱负之上。评论指出，受挫的个人野心可能演变为腐败的诱因，要求官员以公共服务为本位而非以仕途规划为导向。南华早报将此解读为中共喉舌对年轻官员群体发出的纪律信号，反映组织系统对“政治攀附”与“跑官要官”式行为的持续警惕。报道未披露具体人事案例或处分数据，但点明该评论的发布时点与近期干部管理导向相衔接。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报以港媒视角切入，将党媒评论视为组织纪律收紧的风向标，关注年轻干部晋升焦虑与腐败风险之间的因果链条；相较欧美媒体对人事变动的猎奇式报道，港媒更侧重制度文本本身的政策含义与执行指向。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>该评论释放的信号在于：干部考核将更强调政治忠诚与长期服务，而非短期政绩冲刺。后续可观察各地组织部门是否配套出台年轻干部轮岗、回避与晋升公示的细化规则，以及反腐通报中是否出现“规划仕途”类表述。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions" target="_blank" rel="noopener noreferrer"><span>South China Morning Post：Young Chinese officials warned to pu…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-politics">地缘外交</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">古巴遭美空袭：中方谴责并称中美关系总体稳定</h3>
+              <div class="src-row"><span class="src-pill">路透社</span><span class="src-pill">金融时报</span><span class="src-pill">纽约时报</span></div>
+              <p class="card-body">美国对哈瓦那发动夜间空袭后，中国外交部与常驻联合国代表在多边场合强烈谴责美方行动。路透社报道称，北京在谴责军事打击的同时仍强调与华盛顿关系保持稳定，呈现“批评行动、管控关系”的双轨姿态。金融时报与纽约时报均记录中俄在联合国会议上的联合表态。纽约时报进一步指出，特朗普对西半球的强势动作可能被北京视为在亚洲主张力量的参照，形成“以彼之道”的舆论压力。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>欧美媒体聚焦中方表态的内在张力：既要在发展中国家面前维护反干涉立场，又不愿让中美经贸与科技博弈的既有轨道脱轨。纽约时报倾向于将古巴事件框定为中美权力投射的镜像，路透社则更关注表态措辞的克制程度。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>观察点在于中方是否将谴责升级为实质性反制，以及在联合国安理会后续表决中的投票取向。若北京维持“外交谴责+关系稳定”的组合，说明其对美策略仍以经贸与科技议题为优先序。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：China condemns US strike on Cuba but…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hQcHp0UkpWRFlXXzU3ek5EcUpxS2xwT2tyOEVsWUJ3WExqOXZEeHpLX2FwS3pzTkUtY2w0c181cTlKTF9CblZROW5weU1LVVl6U3NocTZYak9zTDluc3ZGY0NpZm9yVzFoQWdYRW1rQWkwaXRGRDlyY1ZSb0psd1d2aDk?oc=5" target="_blank" rel="noopener noreferrer"><span>Financial Times：Russia and China condemn US strikes …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html" target="_blank" rel="noopener noreferrer"><span>The New York Times：Trump’s Strike on Cuba Could Embolde…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-politics">多边博弈</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">安理会紧急会议：中美就古巴军事设施指控交锋</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span><span class="src-pill">半岛电视台</span><span class="src-pill">金融时报</span></div>
+              <p class="card-body">联合国安理会就美国空袭古巴召开紧急会议。美方指控古巴境内存在“中国规模最大的军事与情报设施之一”，中方代表当场驳斥该说法“毫无根据”，并强调捏造与抹黑不能为军事行动提供正当性。半岛电视台与金融时报均报道安理会成员围绕国际法适用问题激烈交锋。南华早报指出，这是中美作为联合国两大出资国在安全议题上的直接对撞，议题从古巴主权延伸至大国在拉美的存在合法性。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报突出中方“反抹黑”的辩护逻辑与美方“军事存在”指控的证据缺口；半岛电视台从全球南方视角关注国际法被选择性援引的问题；金融时报则将其置于美中在多边机构影响力竞争的框架下解读。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>该交锋的实际含义在于：美方可能借古巴议题强化对中方海外设施的情报叙事，为后续出口管制或投资审查提供口实。中方则需在多边场合维持“不干涉”形象，同时避免被拖入军事存在的举证辩论。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：US and China clash at UN Security Co…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFV2ejJIMWpTbVV5ZUVzaUZ2eDhrMXlob1FYYXY1ZmFETzNkMDg1SHJtb3lkU3ZFR3VFNlZzNlZaQ3JEa1FMdm1pT256VjMxVWFTQUN5b3BZSE1KOU5CSFAtZ2V1RGtoSGRCdGNDeWNXdjl1b2lEZElCRzV1ME5ackpHcTJSRU9sZGF0REtVNU1UaEU0YXV4NUhTZEh2S0N5YXQydzZOUldmNWpqQ00xX29ibndkUdIBuwFBVV95cUxPQlNGSkRMX1pFN012eTFwN25feHAzY2FFanUzTnZIZlJmNnN6bkJ4WEI0QzBPTnh3eklEakJ1MEdpcjlyal93cERrZ1VCbmxwQW9FUjE0NzROSElCaDV3ZHBfQjVqV0FmcGJwenFpZW1iTlM3Ynh1VVlYUmtpUEJyaTFCeE4yRWYxdW9BMmFCQmpEdnpTVHBxVVNZRFlyc3g3ZVZjVEMtM1RkUDN6OURTajlneUR1MVg5NExz?oc=5" target="_blank" rel="noopener noreferrer"><span>Al Jazeera：UN Security Council members spar ove…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFo1Z25DMHoxc1VjMEMwelRaeHVySmlsalFndHFfVzBrWnpSSlNaOXY0clVFUDNxMmQwU0hkb2lmbEFuSGhRME1QYlU2SUFtLU5vX0lJeVROUTJ0LVRMdDMwTkUta1BxSWp2aFRSSWRxbTJNZ2VzWGF1QmtpekdmenZwaHg?oc=5" target="_blank" rel="noopener noreferrer"><span>Financial Times：FirstFT: Russia, China condemn Donal…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="politics-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-politics">外交布局</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="politics-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">王毅：中国将推动乌克兰、伊朗、古巴局势降温</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">外交部长王毅在北京一场年度研讨会上表示，中国将在乌克兰、伊朗与古巴三场危机中发挥建设性作用，继续履行大国责任并为发展中国家发声，同时谴责美国对哈瓦那的空袭。南华早报报道称，这是中方在同一场合将三处热点并列处理的罕见表述，显示北京试图以“劝和促谈”的统一叙事覆盖不同性质的地缘冲突。报道未披露具体调解机制或时间表。</p>
+              <div class="insight-box insight-politics"><div class="insight-label">外媒视角与口径</div><p>南华早报将王毅表态解读为中方在美方多点施压下的外交对冲策略，强调其面向全球南方的道义站位；与欧美媒体侧重“中国是否具备实际调解能力”的质疑形成对照，港媒更关注话语框架的构建。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>后续观察点在于中方是否向古巴提供除人道援助外的经济纾困安排，以及在乌克兰、伊朗议题上是否出现新的穿梭外交动作。三线并进的表态若缺乏落地机制，可能被外界视为姿态性外交。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：China vows to help ease Ukraine, Ira…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="china">
+      <div class="section-header sec-china">
+        <h2 class="section-title">海外看中国（经贸与外交）</h2>
+        <span class="section-count">4 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="china-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-china">地缘经贸</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">国航取消哈瓦那航班：中方对古巴支持面临考验</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span><span class="src-pill">彭博社</span><span class="src-pill">联合早报</span></div>
+              <p class="card-body">国航周二取消飞往哈瓦那的CA865航班往返两段，理由是空域风险，成为美国空袭后首家调整涉古航线的中国航司。彭博社指出，中国对古巴的经济支持正面临实战检验：美方军事打击叠加经济封锁，可能迫使哈瓦那向北京寻求更广泛的民用与应急援助。南华早报引述分析人士称，北京预计将通过外交与人道渠道回应，而非直接军事介入。联合早报同步转述彭博社判断，关注中方援助的规模与形式。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>彭博社从经济承压角度切入，关注中方在古巴的贷款、能源与基建项目是否面临违约与安全风险；南华早报则强调北京“不选边军事化”的克制逻辑，认为中方更倾向以人道与外交工具维持影响力，避免在美方后院形成直接对抗。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>实际含义在于：若古巴局势持续恶化，中方在拉美的港口、通信与能源投资将面临运营中断与政治风险重估。后续需观察国航航线是否长期停飞、中方是否启动撤侨或包机安排，以及双边债务重组是否被提上议程。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：Air China’s Cuba flight will not tak…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：China’s Economic Support to Cuba Fac…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmdGalNEenFXRjZRUDg2ZkFMd1h5QlJUcEQxVXU5V2I1RGZfYlJxNDVfd1B5eFdqNDVtcm90Q3dFVjI5cEc4UTQwaWNscTdjT3U3d3QwYVVJY2RrTDV3bzAzSFJtYzFfcm5WbE9yS2VUaUNKeDdKZlVvc1RPeEk0T0RTVU0tUTB4dHE2RFpubW1JbGQwa3hCX3haNzd0ZzEwU05sRXRXZkt2MHNiYkhV?oc=5" target="_blank" rel="noopener noreferrer"><span>联合早报：China’s economic support for Cuba fa…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：US strikes could leave Cuba leaning …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-china">军事技术</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">美方称古巴无人机构成威胁，观察者质疑其依据</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">美国称在古巴摧毁的无人机对本土构成“直接威胁”，但南华早报引述军事分析人士质疑该判断。报道指出，美方公布照片中的一款无人机外观与中国市售商用机型一致，该机型可作为机架套件在网上以约200美元购得。分析人士认为，此类商用平台难以对美本土形成实质威胁，美方威胁叙事的技术依据存疑。报道未披露被摧毁无人机的具体型号与数量。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报以技术细节拆解美方威胁论证，突出“商用套件”与“军事威胁”之间的落差；相较欧美媒体对空袭合法性的宏观讨论，港媒更侧重装备溯源与证据链的实证检验，带有对美方叙事可信度的质疑色彩。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>该争议可能影响后续对华无人机出口管制的舆论基础：若美方以“中国商用无人机被用于军事目的”为由扩大限制，中方与相关企业将面临新的合规压力。观察点在于美方是否公布更完整的技术鉴定报告。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：Did Cuba’s drones really pose a dire…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-china">科技博弈</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">谷歌确认Gemini两款模型源码遭外部窃取</h3>
+              <div class="src-row"><span class="src-pill">纽约时报</span></div>
+              <p class="card-body">谷歌表示，一名攻击者窃取了两款Gemini人工智能模型的代码。纽约时报称，这是首次有大型AI开发商确认其专有代码被外部人员窃取。报道未披露攻击者身份、窃取范围与时间线，也未说明是否涉及模型权重或训练数据。该事件发生在全球呼吁美中建立AI安全护栏的背景下，凸显前沿模型知识产权保护的脆弱性。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>纽约时报将其定性为AI产业安全的分水岭事件，强调头部实验室的代码资产防护存在系统性缺口；报道未直接关联中国，但在美中AI竞争叙事下，此类事件易被用于强化技术出口管制与人才审查的正当性。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>实际含义在于：AI模型代码与权重的外泄风险将推动美国进一步收紧对华技术流动审查，并可能促使企业加强内部访问控制。后续观察点在于谷歌是否披露攻击来源，以及美国国会AI听证会是否将此案纳入立法讨论。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html" target="_blank" rel="noopener noreferrer"><span>The New York Times：Google Says Attacker Stole Code From…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：Musk, Zuckerberg, Altman and others …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="china-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-china">科技治理</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="china-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">美中在AI护栏议题上的分歧与国会听证安排</h3>
+              <div class="src-row"><span class="src-pill">南华早报</span></div>
+              <p class="card-body">美国众议院民主党人宣布，马斯克、扎克伯格、奥尔特曼等AI企业高管将于明年2月出席国会听证，讨论AI监管规则。南华早报指出，此举发生在全球呼吁美中建立AI安全护栏之际，美国民众要求国会为AI设定“道路规则”。报道未披露听证的具体议程与中方是否参与相关双边对话。该安排与谷歌Gemini代码失窃事件形成时间上的叠加，强化了立法紧迫性。</p>
+              <div class="insight-box insight-china"><div class="insight-label">外媒视角与口径</div><p>南华早报将听证置于美中AI治理竞争的框架下，关注美方立法是否会形成对华技术壁垒；与欧美媒体侧重企业责任与安全风险的报道相比，港媒更强调国际协调缺位与规则制定权争夺。</p></div><div class="impact-line"><span class="impact-tag">后续观察</span>后续观察点在于听证是否催生针对前沿模型访问、算力出口或开源发布的新的管制条款，以及中方是否借多边平台提出对等的AI治理倡议。企业高管的证词取向将影响立法节奏。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing" target="_blank" rel="noopener noreferrer"><span>SCMP 南华早报(中国)：Musk, Zuckerberg, Altman and others …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html" target="_blank" rel="noopener noreferrer"><span>The New York Times：Google Says Attacker Stole Code From…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="global">
+      <div class="section-header sec-global">
+        <h2 class="section-title">全球重要新闻</h2>
+        <span class="section-count">3 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="global-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-global">地缘政治</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">美军空袭古巴引发安理会激烈交锋，国会拟下周表决叫停军事行动</h3>
+              <div class="src-row"><span class="src-pill">NYT</span><span class="src-pill">BBC</span><span class="src-pill">Reuters</span><span class="src-pill">AP</span></div>
+              <p class="card-body">美国对古巴哈瓦那海军设施发动军事打击后，联合国安理会召开紧急会议。美国大使为此次行动辩护，称哈瓦那正在积聚进攻性武器；古巴代表坚称古巴是和平国家，迪亚斯-卡内尔总统拒绝美方开战理由并称军队已准备好回应。联合国秘书长古特雷斯指责美国违反国际法，中国与俄罗斯在安理会予以强烈批评，多国领导人谴责袭击但除言辞外几乎未提供实质支持。特朗普表示国务卿鲁比奥正与古巴官员进行每日（甚至每小时）会谈以传达美方条件，并在南佛罗里达俱乐部宴请拉美领导人。国会民主党人计划下周表决一项决议，叫停对古巴的军事行动，此前他们已推动结束与伊朗战争的措施。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>这是美国在拉美直接动用武力的罕见升级，直接冲击西半球地缘稳定与联合国体系权威。对全球市场而言，加勒比海航运与能源通道风险溢价上升，避险情绪与美元走势可能受扰动；对中国而言，美方在安理会被中俄公开批评，中美在拉美影响力博弈进一步显性化，需关注对古巴经贸与债务敞口的外溢。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>重点盯下周美国国会叫停军事行动决议的表决结果、鲁比奥与古巴的谈判进展，以及安理会是否推动具有约束力的决议。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump" target="_blank" rel="noopener noreferrer"><span>New York Times World：Live Updates: U.S. and Cuba Spar at …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council" target="_blank" rel="noopener noreferrer"><span>New York Times World：The U.S. strike on Cuba is roundly c…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：Congress Plans to Vote Next Week on …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：World Leaders Condemn U.S. Strike on…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-global">地缘政治</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">空袭前古巴已陷经济危机与大面积停电，政权生存承压</h3>
+              <div class="src-row"><span class="src-pill">NYT</span><span class="src-pill">Reuters</span><span class="src-pill">AP</span></div>
+              <p class="card-body">在周一军事打击之前，古巴民众已连续数月承受停电、食品排队与物价飞涨。报道指出，这些民生困难同样构成对古巴政府生存的威胁。美方指控哈瓦那积聚进攻性武器，古巴则称不构成威胁。空袭中，哈瓦那被击中的海军设施一名保安阿曼多·伊斯纳加·佩雷斯右腿受伤，住院一天后情况好转。袭击后古巴多地爆发抗议，迈阿密小哈瓦那则出现庆祝场面，古巴裔美国人反应喜忧参半。专家普遍认为此次打击几乎肯定违反国际法。古巴的“全民战争”学说在袭击后重回政策中心，该学说将每位公民视为防御者。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>经济崩溃叠加外部军事打击，使古巴政权稳定性成为西半球最大不确定性之一。停电与食品短缺意味着人道与移民压力可能外溢至加勒比及美国佛罗里达，进而影响美国国内政治与拉美外交格局；对关注地缘与宏观的读者，这是评估新兴市场主权风险与区域供应链扰动的关键变量。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>关注古巴电力与食品供应是否进一步恶化、移民潮是否抬头，以及“全民战争”动员是否引发更大规模冲突。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (4)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：U.S. Attack on Cuba Comes After Year…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html" target="_blank" rel="noopener noreferrer"><span>New York Times World：He Was Injured in the Cuba Strike. H…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：Could Havana invoke Cuba’s ‘War of t…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5" target="_blank" rel="noopener noreferrer"><span>AP News：Cuban Americans mark US strikes on C…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="global-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-global">地缘政治</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="global-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">俄乌将再交换战俘，乌方警告俄拟跨年夜发动大规模导弹袭击</h3>
+              <div class="src-row"><span class="src-pill">AP</span><span class="src-pill">Al Jazeera</span></div>
+              <p class="card-body">俄罗斯与乌克兰将交换更多战俘，与此同时基辅警告称，在停火前俄方可能发动一次重大导弹袭击。乌克兰总统泽连斯基警告俄罗斯正计划在跨年夜发动显著规模的导弹攻击，乌方称莫斯科已准备约70枚导弹，并敦促居民储备饮用水。这一警告出现在新年停火安排之前，显示双方在谈判与军事施压之间并行博弈。战俘交换与导弹威胁并存，反映冲突进入“边谈边打”的阶段，停火前景仍高度不确定。</p>
+              <div class="insight-box insight-global"><div class="insight-label">为何重要 · 外溢影响</div><p>跨年夜大规模打击若成真，将直接冲击欧洲能源与安全预期，并影响对乌援助节奏与欧洲防务开支。对全球宏观而言，俄乌局势牵动天然气价格、欧洲通胀与央行路径；对中国而言，需关注冲突长期化对中欧贸易与能源进口多元化的连锁影响。</p></div><div class="impact-line"><span class="impact-tag">关键观察</span>紧盯跨年夜前后俄方导弹是否实际发射、新年停火能否落地，以及战俘交换的执行情况。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5" target="_blank" rel="noopener noreferrer"><span>AP News：Russia and Ukraine will swap more PO…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss" target="_blank" rel="noopener noreferrer"><span>Al Jazeera 半岛电视台：Zelenskyy warns Russia planning sign…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="ai">
+      <div class="section-header sec-ai">
+        <h2 class="section-title">AI 与通信行业前沿</h2>
+        <span class="section-count">7 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="ai-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-ai">大模型进展</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-1" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">谷歌遭黑客入侵，两款Gemini模型代码被盗</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span><span class="src-pill">Bloomberg</span></div>
+              <p class="card-body">谷歌确认发生数据泄露事件，一名黑客入侵其系统并窃取了两款Gemini人工智能模型的代码。路透社与彭博社均报道了这一系统被突破的情况。事件发生在谷歌持续推进Gemini系列模型迭代的背景下，涉及核心模型代码这一高价值资产。目前报道未披露黑客身份、入侵路径及泄露代码的具体范围，也未说明是否涉及模型权重或仅限源代码。谷歌方面表示已就此事作出回应，但细节有限。这是继多家AI公司安全事件后，头部大模型厂商面临的又一起知识产权与系统安全挑战。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>模型代码被盗凸显大模型厂商在训练管线、推理框架等核心资产上的安全边界正在成为竞争焦点。对从业者而言，模型架构与工程实现的知识产权保护、内部访问权限与供应链审计的重要性上升；同时，代码泄露可能加速竞争对手复现能力，削弱头部厂商的工程护城河。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>需关注谷歌是否披露入侵路径与影响范围、是否涉及模型权重，以及监管层对AI企业数据安全合规要求的进一步收紧。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Google says hacker stole code of two…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：Google System Breached by Hacker Who…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-2" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-ai">资本与监管</span>
+                  <span class="wl-badge">★ 关注 · Anthropic</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-2" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">马斯克、奥尔特曼等AI掌门将于2月出席美国国会AI安全听证</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span><span class="src-pill">NYT</span><span class="src-pill">Bloomberg</span></div>
+              <p class="card-body">在新一届民主党主导的众议院首次重大听证会上，立法者将于2月质询科技高管。马斯克、奥尔特曼、扎克伯格以及Anthropic的Amodei等AI企业负责人将就AI安全问题作证。随着公众对其技术的焦虑上升，民主党寻求推动AI监管立法。这是新一届国会针对AI安全的首场重量级听证，涵盖多家头部大模型与社交平台掌门人，议题聚焦AI安全与监管框架。听证安排显示，美国AI监管正从行政层面转向立法层面的实质性博弈。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>头部AI公司集体出席国会听证，意味着监管从原则性讨论进入具体立法设计阶段。对从业者而言，模型安全评估、透明度披露与责任划分可能成为合规硬约束；同时，听证也是各家公司争夺监管话语权、影响规则走向的关键窗口。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注2月听证的具体议题设置、各公司表态差异，以及是否催生新的AI安全立法草案或监管机构权限扩张。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Musk, Altman among AI bosses to face…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html" target="_blank" rel="noopener noreferrer"><span>New York Times Tech：Musk, Altman, Zuckerberg and Others …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：Musk, Altman, Zuckerberg, Amodei to …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-ai">大模型进展</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-3" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">Meta首席AI官私下言论曝光：称人类将被AI取代</h3>
+              <div class="src-row"><span class="src-pill">NYT</span><span class="src-pill">TechCrunch</span><span class="src-pill">The Verge</span></div>
+              <p class="card-body">《纽约时报》获取的一段录音显示，Meta首席AI官、29岁的Alexandr Wang在一次面向初创公司创始人的私人活动上，以不留情面甚至冒犯性的措辞表示，人工智能终将取代他们所有人。他称人类“如此愚蠢”，并预测AI社会将到来、人类不再工作，认为Meta等公司开发的AI“显然”会在某个时点超越人类能力。TechCrunch指出，Meta对外一直讲述关于AI的乐观叙事，但Wang在私下描绘了截然不同的图景。该事件引发对Meta AI战略沟通与高管言论的广泛关注。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>高管私下言论与公开叙事的分裂，折射出头部AI公司在“AI替代人类劳动”这一敏感议题上的战略张力。对从业者而言，这提示AI能力跃迁的预期管理、劳动力替代的社会接受度，正成为企业声誉与监管风险的重要变量。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注Meta是否就言论作出正式回应、是否影响其AI人才招募与合作伙伴关系，以及该事件是否被国会听证引用为监管论据。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (3)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener noreferrer"><span>TechCrunch AI：Meta has been selling a sunny story …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" target="_blank" rel="noopener noreferrer"><span>New York Times Tech：At Private Retreat, Meta A.I. Chief …</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" target="_blank" rel="noopener noreferrer"><span>The Verge AI：Meta’s AI chief called humans ‘stupi…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-4" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-ai">芯片算力</span>
+                  <span class="wl-badge">★ 关注 · 英伟达</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-4" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">英伟达AI市场主导地位松动，黄仁勋困境持续</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span><span class="src-pill">TechCrunch</span></div>
+              <p class="card-body">路透社报道称，随着黄仁勋面临的困境持续，英伟达在AI市场的主导地位正在松动。与此同时，TechCrunch梳理了英伟达自2023年以来最大的初创企业投资，覆盖从AI实验室到机器人等领域。报道指出，过去几年英伟达利用其膨胀的财富投资了100多家AI初创公司，并列举了这家半导体巨头最大的几笔投资。这一投资版图显示英伟达正通过资本布局巩固生态，但在市场主导地位松动的背景下，其投资策略与竞争格局变化值得关注。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>英伟达从单一芯片供应转向“芯片+资本”生态绑定，反映算力竞争正从硬件性能延伸到生态锁定。主导地位松动意味着客户自研芯片、替代架构与云厂商议价能力上升，对算力供应链的利润分配与议价结构将产生实质影响。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注英伟达下一季度数据中心业务增速、主要客户自研芯片进展，以及其百亿级投资组合的回报与战略协同效果。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Nvidia&#x27;s grip on AI market loosens a…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer"><span>TechCrunch AI：Nvidia’s biggest startup bets since …</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-5" data-radar="true">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-ai">AI应用</span>
+                  <span class="wl-badge">★ 关注 · Anthropic</span>
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-5" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">Anthropic移除Claude桌面端静默扫描设备功能</h3>
+              <div class="src-row"><span class="src-pill">The Verge</span></div>
+              <p class="card-body">Anthropic已从Claude桌面应用中移除一个侵入性模块，该模块此前被用于静默收集部分用户设备信息。在遭到“间谍软件”式检查功能的强烈反弹后，公司作出上述调整。该未披露的“Umber Finch”模块由中国开发者WildVariable发现，其执行了153项原生系统调用。事件显示，AI应用在设备端的数据采集边界正受到开发者与用户的严格审视，隐私合规成为桌面端AI产品必须正视的问题。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>桌面端AI助手为提升能力常需深度系统访问，但静默采集与未披露模块会迅速触发信任危机。对从业者而言，端侧AI的权限设计、透明披露与最小化采集原则，正成为产品能否被开发者社区接受的关键门槛。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注Anthropic是否发布完整说明与审计报告，以及其他AI桌面应用是否面临类似的隐私合规审查。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (1)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener noreferrer"><span>The Verge AI：Anthropic removes Claude feature tha…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-ai">卫星与算网</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-6" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">SpaceX申请美国批准月球通信卫星网络Lunarlink</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span><span class="src-pill">Bloomberg</span></div>
+              <p class="card-body">SpaceX已向美国监管机构申请批准在月球周围部署名为Lunarlink的卫星网络，用于月球通信。路透社与彭博社均报道了这一申请。该网络旨在为月球任务提供通信覆盖，是SpaceX将星链模式延伸至地月空间的最新动作。申请细节包括卫星网络部署与月球通信服务，但具体卫星数量、轨道参数与时间表尚未在报道中披露。此举标志着商业航天公司正从近地轨道向深空通信基础设施扩张。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>Lunarlink意味着卫星通信正从近地轨道向地月空间延伸，为未来月球科研站与载人任务提供通信骨干。对通信与航天从业者而言，这预示深空通信标准、频谱协调与地月网络架构将成为新的竞争与标准博弈领域。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注美国监管机构对该申请的审批进度、频谱与轨道资源分配，以及是否引发其他航天主体的月球通信网络竞争。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：SpaceX seeks US approval for Lunarli…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5" target="_blank" rel="noopener noreferrer"><span>Bloomberg.com：SpaceX Asks to Launch Satellite Netw…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+
+            <article class="news-card" data-card-id="ai-7" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">07</span>
+                  <span class="topic-tag tag-ai">资本与监管</span>
+                  
+                </div>
+                <button class="read-toggle interactive-tap" type="button" data-read-id="ai-7" aria-pressed="false" title="标记已读">✓ 已读</button>
+              </div>
+              <h3 class="card-title">AI担忧与收益率上行施压，美股收低；2026年AI在争议中疾进</h3>
+              <div class="src-row"><span class="src-pill">Reuters</span></div>
+              <p class="card-body">路透社报道，受AI担忧与收益率上升引发的谨慎情绪影响，美股收低。与此同时，另一篇报道指出，尽管存在末日警告与对数据中心的反对，AI在2026年仍疾进。两则消息共同勾勒出当前市场对AI的双重态度：一方面资本与产业持续加码，另一方面估值担忧、利率环境与数据中心阻力构成压力。市场情绪在AI乐观叙事与宏观利率约束之间摇摆，成为影响科技股与整体风险偏好的重要变量。</p>
+              <div class="insight-box insight-ai"><div class="insight-label">技术与产业信号</div><p>AI资本开支与利率环境的博弈正成为科技股定价核心。收益率上行抬高算力基础设施的融资成本，数据中心选址与电力约束也在制约扩张节奏，从业者需关注AI投资回报周期与宏观利率的匹配度。</p></div><div class="impact-line"><span class="impact-tag">边界与风险</span>关注美债收益率走势、AI相关资本开支指引变化，以及数据中心审批与电力供应对算力扩张的实际约束。</div>
+              <details class="ref-accordion"><summary class="ref-trigger interactive-tap"><span>参考信源 (2)</span><span class="ref-chev" aria-hidden="true">▾</span></summary><div class="ref-list"><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：Equities end lower as AI worries, ri…</span><span class="ref-arrow">↗</span></a><a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5" target="_blank" rel="noopener noreferrer"><span>Reuters：AI raced ahead in 2026 despite dooms…</span><span class="ref-arrow">↗</span></a></div></details>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="deep">
+      <div class="section-header sec-deep">
+        <h2 class="section-title">外媒重磅专栏与长文精译</h2>
+        <span class="section-count">0 篇</span>
+      </div>
+      <div class="empty-tip">今日暂无新增重磅专栏精译。</div>
+    </section>
+
+    <section class="section-block" data-section="threads">
+      <div class="section-header">
+        <h2 class="section-title">未来重要日程与风向标</h2>
+        <span class="section-count">未来关注节点</span>
+      </div>
+      <div class="cal-list">
+            <div class="cal-row">
+              <span class="cal-date">下周</span>
+              <div class="cal-body">
+                <div class="cal-title">美国国会拟表决叫停对古巴军事行动</div>
+                <div class="cal-why">国会与白宫在战争权上的博弈将检验美方行动合法性，并影响中美在安理会的后续交锋。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">明年2月</span>
+              <div class="cal-body">
+                <div class="cal-title">美众议院AI安全听证：马斯克、奥尔特曼等出席</div>
+                <div class="cal-why">新一届国会首场AI安全听证，将定调美国AI监管立法方向，并牵动中美AI护栏对话。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">跨年夜</span>
+              <div class="cal-body">
+                <div class="cal-title">乌方警告俄拟发动大规模导弹袭击</div>
+                <div class="cal-why">停火前军事升级风险高，可能冲击能源与粮食市场，并影响中方劝和促谈空间。</div>
+              </div>
+            </div>
+            
+            <div class="cal-row">
+              <span class="cal-date">新年停火安排前</span>
+              <div class="cal-body">
+                <div class="cal-title">俄乌将再交换战俘</div>
+                <div class="cal-why">战俘交换是停火前的人道信号，但伴随导弹警告，谈判与军事并行态势需紧盯。</div>
+              </div>
+            </div>
+            </div>
+    </section>
+
+    <section class="section-block" data-section="briefs">
+      <div class="section-header">
+        <h2 class="section-title">外媒原文增量速览</h2>
+        <span class="section-count">点击展开译文</span>
+      </div>
+      <div class="brief-list">
+        
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">12-29 22:07 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普复述习近平论调并打击古巴，台湾感到不安</div>
+                <div class="brief-orig">Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普对华措辞与对古巴动武并行，台湾担忧美国政策信号摇摆。</div>
+                <p class="brief-detail">彭博社报道，特朗普在古巴问题上呼应习近平的表述，并对古巴发动打击，令台湾方面感到不安。报道将这两件事并列，凸显特朗普外交政策中同时与北京立场趋同、又对古巴动武的复杂信号。台湾长期关注美国对华政策走向，特朗普的言论变化被视为可能影响台海安全预期的因素。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Bloomberg.com 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-29 18:55 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">古巴打击次日，美欧股市基本持平</div>
+                <div class="brief-orig">Stocks little changed in US, Europe a day after Cuba strike</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>古巴打击后美欧股市反应平淡，市场暂未出现明显避险情绪。</div>
+                <p class="brief-detail">路透社报道，在美国对古巴发动打击后的第二天，美国与欧洲股市变动不大，整体基本持平。市场反应相对平静，显示投资者暂未将此次军事行动视为引发大规模避险的冲击。报道未提及具体指数涨跌幅或个股表现，仅描述美欧股市“little changed”的状态。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">12-30 01:13 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美指古巴与俄中关系，特朗普却与两国领导人交好</div>
+                <div class="brief-orig">U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美国以古巴亲俄中为由施压，特朗普却与普京、习近平交好，政策自相矛盾。</div>
+                <p class="brief-detail">《纽约时报》报道，美国以古巴与俄罗斯、中国的关系为由为其行动辩护，但特朗普本人却与普京、习近平保持友好关系。官方导语指出，总统希望与普京和习近平建立联系，使美国外交政策出现急转弯，并带来风险。报道强调这种“一边指责他国与俄中往来、一边与俄中领导人交好”的反差，构成政策上的矛盾与不确定性。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-29 22:26 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">古巴打击引发质疑，美国考虑下一步行动</div>
+                <div class="brief-orig">Trump faces mounting questions over Cuba strikes as US considers next moves</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>古巴打击后质疑增多，美国仍在权衡下一步行动。</div>
+                <p class="brief-detail">路透社报道，随着美国考虑下一步行动，特朗普因对古巴的打击面临越来越多的质疑。报道未列出具体质疑者或问题细节，但指出外界对行动的依据、后续走向存在疑问。美国在打击后仍在评估下一步举措，相关讨论持续升温。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">12-28 19:30 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">古巴打击是特朗普在西半球的最新强权动作</div>
+                <div class="brief-orig">Cuba Strike Is Trump’s Latest Western Hemisphere Power Play</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>报道将古巴打击定性为特朗普在西半球的最新强权展示。</div>
+                <p class="brief-detail">《纽约时报》将美国对古巴的打击描述为特朗普在西半球的最新一次“强权博弈”。报道把此次行动置于特朗普对西半球事务强势介入的脉络中，认为其延续了以军事或强硬手段施加影响的模式。报道未提供具体行动细节或伤亡数字，重点在于定性此次打击的政治含义。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3Jwc0dTQ1FtZ2d5dS1pVVRqbFJmQzdUUGlCRmVvVEw5VVN2N2RHQ2tGS016M05HaFhTN1V0UXlYMzkzcnp3NklXY1ZOWWhTZUNMTXU2SUs0NDNkR1RwR3lwMTFCQkJzNlpjVnhJQ3k1M2RmajQ2cHRYTFdWX3JUbU9Ea2RsUzVzTjRneXVfX0ZXa2duMHJfYURn?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">12-29 05:47 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">世界领导人如何回应美国打击古巴</div>
+                <div class="brief-orig">Here’s What World Leaders Are Saying About the U.S. Strike on Cuba</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>多国领导人就美国打击古巴表态，国际反应成为关注焦点。</div>
+                <p class="brief-detail">《纽约时报》汇总各国领导人对美国打击古巴的表态。报道以“世界领导人怎么说”为框架，呈现国际社会对此次军事行动的反应。原文未在标题中列出具体国家或领导人姓名，也未给出具体引语，仅表明多国领导人已就此事发声。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNCNU9wSjFBbkpUa2pzSTRySUc2bTN5QmdVUWZ1ektWcUJtNVBnV0R2ZFM4TWI2MEE5OVVtU1hpaFdtUmRRa3VVSElLM3d4dnRfMUJsV0RBbnlxcjFTWTZ2MjJ5TUJ3TFdETGhEcmpmRmlSQ1pGSTdlb28tb29Bb3FFUG5nbjJOYkF1SkNNZzM?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-29 11:57 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普重提“唐罗主义”为打击古巴辩护</div>
+                <div class="brief-orig">Trump returns to ‘Donroe Doctrine’ to justify Cuba strikes</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普以“唐罗主义”为古巴打击提供西半球主导权叙事。</div>
+                <p class="brief-detail">美联社报道，特朗普重新搬出“唐罗主义”（Donroe Doctrine）为其打击古巴辩护。该说法是对“门罗主义”的戏仿式改写，意指美国在西半球的主导地位。报道指出，特朗普以此作为军事行动的理由，将打击古巴包装为维护美国在西半球影响力的举措。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTUstaHc5b0FNU1QxQWpWU3RpSkFHNm1lYVp3NXhzcjRRLXZoc0NCaHV1cDNxR2NxaWFzVmNHNW01akh5emh3TENpRDZMb1JuWUtOLXhRVVU0b3dIMWQwaEo0LVV0RkpDQ2NN?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Al Jazeera</span>
+                  <span class="brief-time">12-29 17:52 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">英国首相称“无法支持”但避免谴责美国打击古巴</div>
+                <div class="brief-orig">UK PM ‘can’t support’ but avoids condemning US attack on Cuba</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>英国首相表态“不支持”却不谴责，显示盟友间的微妙平衡。</div>
+                <p class="brief-detail">半岛电视台报道，英国首相表示“无法支持”美国对古巴的袭击，但避免直接谴责。报道凸显英国在盟友美国采取军事行动时的谨慎立场：既表达不支持，又不愿公开批评。原文未给出首相姓名或完整引语，仅概括其表态的分寸。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQazZCSzQxd2s5U0dBR1YwclZVWGRWMXQxWlRXSXJyZWZMOERTaFJMallMd0NDSk9veENUN2t0R1c2dEhoVGRkRXpEa2dKcFpwNndIU0cyeDUtZDhwVGVKT1l6cTZhSnZicjBpVEJVR0ZzSTVrclNQZ2ZSZHZqcWhWV1N6UkJCVmp1LVAtWnNuTXRTaU9fcmhadHZ4eWItZmZuN3fSAacBQVVfeXFMTlBfQXZGNUtjbElvOE00STFXWXRYWUtaWVdacU1qWjM4RzJPSDBKUDdvSW5fNmRWWjNaMHhfeFhIdGdMTTBNdmNyT0NXaVhjZmdYb3B0dDU4Yy1NZUdQS0NMUXQ3d3Y3X0N2MG1YOXJiT1JLQXEwZ3JMNEtTakw3QmNFSmlYX0JFV1FoOWRxaXR0LVRHbERxS2ZaRWpxZVloSENaOVFYQVk?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Al Jazeera 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">Al Jazeera 半岛电视台</span>
+                  <span class="brief-time">12-29 20:42 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普为何此时对古巴出手？</div>
+                <div class="brief-orig">Why has Trump attacked Cuba now?</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普警告古巴可能再遭袭击并威胁重演委内瑞拉行动，国内外批评其周一打击非法，专家将解析其动机与图谋。</div>
+                <p class="brief-detail">西方盟友表示，美国的打击违反了国际法。</p><p class="brief-detail">美国总统唐纳德·特朗普警告古巴可能面临更多袭击，并威胁要重演在委内瑞拉的军事行动。</p><p class="brief-detail">国内外批评声浪不断高涨，许多人称周一的打击是非法的。</p><p class="brief-detail">那么，唐纳德·特朗普为何选择此时行动——他又希望从中得到什么？</p><p class="brief-detail">威廉·利奥格兰德——美利坚大学政府学荣休教授、前国会拉丁美洲政策顾问</p><p class="brief-detail">约汉·罗德里格斯——独立媒体《野兽之腹》记者，该媒体总部位于美国，报道古巴及美古关系</p><p class="brief-detail">海伦·亚夫——格拉斯哥大学拉丁美洲政治经济学教授，“古巴分析”播客联合主持人</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Al Jazeera 半岛电视台 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-28 07:17 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称古巴是“直接威胁”，下令夜袭哈瓦那</div>
+                <div class="brief-orig">Trump calls Cuba &#x27;direct threat&#x27; to US after ordering overnight strikes on Havana</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普以“直接威胁”定性古巴，为夜袭哈瓦那提供理由。</div>
+                <p class="brief-detail">路透社报道，特朗普在下令对哈瓦那发动夜间打击后，称古巴对美国构成“直接威胁”。报道将特朗普的定性与其军事命令并列，显示美方以安全威胁为由为行动辩护。原文未披露打击的具体目标、规模或伤亡情况，仅确认行动发生在夜间、针对哈瓦那。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Financial Times</span>
+                  <span class="brief-time">12-29 02:23 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">执掌古巴的六位领导人</div>
+                <div class="brief-orig">The six leaders running Cuba</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>报道梳理古巴权力核心的六位领导人，关注其领导层结构。</div>
+                <p class="brief-detail">《金融时报》报道聚焦执掌古巴的六位领导人。报道以人物为线索，梳理古巴当前权力结构中的关键人物。原文标题仅点出“六位领导人”，未在标题中列出姓名或职务，正文应涉及这六人的身份与角色，但此处仅能确认报道主题为古巴领导层构成。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0F2bW5LYjUwWjNrZTFPRGwtZmktb3lHNklmbFFHM1BhdTZMV3kxaDVHVVBFNDg5LVc1d2xQMW0zbXpNXzRtakNmZzRtRElQS1ZEMGkwRk1FdVFGblhlVnZEWmpXTUJNdjlGRUtRZlpMQW9NU2d3NTRXSk9VaGlPLWtsN3I?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Financial Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">SCMP 南华早报(中国)</span>
+                  <span class="brief-time">12-30 02:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">古巴、伊朗、委内瑞拉：美国三次打击对中国的意味</div>
+                <div class="brief-orig">Cuba, Iran and Venezuela: 3 US attacks and what it means for China</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美对古巴等三次打击虽不直接冲击中国，但影响北京防务、经济与外交。</div>
+                <p class="brief-detail">南华早报报道，观察人士认为美国对古巴的空袭虽未必直接影响中国，但在防务、经济安全与外交层面对北京有影响。报道称，周一针对哈瓦那港口一处军事设施和海军船厂的袭击，是今年美国第三次重大干预；今年1月美国曾在某地发动突袭（原文此处截断）。报道将古巴、伊朗、委内瑞拉三次行动并列，分析其对中国的战略含义。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china" target="_blank" rel="noopener noreferrer">
+                    <span>查看 SCMP 南华早报(中国) 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-28 14:22 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">世界如何回应美国对古巴的军事打击</div>
+                <div class="brief-orig">World reacts to US military strikes on Cuba</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>国际社会对美国打击古巴的反应成为报道焦点。</div>
+                <p class="brief-detail">路透社报道国际社会对美国军事打击古巴的反应。报道以“世界反应”为主题，汇总各方对此次行动的表态。原文未在标题中列出具体国家或反应内容，仅表明国际社会已就美国对古巴的军事打击作出回应。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-28 22:48 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美国对古巴的袭击合法吗？</div>
+                <div class="brief-orig">Is the US attack on Cuba legal?</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>报道聚焦美国打击古巴的国际法合法性争议。</div>
+                <p class="brief-detail">路透社报道以“美国对古巴的袭击是否合法”为题，提出此次军事行动的国际法合法性问题。报道围绕行动的法律依据展开讨论，但原文未给出具体法律条文、专家引语或结论。该报道将焦点放在合法性争议上，而非行动本身的事实细节。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">12-28 23:45 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美国打击之下，古巴没有好选择</div>
+                <div class="brief-orig">Amid U.S. Strikes, Cuba Has No Good Choices</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>报道认为古巴在美国打击下回旋余地有限，难有有利选项。</div>
+                <p class="brief-detail">《纽约时报》报道称，在美国的打击之下，古巴面临艰难处境，缺乏好的选择。报道以“没有好选择”概括古巴的应对空间，暗示其在军事压力下回旋余地有限。原文未列出具体选项或古巴官方回应，重点在于描述古巴所处的被动局面。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNN1RhbGJFSG1XNHRVM3JKck5JRUxsbmkxTVlQMnRZLVNUNmoyZ0l3SHRySHo5a1EzZHRRdVBfNm82dXhJMFV6cG1IVkpkLTM5YjZ4Uks4cE5qN3JFdTJjeDF5QzFpc2JfOFpVeUZlUXppZHlBeWNPbEx0d25KUl9mWlFndw?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+      <a class="page-nav-btn interactive-tap" href="2026-12-29.html">← 上一期 (12-29)</a>
+      <button id="bottomArchiveBtn" class="page-nav-btn interactive-tap" type="button">往期归档</button>
+      <a class="page-nav-btn is-disabled" href="index.html">已是最新 →</a>
+    </div>
+
+    <footer>
+      信源覆盖：Reuters 中国政局 · FT/彭博/经济学人 中国政局 · NYT/WSJ 中国政局 · 南华早报/联合早报 中国政情 · 智库观察 (CSIS/Brookings/MERICS) · FT China 金融时报 · The Economist 经济学人(中国) · SCMP 南华早报(中国) · BBC News (中国) · Reuters 路透社 · AP News 美联社 · Bloomberg 彭博社 · Financial Times 涉华补盲 · New York Times 纽约时报 · Wall Street Journal 华尔街日报 · Nikkei Asia 日经亚洲 · 联合早报 · Al Jazeera 半岛电视台(涉华) · New York Times World · New York Times Asia · The Economist International · BBC World · Al Jazeera 半岛电视台 · FT / Bloomberg 财经 · Wall Street Journal 全球 · MIT Technology Review · TechCrunch AI · The Verge AI · New York Times Tech · Light Reading 通信顶刊 · IEEE Spectrum 前沿工程 · Reuters/Bloomberg/FT AI · 中国 AI 海外关注 · OpenAI 官方博客 · Hugging Face 开源博客 · Hacker News AI/硬核热榜 · RCR Wireless 通信直连 · 主流外媒 6G/通信动态<br/>
+      内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
+    </footer>
+  </main>
+
+  <button id="fabTop" class="fab-top interactive-tap" type="button" aria-label="返回顶部">↑</button>
+
+  <dialog id="archiveDrawer" class="archive-drawer">
+    <div class="drawer-head">
+      <span class="drawer-title">往期早报归档（近 17 期）</span>
+      <button id="drawerCloseBtn" class="drawer-close interactive-tap" type="button" aria-label="关闭">✕</button>
+    </div>
+    <div class="drawer-body">
+      <a class="archive-row interactive-tap is-current" href="2026-12-30.html"><span>2026-12-30</span><span class="archive-cur-tag">当前</span></a>
+<a class="archive-row interactive-tap" href="2026-12-29.html"><span>2026-12-29</span></a>
+<a class="archive-row interactive-tap" href="2026-12-28.html"><span>2026-12-28</span></a>
+<a class="archive-row interactive-tap" href="2026-12-27.html"><span>2026-12-27</span></a>
+<a class="archive-row interactive-tap" href="2026-12-26.html"><span>2026-12-26</span></a>
+<a class="archive-row interactive-tap" href="2026-12-25.html"><span>2026-12-25</span></a>
+<a class="archive-row interactive-tap" href="2026-12-24.html"><span>2026-12-24</span></a>
+<a class="archive-row interactive-tap" href="2026-12-23.html"><span>2026-12-23</span></a>
+<a class="archive-row interactive-tap" href="2026-12-22.html"><span>2026-12-22</span></a>
+<a class="archive-row interactive-tap" href="2026-12-21.html"><span>2026-12-21</span></a>
+<a class="archive-row interactive-tap" href="2026-12-20.html"><span>2026-12-20</span></a>
+<a class="archive-row interactive-tap" href="2026-12-19.html"><span>2026-12-19</span></a>
+<a class="archive-row interactive-tap" href="2026-12-18.html"><span>2026-12-18</span></a>
+<a class="archive-row interactive-tap" href="2026-12-17.html"><span>2026-12-17</span></a>
+<a class="archive-row interactive-tap" href="2026-12-16.html"><span>2026-12-16</span></a>
+<a class="archive-row interactive-tap" href="2026-12-14.html"><span>2026-12-14</span></a>
+<a class="archive-row interactive-tap" href="2026-12-13.html"><span>2026-12-13</span></a>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var REPORT_DATE = "2026-12-30";
+      function safeGet(k) {
+        try { return window.localStorage.getItem(k); } catch (e) { return null; }
+      }
+      function safeSet(k, v) {
+        try { window.localStorage.setItem(k, v); } catch (e) {}
+      }
+
+      // 1. 阅读主题与字号调节面板（日间 / 护眼 / 深色 + 标准 / 偏大 / 极大）
+      try {
+        var root = document.documentElement;
+        var settingsBtn = document.getElementById('settingsBtn');
+        var settingsPanel = document.getElementById('settingsPanel');
+        var metaTheme = document.getElementById('metaThemeColor');
+
+        function syncControlStates() {
+          var curTheme = root.getAttribute('data-theme') || 'light';
+          var curSize = root.getAttribute('data-size') || 'sm';
+          document.querySelectorAll('[data-set-theme]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-theme') === curTheme);
+          });
+          document.querySelectorAll('[data-set-size]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-size') === curSize);
+          });
+          if (metaTheme) {
+            metaTheme.setAttribute('content', curTheme === 'dark' ? '#000000' : (curTheme === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+          }
+        }
+        syncControlStates();
+
+        if (settingsBtn && settingsPanel) {
+          settingsBtn.addEventListener('click', function () {
+            var open = settingsPanel.classList.toggle('is-open');
+            settingsBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var t = btn.getAttribute('data-set-theme');
+            root.setAttribute('data-theme', t);
+            safeSet('gcd_theme', t);
+            syncControlStates();
+          });
+        });
+        document.querySelectorAll('[data-set-size]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var s = btn.getAttribute('data-set-size');
+            root.setAttribute('data-size', s);
+            safeSet('gcd_size', s);
+            syncControlStates();
+          });
+        });
+      } catch (e) {}
+
+      // 2. 顶部阅读进度条 & 返回顶部悬浮按钮
+      try {
+        var bar = document.getElementById('progressBar');
+        var fab = document.getElementById('fabTop');
+        var ticking = false;
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(function () {
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+            if (bar) bar.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+            if (fab) fab.classList.toggle('is-visible', window.scrollY > 360);
+            ticking = false;
+          });
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        if (fab) {
+          fab.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      } catch (e) {}
+
+      // 3. 页签与 URL Hash 同步
+      try {
+        var hashToId = {
+          '#all': 'tab-all',
+          '#threads': 'tab-threads',
+          '#politics': 'tab-politics',
+          '#china': 'tab-china',
+          '#global': 'tab-global',
+          '#ai': 'tab-ai',
+          '#deep': 'tab-deep',
+          '#briefs': 'tab-briefs'
+        };
+        var idToHash = {
+          'tab-all': '#all',
+          'tab-threads': '#threads',
+          'tab-politics': '#politics',
+          'tab-china': '#china',
+          'tab-global': '#global',
+          'tab-ai': '#ai',
+          'tab-deep': '#deep',
+          'tab-briefs': '#briefs'
+        };
+        function applyHash() {
+          var tid = hashToId[window.location.hash];
+          if (tid) {
+            var el = document.getElementById(tid);
+            if (el) el.checked = true;
+          }
+        }
+        applyHash();
+        window.addEventListener('hashchange', applyHash);
+        document.querySelectorAll('.tab-radio').forEach(function (radio) {
+          radio.addEventListener('change', function () {
+            var h = idToHash[radio.id];
+            if (h && window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', h);
+            }
+            var lbl = document.querySelector('label[for="' + radio.id + '"]');
+            if (lbl && lbl.scrollIntoView) {
+              lbl.scrollIntoView({ inline: 'center', behavior: 'smooth', block: 'nearest' });
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      } catch (e) {}
+
+      // 4. 仅看关注雷达切换 & 站内实时搜索
+      try {
+        var mainEl = document.getElementById('mainContainer');
+        var radarBtn = document.getElementById('radarFilterBtn');
+        if (radarBtn && mainEl) {
+          radarBtn.addEventListener('click', function () {
+            var active = mainEl.getAttribute('data-filter') !== 'radar';
+            mainEl.setAttribute('data-filter', active ? 'radar' : 'all');
+            radarBtn.classList.toggle('is-active', active);
+            radarBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+        }
+        var searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+          searchInput.addEventListener('input', function () {
+            var q = searchInput.value.trim().toLowerCase();
+            document.querySelectorAll('.news-card, .brief-item').forEach(function (el) {
+              if (!q) {
+                el.style.display = '';
+              } else {
+                var text = (el.textContent || '').toLowerCase();
+                el.style.display = text.includes(q) ? '' : 'none';
+              }
+            });
+          });
+        }
+      } catch (e) {}
+
+      // 5. 卡片已读状态持久化
+      try {
+        var readKey = 'gcd_read_' + REPORT_DATE;
+        var savedRead = {};
+        try { savedRead = JSON.parse(safeGet(readKey) || '{}') || {}; } catch (e) { savedRead = {}; }
+
+        function syncReadCard(cardId, isRead) {
+          var card = document.querySelector('[data-card-id="' + cardId + '"]');
+          var btn = document.querySelector('[data-read-id="' + cardId + '"]');
+          if (card) card.classList.toggle('is-read', !!isRead);
+          if (btn) btn.setAttribute('aria-pressed', isRead ? 'true' : 'false');
+        }
+        Object.keys(savedRead).forEach(function (cid) {
+          if (savedRead[cid]) syncReadCard(cid, true);
+        });
+        document.querySelectorAll('.read-toggle').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var cid = btn.getAttribute('data-read-id');
+            var next = !savedRead[cid];
+            savedRead[cid] = next;
+            syncReadCard(cid, next);
+            safeSet(readKey, JSON.stringify(savedRead));
+          });
+        });
+      } catch (e) {}
+
+      // 6. 往期归档底部抽屉（<dialog>）
+      try {
+        var drawer = document.getElementById('archiveDrawer');
+        var openBtns = [document.getElementById('archiveOpenBtn'), document.getElementById('bottomArchiveBtn')];
+        var closeBtn = document.getElementById('drawerCloseBtn');
+        openBtns.forEach(function (b) {
+          if (b && drawer && drawer.showModal) {
+            b.addEventListener('click', function () { drawer.showModal(); });
+          }
+        });
+        if (closeBtn && drawer) {
+          closeBtn.addEventListener('click', function () { drawer.close(); });
+        }
+        if (drawer) {
+          drawer.addEventListener('click', function (e) {
+            if (e.target === drawer) drawer.close();
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
