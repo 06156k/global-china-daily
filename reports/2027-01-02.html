@@ -1,0 +1,2217 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-size="sm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="海外视野日报" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta id="metaThemeColor" name="theme-color" content="#F5F4F0" />
+  <title>海外视野 · 每日全球与涉华精读 · 2027-01-02</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('gcd_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark' || t === 'sepia' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+          var mc = document.getElementById('metaThemeColor');
+          if (mc) mc.setAttribute('content', t === 'dark' ? '#000000' : (t === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+        }
+        var s = localStorage.getItem('gcd_size');
+        if (s === 'sm' || s === 'md' || s === 'lg') {
+          document.documentElement.setAttribute('data-size', s);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root, [data-theme="light"] {
+      --bg-canvas: #F5F4F0;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F9F8F5;
+      --bg-glass: rgba(245, 244, 240, 0.86);
+      --text-primary: #18181B;
+      --text-body: #27272A;
+      --text-muted: #6B7280;
+      --border-hairline: rgba(24, 24, 27, 0.09);
+      --shadow-card: 0 1px 3px rgba(24, 24, 27, 0.05), 0 1px 2px rgba(24, 24, 27, 0.02);
+      --accent-primary: #C81E1E;
+      --accent-radar: #B45309;
+      --accent-radar-bg: #FEF3C7;
+      --politics: #92400E;
+      --politics-bg: rgba(146, 64, 14, 0.08);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.08);
+      --global: #1E3A8A;
+      --global-bg: rgba(30, 58, 138, 0.08);
+      --ai: #4338CA;
+      --ai-bg: rgba(67, 56, 202, 0.08);
+      --thread: #0F766E;
+      --thread-bg: rgba(15, 118, 110, 0.08);
+      --deep: #6D28D9;
+      --deep-bg: rgba(109, 40, 217, 0.08);
+      --mode-full-bg: #E7F6EC;
+      --mode-full-fg: #166534;
+    }
+    [data-theme="sepia"] {
+      --bg-canvas: #EDE5D4;
+      --bg-card: #FBF8F0;
+      --bg-subtle: #F3ECE0;
+      --bg-glass: rgba(237, 229, 212, 0.88);
+      --text-primary: #2C241E;
+      --text-body: #3D332B;
+      --text-muted: #75685A;
+      --border-hairline: rgba(61, 51, 43, 0.11);
+      --shadow-card: 0 1px 3px rgba(44, 36, 30, 0.06);
+      --accent-primary: #A83226;
+      --accent-radar: #9A5B13;
+      --accent-radar-bg: rgba(154, 91, 19, 0.13);
+      --politics: #854D0E;
+      --politics-bg: rgba(133, 77, 14, 0.10);
+      --china: #9F1239;
+      --china-bg: rgba(159, 18, 57, 0.09);
+      --global: #1E3A5F;
+      --global-bg: rgba(30, 58, 95, 0.09);
+      --ai: #4C1D95;
+      --ai-bg: rgba(76, 29, 149, 0.09);
+      --thread: #115E59;
+      --thread-bg: rgba(17, 94, 89, 0.09);
+      --deep: #5B21B6;
+      --deep-bg: rgba(91, 33, 182, 0.09);
+      --mode-full-bg: rgba(22, 101, 52, 0.12);
+      --mode-full-fg: #166534;
+    }
+    [data-theme="dark"] {
+      --bg-canvas: #000000;
+      --bg-card: #121316;
+      --bg-subtle: #1A1C21;
+      --bg-glass: rgba(0, 0, 0, 0.84);
+      --text-primary: #E4E4E7;
+      --text-body: #D4D4D8;
+      --text-muted: #8E8E93;
+      --border-hairline: rgba(255, 255, 255, 0.10);
+      --shadow-card: none;
+      --accent-primary: #EF5350;
+      --accent-radar: #F59E0B;
+      --accent-radar-bg: rgba(245, 158, 11, 0.16);
+      --politics: #FCD34D;
+      --politics-bg: rgba(245, 158, 11, 0.16);
+      --china: #FDA4AF;
+      --china-bg: rgba(244, 63, 94, 0.16);
+      --global: #93C5FD;
+      --global-bg: rgba(59, 130, 246, 0.16);
+      --ai: #A5B4FC;
+      --ai-bg: rgba(99, 102, 241, 0.16);
+      --thread: #5EEAD4;
+      --thread-bg: rgba(20, 184, 166, 0.16);
+      --deep: #C4B5FD;
+      --deep-bg: rgba(139, 92, 246, 0.16);
+      --mode-full-bg: rgba(34, 197, 94, 0.16);
+      --mode-full-fg: #86EFAC;
+    }
+
+    :root, [data-size="sm"] {
+      --fs-body: 16px;
+      --fs-headline: 18.5px;
+    }
+    [data-size="md"] {
+      --fs-body: 17.5px;
+      --fs-headline: 20px;
+    }
+    [data-size="lg"] {
+      --fs-body: 19px;
+      --fs-headline: 21.5px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "HarmonyOS Sans SC", Roboto, "Helvetica Neue", sans-serif;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+    .interactive-tap {
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 120ms ease, opacity 120ms ease;
+    }
+    .interactive-tap:active { transform: scale(0.98); }
+
+    /* Top Reading Progress Bar */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      background: var(--accent-primary);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    /* Compact Editorial Masthead */
+    .masthead {
+      padding: 16px 0 12px;
+      border-bottom: 1.5px solid var(--text-primary);
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .issue-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-primary);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .masthead-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ctrl-btn {
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .masthead h1 {
+      font-family: "New York", "Songti SC", "Noto Serif SC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 750;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin-bottom: 3px;
+    }
+    .masthead-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Reading Settings Popover */
+    .settings-panel {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .settings-panel.is-open { display: block; }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .setting-row + .setting-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-hairline); }
+    .setting-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .seg-group {
+      display: flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      min-height: 32px;
+      padding: 0 11px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+
+    /* Pure CSS Tabs + Sticky Frosted Glass Nav */
+    .tab-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      margin: 0 -14px 14px;
+      padding: 8px 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      align-items: center;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+    }
+    #tab-all:checked ~ .nav-bar label[for="tab-all"],
+    #tab-threads:checked ~ .nav-bar label[for="tab-threads"],
+    #tab-politics:checked ~ .nav-bar label[for="tab-politics"],
+    #tab-china:checked ~ .nav-bar label[for="tab-china"],
+    #tab-global:checked ~ .nav-bar label[for="tab-global"],
+    #tab-ai:checked ~ .nav-bar label[for="tab-ai"],
+    #tab-deep:checked ~ .nav-bar label[for="tab-deep"],
+    #tab-briefs:checked ~ .nav-bar label[for="tab-briefs"] {
+      background: var(--text-primary);
+      color: var(--bg-canvas);
+      border-color: var(--text-primary);
+    }
+    #tab-threads:checked ~ .section-block:not([data-section="threads"]),
+    #tab-politics:checked ~ .section-block:not([data-section="politics"]),
+    #tab-china:checked ~ .section-block:not([data-section="china"]),
+    #tab-global:checked ~ .section-block:not([data-section="global"]),
+    #tab-ai:checked ~ .section-block:not([data-section="ai"]),
+    #tab-deep:checked ~ .section-block:not([data-section="deep"]),
+    #tab-briefs:checked ~ .section-block:not([data-section="briefs"]) {
+      display: none;
+    }
+
+    /* Search & Radar Filter Row */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 auto;
+      min-height: 36px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0 12px;
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--text-primary); }
+    .radar-filter-btn {
+      flex: 0 0 auto;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--accent-radar);
+      font-size: 12.5px;
+      font-weight: 650;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .radar-filter-btn.is-active {
+      background: var(--accent-radar-bg);
+      border-color: var(--accent-radar);
+    }
+    main[data-filter="radar"] .news-card:not([data-radar="true"]),
+    main[data-filter="radar"] .brief-item:not([data-radar="true"]),
+    main[data-filter="radar"] .section-block[data-section="briefs"] {
+      display: none;
+    }
+
+    /* Overview Card */
+    .overview-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 20px;
+    }
+    .overview-kicker {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+    .overview-text {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.72;
+      margin-bottom: 12px;
+    }
+    .highlights-box {
+      background: var(--bg-subtle);
+      border-radius: 10px;
+      padding: 11px 13px;
+      border-left: 3px solid var(--accent-primary);
+    }
+    .highlights-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .highlights-list {
+      padding-left: 17px;
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.62;
+      color: var(--text-body);
+    }
+    .highlights-list li { margin-bottom: 4px; }
+    .highlights-list li:last-child { margin-bottom: 0; }
+
+    /* Section Headers */
+    .section-block { margin-bottom: 24px; scroll-margin-top: 98px; }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--border-hairline);
+    }
+    .section-header.sec-threads { border-bottom-color: var(--thread); }
+    .section-header.sec-politics { border-bottom-color: var(--politics); }
+    .section-header.sec-china { border-bottom-color: var(--china); }
+    .section-header.sec-global { border-bottom-color: var(--global); }
+    .section-header.sec-ai { border-bottom-color: var(--ai); }
+    .section-header.sec-deep { border-bottom-color: var(--deep); }
+    .section-title {
+      font-size: 16.5px;
+      font-weight: 750;
+      letter-spacing: -0.01em;
+    }
+    .sec-threads .section-title { color: var(--thread); }
+    .sec-politics .section-title { color: var(--politics); }
+    .sec-china .section-title { color: var(--china); }
+    .sec-global .section-title { color: var(--global); }
+    .sec-ai .section-title { color: var(--ai); }
+    .sec-deep .section-title { color: var(--deep); }
+    .tag-thread { background: var(--thread-bg); color: var(--thread); }
+    .tag-deep { background: var(--deep-bg); color: var(--deep); }
+    .insight-deep { background: var(--deep-bg); border-left: 3px solid var(--deep); }
+    .insight-deep .insight-label { color: var(--deep); }
+    .thread-card { border-left: 3px solid var(--thread); }
+    .thread-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .thread-link-pill {
+      font-size: 11.5px;
+      color: var(--thread);
+      background: var(--thread-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .cal-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .cal-row {
+      display: flex;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: flex-start;
+    }
+    .cal-row:last-child { border-bottom: none; }
+    .cal-date {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      min-width: 72px;
+      text-align: center;
+    }
+    .cal-title {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text-primary);
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }
+    .cal-why {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .section-count {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* News Cards */
+    .news-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+      transition: opacity 180ms ease;
+    }
+    .news-card.is-read { opacity: 0.62; }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .card-num {
+      font-size: 12px;
+      font-weight: 750;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .topic-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-politics { background: var(--politics-bg); color: var(--politics); }
+    .tag-china { background: var(--china-bg); color: var(--china); }
+    .tag-global { background: var(--global-bg); color: var(--global); }
+    .tag-ai { background: var(--ai-bg); color: var(--ai); }
+    .wl-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--accent-radar-bg);
+      color: var(--accent-radar);
+    }
+    .read-toggle {
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .news-card.is-read .read-toggle {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      border-color: var(--text-muted);
+    }
+    .card-title {
+      font-size: var(--fs-headline);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+    .src-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .src-pill {
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .card-body {
+      font-size: var(--fs-body);
+      color: var(--text-body);
+      line-height: 1.75;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+    .fact-hl {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .insight-box {
+      border-radius: 10px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      font-size: calc(var(--fs-body) - 1px);
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+    .insight-politics { background: var(--politics-bg); border-left: 3px solid var(--politics); }
+    .insight-china { background: var(--china-bg); border-left: 3px solid var(--china); }
+    .insight-global { background: var(--global-bg); border-left: 3px solid var(--global); }
+    .insight-ai { background: var(--ai-bg); border-left: 3px solid var(--ai); }
+    .insight-label {
+      font-size: 11.5px;
+      font-weight: 750;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+    .insight-politics .insight-label { color: var(--politics); }
+    .insight-china .insight-label { color: var(--china); }
+    .insight-global .insight-label { color: var(--global); }
+    .insight-ai .insight-label { color: var(--ai); }
+    .impact-line {
+      font-size: calc(var(--fs-body) - 1.5px);
+      color: var(--text-body);
+      padding: 9px 12px;
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    .impact-tag {
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-right: 6px;
+    }
+
+    /* Collapsible Reference Accordion */
+    .ref-accordion {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+    .ref-trigger {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .ref-trigger::-webkit-details-marker { display: none; }
+    .ref-accordion[open] .ref-chev { transform: rotate(180deg); }
+    .ref-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 4px;
+    }
+    .ref-link {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+    .ref-link:hover { color: var(--text-primary); }
+    .ref-arrow { flex: 0 0 auto; font-size: 12px; }
+    .ref-single {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 4px;
+    }
+
+    /* Quick Briefs */
+    .brief-list {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    .brief-item {
+      border-bottom: 1px solid var(--border-hairline);
+      transition: background 150ms ease;
+    }
+    .brief-item:last-child { border-bottom: none; }
+    .brief-item[open] { background: var(--bg-subtle); }
+    .brief-summary {
+      display: block;
+      padding: 15px 16px;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .brief-summary::-webkit-details-marker { display: none; }
+    .brief-top {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .mini-badge {
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .badge-politics { background: var(--politics-bg); color: var(--politics); }
+    .badge-china { background: var(--china-bg); color: var(--china); }
+    .badge-global { background: var(--global-bg); color: var(--global); }
+    .badge-ai { background: var(--ai-bg); color: var(--ai); }
+    .brief-mode {
+      font-size: 10.5px;
+      font-weight: 650;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .mode-full { background: var(--mode-full-bg); color: var(--mode-full-fg); }
+    .mode-digest { background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border-hairline); }
+    .brief-time { margin-left: auto; font-variant-numeric: tabular-nums; }
+    .brief-chevron {
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: transform 200ms ease;
+      margin-left: 2px;
+    }
+    .brief-item[open] .brief-chevron { transform: rotate(180deg); color: var(--text-primary); }
+    .brief-title {
+      font-size: calc(var(--fs-body) - 0.5px);
+      font-weight: 650;
+      line-height: 1.46;
+      color: var(--text-primary);
+    }
+    .brief-orig {
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .brief-expand {
+      padding: 12px 16px 14px;
+      border-top: 1px dashed var(--border-hairline);
+    }
+    .brief-detail {
+      font-size: calc(var(--fs-body) - 0.5px);
+      line-height: 1.72;
+      color: var(--text-body);
+      text-align: left;
+      margin-bottom: 10px;
+    }
+    .brief-kp {
+      font-size: calc(var(--fs-body) - 1.5px);
+      line-height: 1.58;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-left: 3px solid var(--global);
+      border-radius: 8px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+    }
+    .brief-actions { display: flex; justify-content: flex-end; }
+
+    /* Bottom Pagination & Archive Drawer */
+    .bottom-nav {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      margin: 24px 0 18px;
+    }
+    .page-nav-btn {
+      min-height: 46px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      font-variant-numeric: tabular-nums;
+    }
+    .page-nav-btn.is-disabled {
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    dialog.archive-drawer {
+      margin: auto auto 0;
+      width: 100%;
+      max-width: 680px;
+      max-height: 72dvh;
+      border: none;
+      border-radius: 20px 20px 0 0;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      padding: 0;
+      box-shadow: 0 -8px 30px rgba(0,0,0,0.22);
+      overscroll-behavior: contain;
+    }
+    dialog.archive-drawer::backdrop {
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(3px);
+    }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      position: sticky;
+      top: 0;
+      background: var(--bg-card);
+    }
+    .drawer-title { font-size: 15.5px; font-weight: 700; }
+    .drawer-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .drawer-body {
+      padding: 8px 14px calc(20px + env(safe-area-inset-bottom));
+      overflow-y: auto;
+      max-height: calc(72dvh - 64px);
+    }
+    .archive-row {
+      min-height: 48px;
+      padding: 0 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .archive-row:last-child { border-bottom: none; }
+    .archive-row.is-current {
+      color: var(--accent-primary);
+      font-weight: 700;
+      background: var(--bg-subtle);
+    }
+    .archive-cur-tag {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-primary);
+      color: #FFFFFF;
+    }
+
+    /* Back to Top FAB */
+    .fab-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 50;
+    }
+    .fab-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .empty-tip {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    footer {
+      padding: 14px 0 6px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.75;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+
+  <main id="mainContainer" class="container" data-filter="all">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="issue-badge">2027-01-02 · 每日早报</span>
+        <div class="masthead-actions">
+          <button id="archiveOpenBtn" class="ctrl-btn interactive-tap" type="button">往期</button>
+          <button id="settingsBtn" class="ctrl-btn interactive-tap" type="button" aria-expanded="false">Aa · 主题</button>
+        </div>
+      </div>
+      <h1>海外视野 · 每日全球与涉华精读</h1>
+      <div class="masthead-sub">原始快讯降级版 · 32 篇精读 · 约 10 分钟 · 抓通 38/41 源 · 2027-01-02 11:25</div>
+
+      <div id="settingsPanel" class="settings-panel">
+        <div class="setting-row">
+          <span class="setting-label">阅读主题</span>
+          <div class="seg-group" role="group" aria-label="主题切换">
+            <button class="seg-btn" type="button" data-set-theme="light">日间</button>
+            <button class="seg-btn" type="button" data-set-theme="sepia">护眼</button>
+            <button class="seg-btn" type="button" data-set-theme="dark">深色</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">正文字号</span>
+          <div class="seg-group" role="group" aria-label="字号切换">
+            <button class="seg-btn" type="button" data-set-size="sm">标准</button>
+            <button class="seg-btn" type="button" data-set-size="md">偏大</button>
+            <button class="seg-btn" type="button" data-set-size="lg">极大</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-all" checked />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-threads" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-politics" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-china" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-global" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-ai" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-deep" />
+    <input class="tab-radio" type="radio" name="view-tab" id="tab-briefs" />
+
+    <nav class="nav-bar">
+      <div class="tabs">
+        <label class="tab-btn interactive-tap" for="tab-all">全部</label>
+        
+        <label class="tab-btn interactive-tap" for="tab-politics">政局 (8)</label>
+        <label class="tab-btn interactive-tap" for="tab-china">涉华 (8)</label>
+        <label class="tab-btn interactive-tap" for="tab-global">全球 (8)</label>
+        <label class="tab-btn interactive-tap" for="tab-ai">AI/6G (8)</label>
+        
+        <label class="tab-btn interactive-tap" for="tab-briefs">速览</label>
+      </div>
+      <div class="filter-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索关键词（如：6G、DeepSeek、关税）..." aria-label="站内搜索" />
+        <button id="radarFilterBtn" class="radar-filter-btn interactive-tap" type="button" aria-pressed="false">★ 仅看关注 (0)</button>
+      </div>
+    </nav>
+
+    
+
+    <section class="section-block" data-section="politics">
+      <div class="section-header sec-politics">
+        <h2 class="section-title">外媒看中国政局与治理</h2>
+        <span class="section-count">8 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="fb-politics-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-politics">美国舆论</span>
+                </div>
+                <span class="src-pill">The New York Times</span>
+              </div>
+              <h3 class="card-title">Airstrikes on Tehran target Iran’s senior leadership.</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOMTR6RHAxb0VQdjYzajd4Z2VQdVExTENRY2tXLTlibnFyM3FWcld5eXhwVl8zYndSQ1laMEZRbFdjUHl3NWJPLVFXMzUyZTc4aEo3TXk3TDdOZHlvSG50amdWT25aUjJlRVB1d1ltTktsTk5CYURReE1ENFhaY1Jiakh3aHhhdm1kZDFRdm82QW5hTzVURkxmOURFSUNoaGhwNkVTRnBMbmV4OGVTQUlB?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-politics">欧美中立</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">From solar power to alleged spying: Trump strikes threaten China-Cuba ties</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-politics">港新视角</span>
+                </div>
+                <span class="src-pill">South China Morning Post</span>
+              </div>
+              <h3 class="card-title">Corruption could ‘lead to the downfall of the party’, Chinese leader Xi warns</h3>
+              <p class="card-body">Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s Day. It was published a day after the Standing Committee of the National People’s Congress, the top legislative body, re</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-politics">欧美中立</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">China court declares Evergrande&#x27;s main property unit bankrupt</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-politics">欧美精英</span>
+                </div>
+                <span class="src-pill">Financial Times</span>
+              </div>
+              <h3 class="card-title">China calls on AI developers to ‘control extreme risks’</h3>
+              <p class="card-body">Beijing publishes draft of its first comprehensive law governing the technology</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-politics">欧美中立</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">Trump calls Cuba &#x27;direct threat&#x27; to US after ordering overnight strikes on Havana</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-7" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">07</span>
+                  <span class="topic-tag tag-politics">欧美精英</span>
+                </div>
+                <span class="src-pill">Financial Times</span>
+              </div>
+              <h3 class="card-title">Why sleep is a leadership superpower</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVBhZXlYWDBxWVZ1d0pHR25JaTJ4MnQ0NkgzXzR1d3NFS3VTT2xYUHFyX256bzdoTkNvSXYyeVpkdnlHMXVVTmk1ZzV2LVZuQTNpdzlzRGhKMDJzd2RhOUZjUWE4czBoQ245ZkhTOTdhTzEtaUN5YWNOSlBldWhxYUlfVGY?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-politics-8" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">08</span>
+                  <span class="topic-tag tag-politics">欧美精英</span>
+                </div>
+                <span class="src-pill">Bloomberg.com</span>
+              </div>
+              <h3 class="card-title">Seven Bold Predictions for the AI-Powered Workplace in 2027</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEZwMHpjMFE1QmgzbHhTdEN3R190azlyRUdtb1RxNUxqMmI4T09kTXVwXzJ2MFRjaWY3MjNkbGZjcnNZeGJic1JJUjUtWkxfYmRxamQ1UGNEaFpVcEN0ZXkzb1VOcF9XLTVXSERnNEtOVkd1MDdld2l3NG5ac1V0UlV1SFU4cmNZdXNCTk5pZEt6NEpXWUxJVUdR?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="china">
+      <div class="section-header sec-china">
+        <h2 class="section-title">海外看中国（经贸与外交）</h2>
+        <span class="section-count">8 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="fb-china-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-china">香港/亚太</span>
+                </div>
+                <span class="src-pill">SCMP 南华早报(中国)</span>
+              </div>
+              <h3 class="card-title">China to keep up energy aid to Cuba in aftermath of US air strikes</h3>
+              <p class="card-body">China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin, China’s ambassador in Cuba, lashed out at the United States over the attacks and pledged Beijing’s firm support for the C</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-china">美国商界</span>
+                </div>
+                <span class="src-pill">WSJ</span>
+              </div>
+              <h3 class="card-title">U.S. and Israel Launch Airstrikes Against Iran</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-china">欧美中立</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">&#x27;Dune: Part Three&#x27; opens in China with contentious robe inspired by Dalai Lama intact</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-china">欧洲财经</span>
+                </div>
+                <span class="src-pill">FT China 金融时报</span>
+              </div>
+              <h3 class="card-title">Chinese court declares Evergrande onshore unit bankrupt</h3>
+              <p class="card-body">Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-china">欧美中立</span>
+                </div>
+                <span class="src-pill">AP News</span>
+              </div>
+              <h3 class="card-title">&#x27;Dune: Part Three&#x27; premieres in China after advance screenings canceled over Dalai Lama inspiration</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-china">欧美中立</span>
+                </div>
+                <span class="src-pill">AP News</span>
+              </div>
+              <h3 class="card-title">Cuba signals potential for dialogue after US strikes as Havana sees increased military presence</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-7" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">07</span>
+                  <span class="topic-tag tag-china">美国财经</span>
+                </div>
+                <span class="src-pill">Bloomberg.com</span>
+              </div>
+              <h3 class="card-title">Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1lHaV80VTRCd2hIaHNkVTQ1Q0RfbGZTbWw4WkFuTl9ueGVMQWVTd3BTRTNyNWxGampxWjFMNV92anBiWjcyNkNNeE5XRG82cmZBRHB4TVpIU3JQUFAyUTNHcnVDVThhTHBzRHRVbGZYSzFIeDMxT1ZmM2I0aldYNmRld0xIaHMzQWpZb3ZoRFByZTNSX1QwOVZfb0FoRUZncTNuUEE3dTZ6RzZ6Q1ppN3dpYw?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-china-8" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">08</span>
+                  <span class="topic-tag tag-china">欧美中立</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">World welcomes 2027 with fireworks and hopes for peace</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="global">
+      <div class="section-header sec-global">
+        <h2 class="section-title">全球重要新闻</h2>
+        <span class="section-count">8 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="fb-global-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-global">全球</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">US, Israel launch airstrikes against Iran in major escalation of conflict</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-global">全球</span>
+                </div>
+                <span class="src-pill">AP News</span>
+              </div>
+              <h3 class="card-title">US and Israel launch joint campaign against Iran as unpopular war intensifies anew</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-global">全球</span>
+                </div>
+                <span class="src-pill">AP News</span>
+              </div>
+              <h3 class="card-title">The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-global">中东/南方</span>
+                </div>
+                <span class="src-pill">Al Jazeera 半岛电视台</span>
+              </div>
+              <h3 class="card-title">Iran war live: US, Israel launch air strikes as blasts rock Iran</h3>
+              <p class="card-body">The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-global">全球</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">Trump says &#x27;nothing imminent&#x27; on Iran strikes as Tehran seeks regional talks</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-global">美国舆论</span>
+                </div>
+                <span class="src-pill">New York Times World</span>
+              </div>
+              <h3 class="card-title">Iran to Host Talks With Regional Powers as Trump Weighs Strikes</h3>
+              <p class="card-body">The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-7" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">07</span>
+                  <span class="topic-tag tag-global">美国舆论</span>
+                </div>
+                <span class="src-pill">New York Times World</span>
+              </div>
+              <h3 class="card-title">Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran</h3>
+              <p class="card-body">The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-global-8" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">08</span>
+                  <span class="topic-tag tag-global">中东/南方</span>
+                </div>
+                <span class="src-pill">Al Jazeera 半岛电视台</span>
+              </div>
+              <h3 class="card-title">Explosions reported in Tel Aviv and Jerusalem</h3>
+              <p class="card-body">Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+    </section>
+
+    <section class="section-block" data-section="ai">
+      <div class="section-header sec-ai">
+        <h2 class="section-title">AI 与通信行业前沿</h2>
+        <span class="section-count">8 篇</span>
+      </div>
+      
+            <article class="news-card" data-card-id="fb-ai-1" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">01</span>
+                  <span class="topic-tag tag-ai">美国</span>
+                </div>
+                <span class="src-pill">The Verge AI</span>
+              </div>
+              <h3 class="card-title">Anthropic says it ‘unintentionally’ sent chat and location data to a third party</h3>
+              <p class="card-body">Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &quot;Sift doesn&#x27;t need all this data, and we shouldn&#x27;t have sent it,&quot; as reported earlier by Axios and Business Insider. Sift&#x27;s website says it </p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-2" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">02</span>
+                  <span class="topic-tag tag-ai">全球</span>
+                </div>
+                <span class="src-pill">Bloomberg.com</span>
+              </div>
+              <h3 class="card-title">Anthropic Apologizes for Sharing Claude Chat and Location Data</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-3" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">03</span>
+                  <span class="topic-tag tag-ai">全球</span>
+                </div>
+                <span class="src-pill">Bloomberg.com</span>
+              </div>
+              <h3 class="card-title">Top Democrat Jeffries Calls for AI Development Pause, Report Says</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-4" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">04</span>
+                  <span class="topic-tag tag-ai">全球</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">Anthropic to audit data practices, vendor ties after privacy incidents</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-5" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">05</span>
+                  <span class="topic-tag tag-ai">美国</span>
+                </div>
+                <span class="src-pill">New York Times Tech</span>
+              </div>
+              <h3 class="card-title">How A.I. Coaxes Us to Turn Our Brains Off</h3>
+              <p class="card-body">The alarming consequences of offloading our cognitive tasks to machines.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-6" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">06</span>
+                  <span class="topic-tag tag-ai">美国</span>
+                </div>
+                <span class="src-pill">TechCrunch AI</span>
+              </div>
+              <h3 class="card-title">When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</h3>
+              <p class="card-body">As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-7" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">07</span>
+                  <span class="topic-tag tag-ai">全球</span>
+                </div>
+                <span class="src-pill">Reuters</span>
+              </div>
+              <h3 class="card-title">Incoming US House speaker Jeffries urges AI pause, FT reports</h3>
+              
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+
+            <article class="news-card" data-card-id="fb-ai-8" data-radar="false">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="card-num">08</span>
+                  <span class="topic-tag tag-ai">美国</span>
+                </div>
+                <span class="src-pill">TechCrunch AI</span>
+              </div>
+              <h3 class="card-title">The AI graveyard: a running list of projects and startups that didn’t make it</h3>
+              <p class="card-body">From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations.</p>
+              <div class="ref-single">
+                <a class="ref-link interactive-tap" href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener noreferrer">
+                  <span>阅读外媒原文</span><span class="ref-arrow">↗</span>
+                </a>
+              </div>
+            </article>
+            
+    </section>
+
+    
+
+    
+
+    <section class="section-block" data-section="briefs">
+      <div class="section-header">
+        <h2 class="section-title">外媒原文增量速览</h2>
+        <span class="section-count">点击展开译文</span>
+      </div>
+      <div class="brief-list">
+        
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">SCMP 南华早报(中国)</span>
+                  <span class="brief-time">01-01 11:05 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">中国承诺继续向古巴提供能源援助</div>
+                <div class="brief-orig">China to keep up energy aid to Cuba in aftermath of US air strikes</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美空袭古巴后，中国表态继续提供能源等援助，凸显中古关系。</div>
+                <p class="brief-detail">南华早报报道，在美国对古巴发动空袭后，中国驻古巴大使华昕表示，北京将继续帮助古巴解决电力短缺问题并提供其他援助。华昕在使馆声明中抨击美国的袭击，并重申中方对古巴的坚定支持。报道称，此次美国对加勒比国家的打击出乎意料。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes" target="_blank" rel="noopener noreferrer">
+                    <span>查看 SCMP 南华早报(中国) 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">01-02 02:43 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美以对伊朗发动空袭，冲突重大升级</div>
+                <div class="brief-orig">US, Israel launch airstrikes against Iran in major escalation of conflict</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美以联合空袭伊朗，中东冲突显著升级，地区局势面临更大风险。</div>
+                <p class="brief-detail">路透社报道，美国和以色列对伊朗发动空袭，标志着双方冲突出现重大升级。报道未提供更多细节，但标题显示这是美以联合行动。此次打击发生在中东紧张局势持续加剧的背景下，引发国际社会对地区冲突扩大的担忧。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">WSJ</span>
+                  <span class="brief-time">01-01 23:17 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美以对伊朗发动空袭</div>
+                <div class="brief-orig">U.S. and Israel Launch Airstrikes Against Iran</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>华尔街日报确认美以联合空袭伊朗，地区紧张局势急剧升温。</div>
+                <p class="brief-detail">华尔街日报报道，美国和以色列对伊朗发动空袭。报道标题简洁，未披露具体打击目标或伤亡情况。此次行动是美以联合对伊朗采取的军事行动，正值中东局势高度紧张之际，外界关注冲突是否会进一步扩大。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 WSJ 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">01-02 02:47 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美以联合对伊朗发动新一轮军事行动</div>
+                <div class="brief-orig">US and Israel launch joint campaign against Iran as unpopular war intensifies anew</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美以联合行动使不受欢迎的伊朗战争再度激化，冲突范围扩大。</div>
+                <p class="brief-detail">美联社报道，美国和以色列对伊朗发动联合军事行动，这场不受欢迎的战争再度加剧。报道称，美以联合 campaign 针对伊朗，战争强度重新上升。报道未提供具体细节，但强调这是新一轮联合打击，显示冲突持续升级。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">01-01 23:56 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">美以对伊朗发动新联合打击，德黑兰发射导弹</div>
+                <div class="brief-orig">The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美以新联合打击后伊朗发射导弹反击，中东军事对抗升级。</div>
+                <p class="brief-detail">美联社报道，美国和以色列对伊朗发动新的联合打击，德黑兰方面发射导弹回应。报道还涵盖其他中东新闻。此次交火显示美以与伊朗之间的军事对抗进一步升级，地区安全形势更加紧张，国际社会密切关注事态发展。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-full">完整全文译文</span>
+                  <span class="brief-src">The Verge AI</span>
+                  <span class="brief-time">01-01 16:56 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">Anthropic承认“无意间”将聊天与位置数据发送给第三方</div>
+                <div class="brief-orig">Anthropic says it ‘unintentionally’ sent chat and location data to a third party</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>Anthropic承认Claude应用两年多来无意间将聊天标题和位置数据发送给反欺诈平台Sift，并承诺删除数据、审计隐私实践。</div>
+                <p class="brief-detail">Claude的应用向Sift发送聊天标题已持续两年多。</p><p class="brief-detail">Claude的应用向Sift发送聊天标题已持续两年多。</p><p class="brief-detail">Anthropic表示，该公司“无意间”将Claude的聊天标题和位置数据发送给第三方欺诈预防平台Sift，持续时间超过两年。据Axios和Business Insider此前报道，Anthropic在周五的更新中写道，“Sift不需要所有这些数据，我们也不应该发送这些数据”。Sift的网站称，它会收集有关用户如何与平台互动的信息。</p><p class="brief-detail">这一承认发生在Anthropic从Claude桌面应用中移除一个名为“Umber Finch”的模块几天之后，该模块会在后台收集用户设备信息。据Axios报道，Anthropic最近还移除了一个名为“Glistening Summit”的工具，该工具似乎也会收集设备信息。</p><p class="brief-detail">大约在同一时间，用户发现Claude应用会向Sift发送信息，而Anthropic使用Sift来检测虚假账户和欺诈行为。</p><p class="brief-detail">Anthropic在发现此事后不久承认，Claude的网页版和桌面应用发送了聊天、项目和工件标题，并称这一数据共享影响了2024年6月至2026年12月期间所有套餐的用户。在2026年的部分时间里，它还影响了桌面端的Claude Code以及网页端和桌面应用端的Claude Duet。该公司表示，虽然聊天标题通常是“由Claude自动生成的简短摘要……但它们也可能逐字引用提示词”。</p><p class="brief-detail">此外，如果用户授予位置访问权限，Claude的移动应用可能在2025年9月至2026年7月期间与Sift共享了位置信息。Anthropic还共享了预填提示词的网页地址，这些地址可能泄露聊天信息。该公司表示正在与Sift合作删除所有这些信息，并补充说Sift“向”Anthropic“保证”不会将这些数据用于训练。当被要求提供更多信息时，Anthropic拒绝进一步置评。</p><p class="brief-detail">Anthropic首席技术官Rahul Patil在X上发帖称，他一直在“与团队深入探讨围绕用户隐私和我们反欺诈系统的所有问题”，并补充说公司“发现了一些错误”。Patil表示，Anthropic将发布一套隐私原则，并审计其与供应商的关系及其数据收集做法。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The Verge AI 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Al Jazeera 半岛电视台</span>
+                  <span class="brief-time">01-02 00:00 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">伊朗战争直播：美以空袭，伊朗多地爆炸</div>
+                <div class="brief-orig">Iran war live: US, Israel launch air strikes as blasts rock Iran</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>美以空袭致伊朗多地爆炸，包括德黑兰，冲突实时升级。</div>
+                <p class="brief-detail">半岛电视台报道，美国和以色列对伊朗发动空袭，伊朗全国多座城市发生爆炸，包括首都德黑兰。报道以直播形式跟踪事态，显示爆炸波及伊朗多个地区。此次空袭是美以联合行动，地区局势急剧紧张，引发广泛关注。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Al Jazeera 半岛电视台 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-ai">AI</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Bloomberg.com</span>
+                  <span class="brief-time">01-01 20:12 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">Anthropic就泄露Claude聊天和位置数据道歉</div>
+                <div class="brief-orig">Anthropic Apologizes for Sharing Claude Chat and Location Data</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>Anthropic因泄露Claude用户聊天和位置数据道歉，引发隐私担忧。</div>
+                <p class="brief-detail">彭博社报道，人工智能公司Anthropic就分享Claude聊天记录和位置数据一事道歉。报道称，该公司承认在数据共享方面存在问题，并向用户致歉。此事引发对AI聊天机器人隐私保护的关注，涉及用户聊天内容和位置信息的泄露风险。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Bloomberg.com 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-31 20:16 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">《沙丘3》中国上映，达赖喇嘛灵感长袍保留</div>
+                <div class="brief-orig">&#x27;Dune: Part Three&#x27; opens in China with contentious robe inspired by Dalai Lama intact</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>《沙丘3》在华上映保留达赖喇嘛灵感长袍，此前预映曾取消。</div>
+                <p class="brief-detail">路透社报道，《沙丘：第三部》在中国上映，片中一件受达赖喇嘛启发的争议性长袍得以保留。此前该片预映因达赖喇嘛灵感问题被取消。报道称，影片在中国开画时，相关服装设计未作删改，引发关注。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">Reuters</span>
+                  <span class="brief-time">12-31 08:52 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">特朗普称对伊打击“无迫在眉睫”，德黑兰寻求地区会谈</div>
+                <div class="brief-orig">Trump says &#x27;nothing imminent&#x27; on Iran strikes as Tehran seeks regional talks</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>特朗普称对伊打击不迫在眉睫，伊朗寻求地区会谈以缓和局势。</div>
+                <p class="brief-detail">路透社报道，美国总统特朗普表示对伊朗发动打击“没有迫在眉睫”，与此同时德黑兰正寻求与地区国家举行会谈。报道显示，美方在军事威胁上有所缓和，而伊朗试图通过外交渠道缓解紧张。双方立场仍存分歧，局势走向待观察。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 Reuters 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-politics">政局</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">The New York Times</span>
+                  <span class="brief-time">01-02 00:40 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">对德黑兰空袭针对伊朗高层领导</div>
+                <div class="brief-orig">Airstrikes on Tehran target Iran’s senior leadership.</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>德黑兰空袭瞄准伊朗高层领导，美以行动直指伊朗权力核心。</div>
+                <p class="brief-detail">纽约时报报道，对德黑兰的空袭针对伊朗高级领导层。报道称，打击目标指向伊朗高层人物，显示美以行动旨在削弱伊朗领导体系。此次空袭是美以联合军事行动的一部分，地区紧张局势因此进一步升级，引发国际关注。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOMTR6RHAxb0VQdjYzajd4Z2VQdVExTENRY2tXLTlibnFyM3FWcld5eXhwVl8zYndSQ1laMEZRbFdjUHl3NWJPLVFXMzUyZTc4aEo3TXk3TDdOZHlvSG50amdWT25aUjJlRVB1d1ltTktsTk5CYURReE1ENFhaY1Jiakh3aHhhdm1kZDFRdm82QW5hTzVURkxmOURFSUNoaGhwNkVTRnBMbmV4OGVTQUlB?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 The New York Times 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">FT China 金融时报</span>
+                  <span class="brief-time">01-01 08:16 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">中国法院裁定恒大境内子公司破产</div>
+                <div class="brief-orig">Chinese court declares Evergrande onshore unit bankrupt</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>恒大境内子公司被裁定破产，凸显中国房地产行业困境持续。</div>
+                <p class="brief-detail">金融时报报道，中国法院裁定恒大集团一家境内子公司破产。恒大是一家房地产开发商，2021年发生离岸债券违约，成为中国房地产行业困境的象征，而该行业曾驱动中国大部分经济增长。此次破产裁定反映房地产行业持续调整。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">
+                    <span>查看 FT China 金融时报 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">12-31 11:28 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">《沙丘3》中国首映，此前预映因达赖喇嘛灵感取消</div>
+                <div class="brief-orig">&#x27;Dune: Part Three&#x27; premieres in China after advance screenings canceled over Dalai Lama inspiration</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>《沙丘3》在华首映，此前预映因达赖喇嘛灵感争议被取消。</div>
+                <p class="brief-detail">美联社报道，《沙丘：第三部》在中国首映，此前该片的预映因达赖喇嘛灵感问题被取消。报道称，影片在中国举行首映活动，但相关争议曾导致提前放映取消。此次首映显示影片在华发行推进，但争议背景仍受关注。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-china">涉华</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">AP News</span>
+                  <span class="brief-time">01-01 02:22 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">古巴在美国打击后释放对话信号，哈瓦那军事存在增加</div>
+                <div class="brief-orig">Cuba signals potential for dialogue after US strikes as Havana sees increased military presence</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>古巴在美打击后释放对话信号，但哈瓦那军事存在增加。</div>
+                <p class="brief-detail">美联社报道，在美国发动打击后，古巴表示可能进行对话，同时哈瓦那的军事存在有所增加。报道称，古巴方面释放出愿意沟通的信号，但首都军事部署加强，显示局势仍紧张。美古关系在袭击后出现微妙变化，值得关注。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5" target="_blank" rel="noopener noreferrer">
+                    <span>查看 AP News 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+
+            <details class="brief-item" data-radar="false">
+              <summary class="brief-summary interactive-tap">
+                <div class="brief-top">
+                  <span class="mini-badge badge-global">全球</span>
+                  <span class="brief-mode mode-digest">权威摘要编译</span>
+                  <span class="brief-src">New York Times World</span>
+                  <span class="brief-time">01-01 20:11 UTC</span>
+                  <span class="brief-chevron" aria-hidden="true">▾</span>
+                </div>
+                <div class="brief-title">伊朗将主办地区大国会谈，特朗普权衡打击</div>
+                <div class="brief-orig">Iran to Host Talks With Regional Powers as Trump Weighs Strikes</div>
+              </summary>
+              <div class="brief-expand">
+                <div class="brief-kp"><strong>核心看点：</strong>伊朗将主办地区大国会谈，特朗普同时权衡是否重启对伊打击。</div>
+                <p class="brief-detail">纽约时报报道，伊朗外交部表示将在德黑兰与埃及、巴基斯坦、卡塔尔、沙特阿拉伯和土耳其官员会晤。与此同时，美国总统特朗普在数月僵局后考虑重新发动袭击。报道称，伊朗试图通过地区会谈缓解压力，而美方仍在权衡军事选项。</p>
+                <div class="brief-actions">
+                  <a class="ref-link interactive-tap" href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html" target="_blank" rel="noopener noreferrer">
+                    <span>查看 New York Times World 原文</span><span class="ref-arrow">↗</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+            
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+      <a class="page-nav-btn interactive-tap" href="2027-01-01.html">← 上一期 (01-01)</a>
+      <button id="bottomArchiveBtn" class="page-nav-btn interactive-tap" type="button">往期归档</button>
+      <a class="page-nav-btn is-disabled" href="index.html">已是最新 →</a>
+    </div>
+
+    <footer>
+      信源覆盖：Reuters 中国政局 · FT/彭博/经济学人 中国政局 · NYT/WSJ 中国政局 · 南华早报/联合早报 中国政情 · 智库观察 (CSIS/Brookings/MERICS) · FT China 金融时报 · The Economist 经济学人(中国) · SCMP 南华早报(中国) · BBC News (中国) · Reuters 路透社 · AP News 美联社 · Bloomberg 彭博社 · Financial Times 涉华补盲 · New York Times 纽约时报 · Wall Street Journal 华尔街日报 · Nikkei Asia 日经亚洲 · 联合早报 · Al Jazeera 半岛电视台(涉华) · New York Times World · New York Times Asia · The Economist International · BBC World · Al Jazeera 半岛电视台 · FT / Bloomberg 财经 · Wall Street Journal 全球 · MIT Technology Review · TechCrunch AI · The Verge AI · New York Times Tech · Light Reading 通信顶刊 · IEEE Spectrum 前沿工程 · Reuters/Bloomberg/FT AI · 中国 AI 海外关注 · OpenAI 官方博客 · Hugging Face 开源博客 · Hacker News AI/硬核热榜 · RCR Wireless 通信直连 · 主流外媒 6G/通信动态<br/>
+      内容由自动化程序整理并经 AI 深度编译，仅作客观信息参考，外媒观点不代表本平台立场。
+    </footer>
+  </main>
+
+  <button id="fabTop" class="fab-top interactive-tap" type="button" aria-label="返回顶部">↑</button>
+
+  <dialog id="archiveDrawer" class="archive-drawer">
+    <div class="drawer-head">
+      <span class="drawer-title">往期早报归档（近 20 期）</span>
+      <button id="drawerCloseBtn" class="drawer-close interactive-tap" type="button" aria-label="关闭">✕</button>
+    </div>
+    <div class="drawer-body">
+      <a class="archive-row interactive-tap is-current" href="2027-01-02.html"><span>2027-01-02</span><span class="archive-cur-tag">当前</span></a>
+<a class="archive-row interactive-tap" href="2027-01-01.html"><span>2027-01-01</span></a>
+<a class="archive-row interactive-tap" href="2026-12-31.html"><span>2026-12-31</span></a>
+<a class="archive-row interactive-tap" href="2026-12-30.html"><span>2026-12-30</span></a>
+<a class="archive-row interactive-tap" href="2026-12-29.html"><span>2026-12-29</span></a>
+<a class="archive-row interactive-tap" href="2026-12-28.html"><span>2026-12-28</span></a>
+<a class="archive-row interactive-tap" href="2026-12-27.html"><span>2026-12-27</span></a>
+<a class="archive-row interactive-tap" href="2026-12-26.html"><span>2026-12-26</span></a>
+<a class="archive-row interactive-tap" href="2026-12-25.html"><span>2026-12-25</span></a>
+<a class="archive-row interactive-tap" href="2026-12-24.html"><span>2026-12-24</span></a>
+<a class="archive-row interactive-tap" href="2026-12-23.html"><span>2026-12-23</span></a>
+<a class="archive-row interactive-tap" href="2026-12-22.html"><span>2026-12-22</span></a>
+<a class="archive-row interactive-tap" href="2026-12-21.html"><span>2026-12-21</span></a>
+<a class="archive-row interactive-tap" href="2026-12-20.html"><span>2026-12-20</span></a>
+<a class="archive-row interactive-tap" href="2026-12-19.html"><span>2026-12-19</span></a>
+<a class="archive-row interactive-tap" href="2026-12-18.html"><span>2026-12-18</span></a>
+<a class="archive-row interactive-tap" href="2026-12-17.html"><span>2026-12-17</span></a>
+<a class="archive-row interactive-tap" href="2026-12-16.html"><span>2026-12-16</span></a>
+<a class="archive-row interactive-tap" href="2026-12-14.html"><span>2026-12-14</span></a>
+<a class="archive-row interactive-tap" href="2026-12-13.html"><span>2026-12-13</span></a>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var REPORT_DATE = "2027-01-02";
+      function safeGet(k) {
+        try { return window.localStorage.getItem(k); } catch (e) { return null; }
+      }
+      function safeSet(k, v) {
+        try { window.localStorage.setItem(k, v); } catch (e) {}
+      }
+
+      // 1. 阅读主题与字号调节面板（日间 / 护眼 / 深色 + 标准 / 偏大 / 极大）
+      try {
+        var root = document.documentElement;
+        var settingsBtn = document.getElementById('settingsBtn');
+        var settingsPanel = document.getElementById('settingsPanel');
+        var metaTheme = document.getElementById('metaThemeColor');
+
+        function syncControlStates() {
+          var curTheme = root.getAttribute('data-theme') || 'light';
+          var curSize = root.getAttribute('data-size') || 'sm';
+          document.querySelectorAll('[data-set-theme]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-theme') === curTheme);
+          });
+          document.querySelectorAll('[data-set-size]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-size') === curSize);
+          });
+          if (metaTheme) {
+            metaTheme.setAttribute('content', curTheme === 'dark' ? '#000000' : (curTheme === 'sepia' ? '#EDE5D4' : '#F5F4F0'));
+          }
+        }
+        syncControlStates();
+
+        if (settingsBtn && settingsPanel) {
+          settingsBtn.addEventListener('click', function () {
+            var open = settingsPanel.classList.toggle('is-open');
+            settingsBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+        document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var t = btn.getAttribute('data-set-theme');
+            root.setAttribute('data-theme', t);
+            safeSet('gcd_theme', t);
+            syncControlStates();
+          });
+        });
+        document.querySelectorAll('[data-set-size]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var s = btn.getAttribute('data-set-size');
+            root.setAttribute('data-size', s);
+            safeSet('gcd_size', s);
+            syncControlStates();
+          });
+        });
+      } catch (e) {}
+
+      // 2. 顶部阅读进度条 & 返回顶部悬浮按钮
+      try {
+        var bar = document.getElementById('progressBar');
+        var fab = document.getElementById('fabTop');
+        var ticking = false;
+        function onScroll() {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(function () {
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+            if (bar) bar.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+            if (fab) fab.classList.toggle('is-visible', window.scrollY > 360);
+            ticking = false;
+          });
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        if (fab) {
+          fab.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      } catch (e) {}
+
+      // 3. 页签与 URL Hash 同步
+      try {
+        var hashToId = {
+          '#all': 'tab-all',
+          '#threads': 'tab-threads',
+          '#politics': 'tab-politics',
+          '#china': 'tab-china',
+          '#global': 'tab-global',
+          '#ai': 'tab-ai',
+          '#deep': 'tab-deep',
+          '#briefs': 'tab-briefs'
+        };
+        var idToHash = {
+          'tab-all': '#all',
+          'tab-threads': '#threads',
+          'tab-politics': '#politics',
+          'tab-china': '#china',
+          'tab-global': '#global',
+          'tab-ai': '#ai',
+          'tab-deep': '#deep',
+          'tab-briefs': '#briefs'
+        };
+        function applyHash() {
+          var tid = hashToId[window.location.hash];
+          if (tid) {
+            var el = document.getElementById(tid);
+            if (el) el.checked = true;
+          }
+        }
+        applyHash();
+        window.addEventListener('hashchange', applyHash);
+        document.querySelectorAll('.tab-radio').forEach(function (radio) {
+          radio.addEventListener('change', function () {
+            var h = idToHash[radio.id];
+            if (h && window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', h);
+            }
+            var lbl = document.querySelector('label[for="' + radio.id + '"]');
+            if (lbl && lbl.scrollIntoView) {
+              lbl.scrollIntoView({ inline: 'center', behavior: 'smooth', block: 'nearest' });
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      } catch (e) {}
+
+      // 4. 仅看关注雷达切换 & 站内实时搜索
+      try {
+        var mainEl = document.getElementById('mainContainer');
+        var radarBtn = document.getElementById('radarFilterBtn');
+        if (radarBtn && mainEl) {
+          radarBtn.addEventListener('click', function () {
+            var active = mainEl.getAttribute('data-filter') !== 'radar';
+            mainEl.setAttribute('data-filter', active ? 'radar' : 'all');
+            radarBtn.classList.toggle('is-active', active);
+            radarBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+        }
+        var searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+          searchInput.addEventListener('input', function () {
+            var q = searchInput.value.trim().toLowerCase();
+            document.querySelectorAll('.news-card, .brief-item').forEach(function (el) {
+              if (!q) {
+                el.style.display = '';
+              } else {
+                var text = (el.textContent || '').toLowerCase();
+                el.style.display = text.includes(q) ? '' : 'none';
+              }
+            });
+          });
+        }
+      } catch (e) {}
+
+      // 5. 卡片已读状态持久化
+      try {
+        var readKey = 'gcd_read_' + REPORT_DATE;
+        var savedRead = {};
+        try { savedRead = JSON.parse(safeGet(readKey) || '{}') || {}; } catch (e) { savedRead = {}; }
+
+        function syncReadCard(cardId, isRead) {
+          var card = document.querySelector('[data-card-id="' + cardId + '"]');
+          var btn = document.querySelector('[data-read-id="' + cardId + '"]');
+          if (card) card.classList.toggle('is-read', !!isRead);
+          if (btn) btn.setAttribute('aria-pressed', isRead ? 'true' : 'false');
+        }
+        Object.keys(savedRead).forEach(function (cid) {
+          if (savedRead[cid]) syncReadCard(cid, true);
+        });
+        document.querySelectorAll('.read-toggle').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var cid = btn.getAttribute('data-read-id');
+            var next = !savedRead[cid];
+            savedRead[cid] = next;
+            syncReadCard(cid, next);
+            safeSet(readKey, JSON.stringify(savedRead));
+          });
+        });
+      } catch (e) {}
+
+      // 6. 往期归档底部抽屉（<dialog>）
+      try {
+        var drawer = document.getElementById('archiveDrawer');
+        var openBtns = [document.getElementById('archiveOpenBtn'), document.getElementById('bottomArchiveBtn')];
+        var closeBtn = document.getElementById('drawerCloseBtn');
+        openBtns.forEach(function (b) {
+          if (b && drawer && drawer.showModal) {
+            b.addEventListener('click', function () { drawer.showModal(); });
+          }
+        });
+        if (closeBtn && drawer) {
+          closeBtn.addEventListener('click', function () { drawer.close(); });
+        }
+        if (drawer) {
+          drawer.addEventListener('click', function (e) {
+            if (e.target === drawer) drawer.close();
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
